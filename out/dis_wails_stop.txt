@@ -1,0 +1,46 @@
+
+==== D8MY8R.(*MpA6IiECoy).Shutdown  0x140ad2a60..0x140ad2b00 (160 bytes)
+  0x140ad2a84: call     0x14009ad00  ; -> sync.(*RWMutex).Lock
+  0x140ad2aa2: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140ad2ab7: call     0x14009ae40  ; -> sync.(*RWMutex).Unlock
+  0x140ad2ad1: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140ad2ae5: jmp      0x140ad2a60  ; -> D8MY8R.(*MpA6IiECoy).Shutdown
+
+==== D8MY8R.(*MpA6IiECoy).StopGame  0x140ae0e80..0x140ae0f60 (224 bytes)
+  0x140ae0ec0: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140ae0edf: mov      edi, 0xffffffff
+  0x140ae0efa: call     0x140099500  ; -> internal/sync.(*Mutex).unlockSlow
+  0x140ae0f40: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140ae0f54: jmp      0x140ae0e80  ; -> D8MY8R.(*MpA6IiECoy).StopGame
+
+==== ibhoNvwwrT.(*E7MsSI).kkbJmBm  0x140563d20..0x140563ec0 (416 bytes)
+  0x140563d60: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140563d6f: lea      rbx, [rip + 0x7aa]  ; @0x140564520 'I;f'
+  0x140563da7: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140563db4: call     0x1405621e0  ; -> ibhoNvwwrT.(*E7MsSI).a90kwywzX
+  0x140563dc0: mov      ebx, 0xffffffff
+  0x140563dd5: call     0x140099500  ; -> internal/sync.(*Mutex).unlockSlow
+  0x140563df4: call     0x140563ec0  ; -> ibhoNvwwrT.y4vc3IWDrl5r
+  0x140563e19: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140563e9a: call     0x14004e940  ; -> runtime.deferreturn
+  0x140563eaa: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140563eb4: jmp      0x140563d20  ; -> ibhoNvwwrT.(*E7MsSI).kkbJmBm
+
+==== wkZTAKy0.(*HtUS457TZdSl).OnSessionEnded  0x140c12220..0x140c122a0 (128 bytes)
+  0x140c12240: call     0x140022260  ; -> runtime.newobject
+  0x140c12260: call     0x140c11220  ; -> wkZTAKy0.(*HtUS457TZdSl).SendMessageAsync
+  0x140c12274: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c12282: jmp      0x140c12220  ; -> wkZTAKy0.(*HtUS457TZdSl).OnSessionEnded
+
+==== wkZTAKy0.(*XC90jGcga).GetTimeout  0x140c214a0..0x140c214c0 (32 bytes)
+
+==== vcfEC8S0gAYu.QEfTBaY6iAC  0x140bf7860..0x140bf7900 (160 bytes)
+  0x140bf7879: lea      rbx, [rip + 0x6704e0]  ; @0x141267d60 '`}&A'
+  0x140bf788c: call     0x14009c2c0  ; -> internal/sync.(*HashTrieMap[go.shape.interface {},go.shape.interface {}]).LoadAndDelete
+  0x140bf78a8: mov      ebx, 0x3e8
+  0x140bf78ad: lea      rcx, [rip + 0x130960]  ; @0x140d28214 'session endedverify %q: %w100.64.0.0/10198.18.0.0/152001:db8::/32packa'
+  0x140bf78b4: mov      edi, 0xd
+  0x140bf78b9: call     0x140bf5840  ; -> vcfEC8S0gAYu.(*ZIZ2gF3Ouhry).ei2DBOK0
+  0x140bf78ce: call     0x14001e460  ; -> runtime.panicdottypeE
+  0x140bf78d8: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140bf78e1: jmp      0x140bf7860  ; -> vcfEC8S0gAYu.QEfTBaY6iAC

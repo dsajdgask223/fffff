@@ -1,0 +1,122 @@
+
+==== sBSMz1Sgq_aR.uZL98xYokiW  0x140b9ebc0..0x140b9efe0 (1056 bytes)
+  0x140b9ec20: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ec4d: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ec99: mov      edx, 0x10
+  0x140b9ecb8: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ece0: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ed59: call     0x140b9e840  ; -> sBSMz1Sgq_aR.uRQ_4h2
+  0x140b9edaf: call     0x140b9e260  ; -> sBSMz1Sgq_aR.bhUMFZFj
+  0x140b9edec: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9ee47: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9ee91: call     0x140b9ea40  ; -> sBSMz1Sgq_aR.c188v4y
+  0x140b9eec0: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9eee0: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ef07: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ef90: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9efc2: jmp      0x140b9ebc0  ; -> sBSMz1Sgq_aR.uZL98xYokiW
+
+==== sBSMz1Sgq_aR.uRQ_4h2  0x140b9e840..0x140b9ea40 (512 bytes)
+  0x140b9e8b2: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140b9e8c4: lea      rdx, [rip + 0x1cfb5]  ; @0x140bbb880 'I;f'
+  0x140b9e902: call     0x14000c960  ; -> runtime.mapaccess2_faststr
+  0x140b9e940: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9e964: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9e9ea: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9ea16: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9ea2a: jmp      0x140b9e840  ; -> sBSMz1Sgq_aR.uRQ_4h2
+
+==== sBSMz1Sgq_aR.c188v4y  0x140b9ea40..0x140b9ebc0 (384 bytes)
+  0x140b9ea8b: call     0x14006b220  ; -> runtime.slicebytetostring
+  0x140b9eaaa: call     0x14006b7a0  ; -> runtime.intstring
+  0x140b9eac1: call     0x14006ab00  ; -> runtime.concatstring2
+  0x140b9eac6: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b9eacb: lea      rbx, [rip + 0x6c928e]  ; @0x141267d60 '`}&A'
+  0x140b9eaf1: call     0x14009cfc0  ; -> internal/sync.(*HashTrieMap[go.shape.interface {},go.shape.interface {}]).LoadOrStore
+  0x140b9eb20: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9eb47: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9eb95: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9ebae: jmp      0x140b9ea40  ; -> sBSMz1Sgq_aR.c188v4y
+
+==== sBSMz1Sgq_aR.u7E6Dzs9  0x140b9efe0..0x140b9f4c0 (1248 bytes)
+  0x140b9f021: call     0x140ba22a0  ; -> sBSMz1Sgq_aR.lyFQOxz
+  0x140b9f034: lea      rdx, [rip + 0x1c885]  ; @0x140bbb8c0 'I;f'
+  0x140b9f060: mov      eax, 0x10
+  0x140b9f071: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b9f080: call     0x140085500  ; -> runtime.makemap_small
+  0x140b9f0a3: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9f0b2: call     0x140085500  ; -> runtime.makemap_small
+  0x140b9f0d8: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9f0fa: call     0x140b682e0  ; -> www.velocidex.com/golang/go-pe.(*IMAGE_NT_HEADERS).ExportTable
+  0x140b9f143: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9f159: call     0x14000b9c0  ; -> runtime.mapassign_fast32
+  0x140b9f190: call     0x14000b9c0  ; -> runtime.mapassign_fast32
+  0x140b9f1e0: call     0x1400d9660  ; -> strings.ToLower
+  0x140b9f206: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9f270: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9f2a0: call     0x14006ab00  ; -> runtime.concatstring2
+  0x140b9f2d0: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9f2f7: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9f370: call     0x140022260  ; -> runtime.newobject
+  0x140b9f395: call     0x140ba1e60  ; -> sBSMz1Sgq_aR.(*jaSgNycjAXKT).ReadAt
+  0x140b9f408: call     0x1400e0240  ; -> strconv.Atoi
+  0x140b9f447: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9f47a: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9f4a0: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9f4b4: jmp      0x140b9efe0  ; -> sBSMz1Sgq_aR.u7E6Dzs9
+
+==== sBSMz1Sgq_aR.bhUMFZFj  0x140b9e260..0x140b9e460 (512 bytes)
+  0x140b9e2fb: mov      esi, 0x10
+  0x140b9e303: call     0x140b9dfa0  ; -> sBSMz1Sgq_aR.hnCxum7ue
+  0x140b9e311: call     0x14020eca0  ; -> crypto/aes.NewCipher
+  0x140b9e31f: mov      ecx, 0xc
+  0x140b9e324: call     0x14016dd40  ; -> crypto/cipher.NewGCMWithNonceSize
+  0x140b9e3a7: mov      r8d, 0xc
+  0x140b9e41a: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9e44c: jmp      0x140b9e260  ; -> sBSMz1Sgq_aR.bhUMFZFj
+
+==== sBSMz1Sgq_aR.LB_r3c4  0x140b9dd20..0x140b9dfa0 (640 bytes)
+  0x140b9dd6f: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9dd9a: mov      ebx, 0x80000
+  0x140b9dda1: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b9ddae: mov      qword ptr [rsp + 0xd0], 0x80000
+  0x140b9ddba: mov      qword ptr [rsp + 0xd8], 0x80000
+  0x140b9de16: call     0x1400880c0  ; -> runtime.rand
+  0x140b9de38: lea      rdx, [rip + 0x1d801]  ; sBSMz1Sgq_aR.LB_r3c4.func1
+  0x140b9de82: call     0x140bb4680  ; -> sBSMz1Sgq_aR.caSts07RH
+  0x140b9df0f: call     0x1400880c0  ; -> runtime.rand
+  0x140b9df30: call     0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C
+  0x140b9df6b: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9df80: jmp      0x140b9dd20  ; -> sBSMz1Sgq_aR.LB_r3c4
+
+==== sBSMz1Sgq_aR.hnCxum7ue  0x140b9dfa0..0x140b9e260 (704 bytes)
+  0x140b9e019: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9e060: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b9e08c: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9e0ca: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9e100: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9e140: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9e173: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9e18d: call     0x14006b220  ; -> runtime.slicebytetostring
+  0x140b9e1d9: mov      r11d, 0x20
+  0x140b9e1e0: call     0x140525b40  ; -> crypto/hkdf.Key[go.shape.interface { BlockSize() int; Reset(); Size() int; Sum([]uint8) []uint8; Write([]uint8) (int, error) }]
+  0x140b9e220: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9e252: jmp      0x140b9dfa0  ; -> sBSMz1Sgq_aR.hnCxum7ue
+
+==== sBSMz1Sgq_aR.lk2rQ5C  0x140b9db20..0x140b9dd20 (512 bytes)
+  0x140b9db6c: call     0x14000b720  ; -> runtime.mapaccess1_fast32
+  0x140b9db8c: call     0x14000b9c0  ; -> runtime.mapassign_fast32
+  0x140b9dbc5: call     0x1400260c0  ; -> runtime.mapIterStart
+  0x140b9dbda: call     0x140026120  ; -> runtime.mapIterNext
+  0x140b9dc0b: call     0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C
+  0x140b9dc19: mov      ebx, 0x100001
+  0x140b9dc20: call     0x140ba8240  ; -> sBSMz1Sgq_aR.jUj9dPTpJG
+  0x140b9dc33: lea      rcx, [rip + 0x1d9c6]  ; @0x140bbb600 'I;f'
+  0x140b9dc63: call     0x1403acc80  ; -> golang.org/x/sys/windows.GetExitCodeProcess
+  0x140b9dc7c: mov      ebx, 0xffffffff
+  0x140b9dc81: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b9dc8b: mov      rbx, 0xffffffffffffffff
+  0x140b9dc92: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9dcd6: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9dcf2: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9dd05: jmp      0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C

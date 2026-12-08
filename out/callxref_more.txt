@@ -1,0 +1,17 @@
+=== 0x140563380  (3 refs)
+  jmp @0x140563420  in ibhoNvwwrT.(*E7MsSI).EndSession
+  call @0x140b9b0ed  in sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY
+  call @0x140b9b183  in sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+=== 0x14099e780  (2 refs)
+  call @0x14099dcef  in oa6PJZhd_qo.(*VL8ZAdDIdzZN).Run
+  jmp @0x14099f359  in oa6PJZhd_qo.(*VL8ZAdDIdzZN).gKgupKAqeczV
+=== 0x14099f460  (2 refs)
+  call @0x14099ec60  in oa6PJZhd_qo.(*VL8ZAdDIdzZN).gKgupKAqeczV
+  jmp @0x14099f662  in oa6PJZhd_qo.rMp8T1o
+=== 0x140c12220  (0 refs)
+=== 0x140c1ae20  (2 refs)
+  jmp @0x140c1afe8  in wkZTAKy0.(*JociPuB0o).HandleHeartbeat
+  call @0x140c2af55  in wkZTAKy0.(*XC90jGcga).q4qCqio.func1
+=== 0x140c25da0  (2 refs)
+  call @0x140c211c1  in wkZTAKy0.(*XC90jGcga).HandleConnection
+  jmp @0x140c25f26  in wkZTAKy0.(*JociPuB0o).BindSessionBuild

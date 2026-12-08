@@ -1,0 +1,18 @@
+t=+0.00s memloop start: duration=13s interval=500ms procs=explorer.exe patterns=['ÿ%']
+t=+0.00s note: MEM_IMAGE regions skipped; PE headers reported by address; exec regions reported when they appear; other pattern hits reported only when new after the first complete pass
+t=+0.01s pid=5252 explorer.exe started
+t=+1.13s note: pass took 1.13s, longer than the interval
+t=+2.24s note: pass took 1.10s, longer than the interval
+t=+3.35s note: pass took 1.11s, longer than the interval
+t=+4.45s note: pass took 1.10s, longer than the interval
+t=+5.56s note: pass took 1.11s, longer than the interval
+t=+6.66s note: pass took 1.10s, longer than the interval
+t=+7.76s note: pass took 1.10s, longer than the interval
+t=+8.85s note: pass took 1.09s, longer than the interval
+t=+9.94s note: pass took 1.09s, longer than the interval
+t=+11.03s note: pass took 1.09s, longer than the interval
+t=+11.44s pid=5252 explorer.exe b'\xff%' new @0x142143a7 region base=0x14180000 size=0x514000 alloc=0x14180000 type=PRIVATE prot=RW | .........................%...........@...@...@...........@......."
+t=+12.12s note: pass took 1.09s, longer than the interval
+t=+13.21s note: pass took 1.09s, longer than the interval
+t=+13.21s summary pid=5252 explorer.exe: exec regions=11 PE headers=0 hits(exec/new)=[1, 0] tracked allocations=0
+t=+13.21s memloop done

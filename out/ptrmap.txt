@@ -1,0 +1,202 @@
+image base 0x2955abc0000, modules 156, pointers into modules: 173
+      85  client.dll
+      22  KERNELBASE.dll
+      15  tier0.dll
+      10  engine2.dll
+       6  KERNEL32.DLL
+       6  ntdll.dll
+       6  nvapi64.dll
+       4  materialsystem2.dll
+       3  filesystem_stdio.dll
+       3  panorama.dll
+       2  kernel.appcore.dll
+       2  steam_api64.dll
+       1  advapi32.dll
+       1  networksystem.dll
+       1  schemasystem.dll
+       1  soundsystem.dll
+       1  inputsystem.dll
+       1  DXGI.DLL
+       1  d3d11.dll
+       1  bcrypt.dll
+       1  CRYPTBASE.DLL
+
+IAT-like runs (>= 6 consecutive module pointers):
+run at rva 0x1e368f0, 34 entries
+    01e368f0 -> client.dll+0x41d88d0 (near InstallSchemaBindings+0x1ee660)
+    01e368f8 -> client.dll+0x71fa408 (near InstallSchemaBindings+0x3210198)
+    01e36900 -> client.dll+0x1bcd5b0
+    01e36908 -> client.dll+0x1bc0180
+    01e36910 -> client.dll+0x6dd7579 (near InstallSchemaBindings+0x2ded309)
+    01e36918 -> client.dll+0x1db8780
+    01e36920 -> client.dll+0x3e79000 (near ExtractModuleMetadata+0x2041d00)
+    01e36928 -> client.dll+0x1c01210
+    01e36930 -> client.dll+0x21f3d90 (near ExtractModuleMetadata+0x3bca90)
+    01e36938 -> client.dll+0x21f3d20 (near ExtractModuleMetadata+0x3bca20)
+    01e36940 -> client.dll+0x3bbe650 (near ExtractModuleMetadata+0x1d87350)
+    01e36948 -> client.dll+0x65c5920 (near InstallSchemaBindings+0x25db6b0)
+    01e36950 -> client.dll+0x21c9100 (near ExtractModuleMetadata+0x391e00)
+    01e36958 -> client.dll+0x1b3b490
+    01e36960 -> client.dll+0x1b4f1e0
+    01e36968 -> client.dll+0x2d2d860 (near ExtractModuleMetadata+0xef6560)
+    01e36970 -> client.dll+0x1f7d940 (near ExtractModuleMetadata+0x146640)
+    01e36978 -> client.dll+0x1b4e800
+    01e36980 -> client.dll+0x1c4bf60
+    01e36988 -> client.dll+0x3d195c0 (near ExtractModuleMetadata+0x1ee22c0)
+    01e36990 -> client.dll+0x1bf2150
+    01e36998 -> client.dll+0x3bd8d10 (near ExtractModuleMetadata+0x1da1a10)
+    01e369a0 -> client.dll+0x1dbc5c0
+    01e369a8 -> client.dll+0x1e165a0
+    01e369b0 -> client.dll+0x1e17770
+    01e369b8 -> client.dll+0x69a5210 (near InstallSchemaBindings+0x29bafa0)
+    01e369c0 -> client.dll+0x1f843c0 (near ExtractModuleMetadata+0x14d0c0)
+    01e369c8 -> client.dll+0x1f7eec0 (near ExtractModuleMetadata+0x147bc0)
+    01e369d0 -> client.dll+0x3032c30 (near ExtractModuleMetadata+0x11fb930)
+    01e369d8 -> client.dll+0x2065570 (near ExtractModuleMetadata+0x22e270)
+    01e369e0 -> client.dll+0x71fa448 (near InstallSchemaBindings+0x32101d8)
+    01e369e8 -> client.dll+0x6cbfd0
+    01e369f0 -> client.dll+0x6cb350
+    01e369f8 -> client.dll+0x71fa440 (near InstallSchemaBindings+0x32101d0)
+run at rva 0x1e36a10, 27 entries
+    01e36a10 -> client.dll+0x3820600 (near ExtractModuleMetadata+0x19e9300)
+    01e36a18 -> client.dll+0x37e7670 (near ExtractModuleMetadata+0x19b0370)
+    01e36a20 -> client.dll+0x37d79b0 (near ExtractModuleMetadata+0x19a06b0)
+    01e36a28 -> client.dll+0x3c19900 (near ExtractModuleMetadata+0x1de2600)
+    01e36a30 -> client.dll+0x37d3730 (near ExtractModuleMetadata+0x199c430)
+    01e36a38 -> client.dll+0x705faf0 (near InstallSchemaBindings+0x3075880)
+    01e36a40 -> client.dll+0x705f9d0 (near InstallSchemaBindings+0x3075760)
+    01e36a48 -> client.dll+0x3800000 (near ExtractModuleMetadata+0x19c8d00)
+    01e36a50 -> client.dll+0x37f05a0 (near ExtractModuleMetadata+0x19b92a0)
+    01e36a58 -> client.dll+0x3c13ec0 (near ExtractModuleMetadata+0x1ddcbc0)
+    01e36a60 -> client.dll+0x7062ab0 (near InstallSchemaBindings+0x3078840)
+    01e36a68 -> client.dll+0xa18740
+    01e36a70 -> client.dll+0x380be80 (near ExtractModuleMetadata+0x19d4b80)
+    01e36a78 -> client.dll+0x37d7790 (near ExtractModuleMetadata+0x19a0490)
+    01e36a80 -> client.dll+0x37b8f90 (near ExtractModuleMetadata+0x1981c90)
+    01e36a88 -> client.dll+0x6f8aea0 (near InstallSchemaBindings+0x2fa0c30)
+    01e36a90 -> client.dll+0x71fb6c0 (near InstallSchemaBindings+0x3211450)
+    01e36a98 -> client.dll+0x59e83c0 (near InstallSchemaBindings+0x19fe150)
+    01e36aa0 -> client.dll+0x59e83c0 (near InstallSchemaBindings+0x19fe150)
+    01e36aa8 -> client.dll+0x1be6a50
+    01e36ab0 -> client.dll+0x31a4300 (near ExtractModuleMetadata+0x136d000)
+    01e36ab8 -> client.dll+0x3da1790 (near ExtractModuleMetadata+0x1f6a490)
+    01e36ac0 -> client.dll+0x3816070 (near ExtractModuleMetadata+0x19ded70)
+    01e36ac8 -> client.dll+0x38275f0 (near ExtractModuleMetadata+0x19f02f0)
+    01e36ad0 -> client.dll+0x3b8fd10 (near ExtractModuleMetadata+0x1d58a10)
+    01e36ad8 -> client.dll+0x3f82710 (near ExtractModuleMetadata+0x214b410)
+    01e36ae0 -> client.dll+0x3795620 (near ExtractModuleMetadata+0x195e320)
+run at rva 0x1e36b48, 6 entries
+    01e36b48 -> client.dll+0xe3d450
+    01e36b50 -> client.dll+0x3891f80 (near ExtractModuleMetadata+0x1a5ac80)
+    01e36b58 -> client.dll+0x434bb60 (near InstallSchemaBindings+0x3618f0)
+    01e36b60 -> client.dll+0xe48640
+    01e36b68 -> client.dll+0x3b7f1e0 (near ExtractModuleMetadata+0x1d47ee0)
+    01e36b70 -> client.dll+0x65e7e70 (near InstallSchemaBindings+0x25fdc00)
+run at rva 0x1e36e10, 10 entries
+    01e36e10 -> panorama.dll+0x16d830 (near CreatePanoramaUIEngineInternal+0xcb830)
+    01e36e18 -> schemasystem.dll+0x6a920 (near GetResourceManifests+0x35af0)
+    01e36e20 -> steam_api64.dll!GetHSteamUser
+    01e36e28 -> tier0.dll+0x13bd70 (near MiniDumpCommentEnsureOSDescription+0x500)
+    01e36e30 -> tier0.dll+0x4c35c8 (near g_flConfigMaxCoord+0x4fac)
+    01e36e38 -> tier0.dll+0x4c35c0 (near g_flConfigMaxCoord+0x4fa4)
+    01e36e40 -> tier0.dll!??0KeyValues@@QEAA@PEBDPEAVIKeyValuesSystem@@_N@Z
+    01e36e48 -> tier0.dll!??1KeyValues@@QEAA@XZ
+    01e36e50 -> tier0.dll!?SetInt@KeyValues@@QEAAXPEBDH@Z
+    01e36e58 -> tier0.dll!?SetFloat@KeyValues@@QEAAXPEBDM@Z
+run at rva 0x217adb0, 7 entries
+    0217adb0 -> DXGI.DLL!CreateDXGIFactory1
+    0217adb8 -> nvapi64.dll!nvapi_QueryInterface
+    0217adc0 -> nvapi64.dll+0xea4e0
+    0217adc8 -> nvapi64.dll+0xeaa40
+    0217add0 -> nvapi64.dll+0x178cf0 (near nvapi_QueryInterface+0x75ef0)
+    0217add8 -> nvapi64.dll+0x18fa00 (near nvapi_QueryInterface+0x8cc00)
+    0217ade0 -> nvapi64.dll+0x1894d0 (near nvapi_QueryInterface+0x866d0)
+run at rva 0x22c54c8, 6 entries
+    022c54c8 -> KERNELBASE.dll!VirtualAlloc2FromApp
+    022c54d0 -> ntdll.dll!NtAllocateVirtualMemoryEx
+    022c54d8 -> ntdll.dll!RtlGetCurrentProcessorNumberEx
+    022c54e0 -> KERNEL32.DLL!GetNumaProcessorNodeEx
+    022c54e8 -> KERNEL32.DLL!GetNumaNodeProcessorMaskEx
+    022c54f0 -> KERNEL32.DLL!GetNumaProcessorNode
+
+executable stub sections:
+section .text2 rva=0x22ec000 size=0x1000
+  022ec0d3 jmp 0x9970
+  022ec1c2 mov rax,[0x22d8db8] -> 0x20 ; then 4c8d3c0149
+  022ec2a1 mov rax,[0x22d8db0] -> 0x10000 ; then 48c1e00449
+  022ec397 jmp 0x22ec63d
+  022ec3d2 jmp 0x22ec219
+  022ec501 jmp 0x22ec6fb
+section .rwx rva=0x22ee000 size=0x2d0000
+  022fe86c jmp 0x46322bdf
+  022fe923 jmp 0x22fe9e8
+  022fea7d jmp 0x22ff38c
+  022feab3 jmp 0x3886ec7
+  022feb0e jmp 0xa946f22
+  022febbe jmp 0x9e46fd2
+  022fec15 jmp 0x22ff38c
+  022fec46 jmp 0x22feb9e
+  022fec59 jmp 0x949706d
+  022fece8 jmp 0x22ff34a
+  022fecf7 jmp 0x22ff34a
+  022fed00 jmp 0x22ff34a
+  022fed29 jmp 0x879713d
+  022fedab jmp 0x22feff6
+  022fedcf jmp 0x7bd71e3
+  022fedf3 jmp 0x-4ec0d0fd
+  022fee29 jmp 0x763723d
+  022feea8 jmp 0x22ff341
+  022feec5 jmp 0x22fefdd
+  022feef1 jmp 0x69b7305
+  022fef3b jmp 0x22fefd5
+  022fef5f jmp 0x62d7373
+  022ff006 jmp 0x586741a
+  022ff052 jmp 0x22ff0e3
+  022ff070 jmp 0x51c7484
+  022ff0f9 jmp 0x4a9750d
+  022ff1a0 jmp 0x40275b4
+  022ff249 jmp 0x359765d
+  022ff29a jmp 0x30876ae
+  022ff376 jmp 0x3e7faf0
+  022ff481 jmp 0x7cf175cf
+  022ff4a2 jmp 0x7cf175f0
+  022ff5c9 jmp 0x27217717
+  022ff5f4 jmp 0x22ff621
+  022ff612 jmp 0x32f17760
+  022ff622 jmp 0x4c2eff70
+  022ff724 jmp 0x7ec25c6
+  022ff76d jmp 0x231ce4b
+  022ff772 jmp 0x235fc14
+  022ff817 jmp 0x11f17964
+  022ff87b jmp 0x22ff88e
+  022ff8c7 jmp 0x4b1a8214
+  022ff99f jmp 0x-7cda8513
+  022ffb68 jmp 0x26327d4
+  022ffc91 jmp 0x-7c997829
+  022ffd6e jmp 0x22ffe63
+  022ffe51 jmp 0x2300256
+  022ffec8 jmp 0x22fff4d
+  022fff6c jmp 0x-540e7f46
+  023001c0 jmp 0x42f1830d
+  023001e2 jmp 0xf68330
+  0230028d jmp 0x4c1d8bdb
+  023002d3 jmp 0x2300318
+  02300323 jmp 0x2300348
+  0230032d jmp 0x45e389e7
+  0230034b jmp 0x4c020c98
+  0230041e jmp 0x4c032d6b
+  02300435 jmp 0x230043b
+  02300473 jmp 0x4f0b35c4
+  023004ab jmp 0x4c080dfc
+  023004d3 jmp 0x-1a0e79e0
+  023004f6 jmp 0x4a4b9043
+  0230052d jmp 0x4a498e98
+  02300569 jmp 0x2300575
+section .text3 rva=0x25be000 size=0x1000
+section .text4 rva=0x25c0000 size=0x1000
+  025c01e7 mov rax,0x2955d17f098 -> 0x2955d17f098 ; then c60001b8
+  025c0204 mov rax,0x2955d180404 -> 0x2955d180404 ; then ffd0f7d0
+  025c0256 mov rax,0x2955d180974 -> 0x2955d180974 ; then baffff1f
+  025c029e mov rax,0x2955d180398 -> 0x2955d180398 ; then 31d241b9
+  025c02c7 mov rax,0x2955d180434 -> 0x2955d180434 ; then 31d2ffd0
+  025c093c jmp 0x115c0941

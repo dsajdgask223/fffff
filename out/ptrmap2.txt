@@ -1,0 +1,427 @@
+image base 0x2955abc0000, modules 156, pointers into modules: 403
+     159  KERNEL32.DLL
+      85  client.dll
+      34  ntdll.dll
+      26  USER32.dll
+      25  KERNELBASE.dll
+      15  tier0.dll
+      10  engine2.dll
+       7  WS2_32.dll
+       7  IMM32.DLL
+       6  nvapi64.dll
+       4  advapi32.dll
+       4  materialsystem2.dll
+       3  filesystem_stdio.dll
+       3  panorama.dll
+       2  nvgpucomp64.dll
+       2  kernel.appcore.dll
+       2  steam_api64.dll
+       1  WINMM.dll
+       1  networksystem.dll
+       1  schemasystem.dll
+       1  soundsystem.dll
+       1  inputsystem.dll
+       1  DXGI.DLL
+       1  d3d11.dll
+       1  bcrypt.dll
+       1  CRYPTBASE.DLL
+
+IAT-like runs (>= 6 consecutive module pointers):
+run at rva 0x19173d8, 7 entries
+    019173d8 -> WS2_32.dll!WSAStartup
+    019173e0 -> WS2_32.dll!closesocket
+    019173e8 -> WS2_32.dll!connect
+    019173f0 -> WS2_32.dll!recv
+    019173f8 -> WS2_32.dll!send
+    01917400 -> WS2_32.dll!setsockopt
+    01917408 -> WS2_32.dll!socket
+run at rva 0x1917440, 7 entries
+    01917440 -> KERNEL32.DLL!CompareStringW
+    01917448 -> KERNEL32.DLL!CreateFileA
+    01917450 -> KERNEL32.DLL!CreateFileMappingA
+    01917458 -> KERNEL32.DLL!CreateFileW
+    01917460 -> KERNEL32.DLL!CreatePipe
+    01917468 -> KERNEL32.DLL!CreateProcessW
+    01917470 -> KERNEL32.DLL!CreateSemaphoreA
+run at rva 0x1917488, 51 entries
+    01917488 -> KERNEL32.DLL!CreateWaitableTimerExW
+    01917490 -> KERNEL32.DLL!CreateWaitableTimerW
+    01917498 -> ntdll.dll!RtlDeleteCriticalSection
+    019174a0 -> KERNEL32.DLL!DeleteFileA
+    019174a8 -> KERNEL32.DLL!DuplicateHandle
+    019174b0 -> ntdll.dll!RtlEncodePointer
+    019174b8 -> ntdll.dll!RtlEnterCriticalSection
+    019174c0 -> KERNEL32.DLL!EnumSystemLocalesW
+    019174c8 -> KERNEL32.DLL!ExitProcess
+    019174d0 -> ntdll.dll!RtlExitUserThread
+    019174d8 -> KERNEL32.DLL!FindClose
+    019174e0 -> KERNEL32.DLL!FindFirstFileA
+    019174e8 -> KERNEL32.DLL!FindFirstFileExW
+    019174f0 -> KERNEL32.DLL!FindFirstFileW
+    019174f8 -> KERNEL32.DLL!FindNextFileA
+    01917500 -> KERNEL32.DLL!FindNextFileW
+    01917508 -> KERNEL32.DLL!FlsAlloc
+    01917510 -> KERNEL32.DLL!FlsFree
+    01917518 -> KERNEL32.DLL!FlsGetValue
+    01917520 -> KERNEL32.DLL!FlsSetValue
+    01917528 -> KERNEL32.DLL!FlushFileBuffers
+    01917530 -> KERNEL32.DLL!FlushInstructionCache
+    01917538 -> KERNEL32.DLL!FormatMessageA
+    01917540 -> KERNEL32.DLL!FreeEnvironmentStringsW
+    01917548 -> KERNEL32.DLL!FreeLibrary
+    01917550 -> KERNEL32.DLL!FreeLibraryAndExitThread
+    01917558 -> KERNEL32.DLL!GetACP
+    01917560 -> KERNEL32.DLL!GetActiveProcessorCount
+    01917568 -> KERNEL32.DLL!GetCPInfo
+    01917570 -> KERNEL32.DLL!GetCommandLineA
+    01917578 -> KERNEL32.DLL!GetCommandLineW
+    01917580 -> KERNEL32.DLL!GetConsoleMode
+    01917588 -> KERNEL32.DLL!GetConsoleOutputCP
+    01917590 -> KERNEL32.DLL!GetConsoleScreenBufferInfo
+    01917598 -> KERNEL32.DLL!GetCurrentProcess
+    019175a0 -> KERNEL32.DLL!GetCurrentProcessId
+    019175a8 -> ntdll.dll!RtlGetCurrentProcessorNumber
+    019175b0 -> KERNEL32.DLL!GetCurrentThread
+    019175b8 -> KERNEL32.DLL!GetCurrentThreadId
+    019175c0 -> KERNEL32.DLL!GetDateFormatW
+    019175c8 -> KERNEL32.DLL!GetEnvironmentStringsW
+    019175d0 -> KERNEL32.DLL!GetEnvironmentVariableA
+    019175d8 -> KERNEL32.DLL!GetExitCodeProcess
+    019175e0 -> KERNEL32.DLL!GetFileAttributesExW
+    019175e8 -> KERNEL32.DLL!GetFileAttributesW
+    019175f0 -> KERNEL32.DLL!GetFileInformationByHandle
+    019175f8 -> KERNEL32.DLL!GetFileInformationByHandleEx
+    01917600 -> KERNEL32.DLL!GetFileSize
+    01917608 -> KERNEL32.DLL!GetFileSizeEx
+    01917610 -> KERNEL32.DLL!GetFileType
+    01917618 -> KERNEL32.DLL!GetLargePageMinimum
+run at rva 0x1917630, 116 entries
+    01917630 -> KERNEL32.DLL!GetLogicalProcessorInformation
+    01917638 -> KERNEL32.DLL!GetModuleFileNameW
+    01917640 -> KERNEL32.DLL!GetModuleHandleA
+    01917648 -> KERNEL32.DLL!GetModuleHandleExW
+    01917650 -> KERNEL32.DLL!GetModuleHandleW
+    01917658 -> KERNEL32.DLL!GetNativeSystemInfo
+    01917660 -> KERNEL32.DLL!GetNumaHighestNodeNumber
+    01917668 -> KERNEL32.DLL!GetNumaNodeProcessorMask
+    01917670 -> KERNEL32.DLL!GetOEMCP
+    01917678 -> KERNEL32.DLL!GetProcAddress
+    01917680 -> KERNEL32.DLL!GetProcessHeap
+    01917688 -> KERNEL32.DLL!GetProcessTimes
+    01917690 -> KERNEL32.DLL!GetStartupInfoW
+    01917698 -> KERNEL32.DLL!GetStdHandle
+    019176a0 -> KERNEL32.DLL!GetStringTypeW
+    019176a8 -> KERNEL32.DLL!GetSystemInfo
+    019176b0 -> KERNEL32.DLL!GetSystemTimeAsFileTime
+    019176b8 -> KERNEL32.DLL!GetTempFileNameA
+    019176c0 -> KERNEL32.DLL!GetTempPathA
+    019176c8 -> KERNEL32.DLL!GetThreadContext
+    019176d0 -> KERNEL32.DLL!GetThreadId
+    019176d8 -> KERNEL32.DLL!GetThreadPriority
+    019176e0 -> KERNEL32.DLL!GetTickCount64
+    019176e8 -> KERNEL32.DLL!GetTimeFormatW
+    019176f0 -> KERNEL32.DLL!GetTimeZoneInformation
+    019176f8 -> KERNEL32.DLL!GetUserDefaultLCID
+    01917700 -> KERNEL32.DLL!GlobalAlloc
+    01917708 -> KERNEL32.DLL!GlobalFree
+    01917710 -> KERNEL32.DLL!GlobalLock
+    01917718 -> KERNEL32.DLL!GlobalMemoryStatusEx
+    01917720 -> KERNEL32.DLL!GlobalSize
+    01917728 -> KERNEL32.DLL!GlobalUnWire
+    01917730 -> ntdll.dll!RtlAllocateHeap
+    01917738 -> KERNEL32.DLL!HeapFree
+    01917740 -> KERNEL32.DLL!HeapQueryInformation
+    01917748 -> ntdll.dll!RtlReAllocateHeap
+    01917750 -> ntdll.dll!RtlSizeHeap
+    01917758 -> KERNELBASE.dll!InitOnceExecuteOnce
+    01917760 -> ntdll.dll!RtlInitializeConditionVariable
+    01917768 -> ntdll.dll!RtlInitializeCriticalSection
+    01917770 -> KERNEL32.DLL!InitializeCriticalSectionEx
+    01917778 -> ntdll.dll!RtlInitializeSListHead
+    01917780 -> ntdll.dll!RtlInitializeConditionVariable
+    01917788 -> ntdll.dll!RtlInterlockedFlushSList
+    01917790 -> ntdll.dll!RtlInterlockedPushEntrySList
+    01917798 -> KERNEL32.DLL!IsDebuggerPresent
+    019177a0 -> KERNEL32.DLL!IsProcessorFeaturePresent
+    019177a8 -> KERNEL32.DLL!IsValidCodePage
+    019177b0 -> KERNEL32.DLL!IsValidLocale
+    019177b8 -> KERNEL32.DLL!K32EnumProcessModules
+    019177c0 -> KERNEL32.DLL!K32GetModuleBaseNameA
+    019177c8 -> KERNEL32.DLL!K32GetProcessMemoryInfo
+    019177d0 -> KERNEL32.DLL!LCMapStringW
+    019177d8 -> ntdll.dll!RtlLeaveCriticalSection
+    019177e0 -> KERNEL32.DLL!LoadLibraryA
+    019177e8 -> KERNEL32.DLL!LoadLibraryExW
+    019177f0 -> KERNEL32.DLL!LoadLibraryW
+    019177f8 -> KERNEL32.DLL!LocalFree
+    01917800 -> KERNEL32.DLL!MapViewOfFile
+    01917808 -> KERNEL32.DLL!MapViewOfFileEx
+    01917810 -> KERNEL32.DLL!MultiByteToWideChar
+    01917818 -> KERNEL32.DLL!OpenThread
+    01917820 -> KERNEL32.DLL!OutputDebugStringA
+    01917828 -> KERNEL32.DLL!OutputDebugStringW
+    01917830 -> KERNEL32.DLL!QueryPerformanceCounter
+    01917838 -> KERNEL32.DLL!QueryPerformanceFrequency
+    01917840 -> KERNEL32.DLL!QueryThreadCycleTime
+    01917848 -> KERNEL32.DLL!RaiseException
+    01917850 -> KERNEL32.DLL!ReadConsoleW
+    01917858 -> KERNEL32.DLL!ReadFile
+    01917860 -> ntdll.dll!RtlReleaseSRWLockExclusive
+    01917868 -> ntdll.dll!RtlReleaseSRWLockShared
+    01917870 -> KERNEL32.DLL!ReleaseSemaphore
+    01917878 -> KERNEL32.DLL!ResumeThread
+    01917880 -> KERNEL32.DLL!RtlCaptureContext
+    01917888 -> ntdll.dll!RtlCaptureStackBackTrace
+    01917890 -> KERNEL32.DLL!RtlLookupFunctionEntry
+    01917898 -> KERNEL32.DLL!RtlPcToFileHeader
+    019178a0 -> KERNEL32.DLL!RtlUnwind
+    019178a8 -> KERNEL32.DLL!RtlUnwindEx
+    019178b0 -> KERNEL32.DLL!RtlVirtualUnwind
+    019178b8 -> KERNEL32.DLL!SetConsoleCtrlHandler
+    019178c0 -> KERNEL32.DLL!SetEndOfFile
+    019178c8 -> KERNEL32.DLL!SetEnvironmentVariableW
+    019178d0 -> KERNEL32.DLL!SetFilePointerEx
+    019178d8 -> KERNEL32.DLL!SetLastError
+    019178e0 -> KERNEL32.DLL!SetStdHandle
+    019178e8 -> KERNEL32.DLL!SetThreadContext
+    019178f0 -> KERNEL32.DLL!SetThreadPriority
+    019178f8 -> KERNEL32.DLL!SetUnhandledExceptionFilter
+    01917900 -> KERNEL32.DLL!SetWaitableTimer
+    01917908 -> KERNEL32.DLL!Sleep
+    01917910 -> KERNELBASE.dll!SleepConditionVariableSRW
+    01917918 -> KERNEL32.DLL!SuspendThread
+    01917920 -> KERNEL32.DLL!SwitchToThread
+    01917928 -> KERNEL32.DLL!TerminateProcess
+    01917930 -> KERNEL32.DLL!Thread32First
+    01917938 -> KERNEL32.DLL!Thread32Next
+    01917940 -> ntdll.dll!RtlTryAcquireSRWLockExclusive
+    01917948 -> KERNEL32.DLL!UnhandledExceptionFilter
+    01917950 -> KERNEL32.DLL!UnmapViewOfFile
+    01917958 -> ntdll.dll!VerSetConditionMask
+    01917960 -> KERNEL32.DLL!VerifyVersionInfoA
+    01917968 -> KERNEL32.DLL!VerifyVersionInfoW
+    01917970 -> KERNEL32.DLL!VirtualAlloc
+    01917978 -> KERNEL32.DLL!VirtualFree
+    01917980 -> KERNEL32.DLL!VirtualProtect
+    01917988 -> KERNEL32.DLL!VirtualQuery
+    01917990 -> KERNEL32.DLL!WaitForSingleObject
+    01917998 -> KERNEL32.DLL!WaitForSingleObjectEx
+    019179a0 -> ntdll.dll!RtlWakeAllConditionVariable
+    019179a8 -> ntdll.dll!RtlWakeConditionVariable
+    019179b0 -> KERNEL32.DLL!WideCharToMultiByte
+    019179b8 -> KERNEL32.DLL!WriteConsoleA
+    019179c0 -> KERNEL32.DLL!WriteConsoleW
+    019179c8 -> KERNEL32.DLL!WriteFile
+run at rva 0x1917a20, 27 entries
+    01917a20 -> USER32.dll!CallWindowProcW
+    01917a28 -> USER32.dll!CloseClipboard
+    01917a30 -> ntdll.dll!NtdllDefWindowProc_W
+    01917a38 -> USER32.dll!EmptyClipboard
+    01917a40 -> USER32.dll!FindWindowExW
+    01917a48 -> USER32.dll!GetCapture
+    01917a50 -> USER32.dll!GetClientRect
+    01917a58 -> USER32.dll!GetClipboardData
+    01917a60 -> USER32.dll!GetForegroundWindow
+    01917a68 -> USER32.dll!GetKeyState
+    01917a70 -> USER32.dll!GetWindowLongPtrW
+    01917a78 -> USER32.dll!GetWindowTextW
+    01917a80 -> USER32.dll!GetWindowThreadProcessId
+    01917a88 -> USER32.dll!IsClipboardFormatAvailable
+    01917a90 -> USER32.dll!IsIconic
+    01917a98 -> USER32.dll!IsWindowVisible
+    01917aa0 -> USER32.dll!MessageBoxA
+    01917aa8 -> USER32.dll!OpenClipboard
+    01917ab0 -> USER32.dll!PostMessageW
+    01917ab8 -> USER32.dll!RegisterClipboardFormatW
+    01917ac0 -> USER32.dll!ReleaseCapture
+    01917ac8 -> USER32.dll!SendMessageW
+    01917ad0 -> USER32.dll!SetCapture
+    01917ad8 -> USER32.dll!SetClipboardData
+    01917ae0 -> USER32.dll!SetForegroundWindow
+    01917ae8 -> USER32.dll!SetWindowLongPtrW
+    01917af0 -> USER32.dll!ShowWindowAsync
+run at rva 0x1917b08, 6 entries
+    01917b08 -> IMM32.DLL!ImmAssociateContextEx
+    01917b10 -> IMM32.DLL!ImmGetContext
+    01917b18 -> IMM32.DLL!ImmNotifyIME
+    01917b20 -> IMM32.DLL!ImmReleaseContext
+    01917b28 -> IMM32.DLL!ImmSetCandidateWindow
+    01917b30 -> IMM32.DLL!ImmSetCompositionWindow
+run at rva 0x1e368f0, 34 entries
+    01e368f0 -> client.dll+0x41d88d0 (near InstallSchemaBindings+0x1ee660)
+    01e368f8 -> client.dll+0x71fa408 (near InstallSchemaBindings+0x3210198)
+    01e36900 -> client.dll+0x1bcd5b0
+    01e36908 -> client.dll+0x1bc0180
+    01e36910 -> client.dll+0x6dd7579 (near InstallSchemaBindings+0x2ded309)
+    01e36918 -> client.dll+0x1db8780
+    01e36920 -> client.dll+0x3e79000 (near ExtractModuleMetadata+0x2041d00)
+    01e36928 -> client.dll+0x1c01210
+    01e36930 -> client.dll+0x21f3d90 (near ExtractModuleMetadata+0x3bca90)
+    01e36938 -> client.dll+0x21f3d20 (near ExtractModuleMetadata+0x3bca20)
+    01e36940 -> client.dll+0x3bbe650 (near ExtractModuleMetadata+0x1d87350)
+    01e36948 -> client.dll+0x65c5920 (near InstallSchemaBindings+0x25db6b0)
+    01e36950 -> client.dll+0x21c9100 (near ExtractModuleMetadata+0x391e00)
+    01e36958 -> client.dll+0x1b3b490
+    01e36960 -> client.dll+0x1b4f1e0
+    01e36968 -> client.dll+0x2d2d860 (near ExtractModuleMetadata+0xef6560)
+    01e36970 -> client.dll+0x1f7d940 (near ExtractModuleMetadata+0x146640)
+    01e36978 -> client.dll+0x1b4e800
+    01e36980 -> client.dll+0x1c4bf60
+    01e36988 -> client.dll+0x3d195c0 (near ExtractModuleMetadata+0x1ee22c0)
+    01e36990 -> client.dll+0x1bf2150
+    01e36998 -> client.dll+0x3bd8d10 (near ExtractModuleMetadata+0x1da1a10)
+    01e369a0 -> client.dll+0x1dbc5c0
+    01e369a8 -> client.dll+0x1e165a0
+    01e369b0 -> client.dll+0x1e17770
+    01e369b8 -> client.dll+0x69a5210 (near InstallSchemaBindings+0x29bafa0)
+    01e369c0 -> client.dll+0x1f843c0 (near ExtractModuleMetadata+0x14d0c0)
+    01e369c8 -> client.dll+0x1f7eec0 (near ExtractModuleMetadata+0x147bc0)
+    01e369d0 -> client.dll+0x3032c30 (near ExtractModuleMetadata+0x11fb930)
+    01e369d8 -> client.dll+0x2065570 (near ExtractModuleMetadata+0x22e270)
+    01e369e0 -> client.dll+0x71fa448 (near InstallSchemaBindings+0x32101d8)
+    01e369e8 -> client.dll+0x6cbfd0
+    01e369f0 -> client.dll+0x6cb350
+    01e369f8 -> client.dll+0x71fa440 (near InstallSchemaBindings+0x32101d0)
+run at rva 0x1e36a10, 27 entries
+    01e36a10 -> client.dll+0x3820600 (near ExtractModuleMetadata+0x19e9300)
+    01e36a18 -> client.dll+0x37e7670 (near ExtractModuleMetadata+0x19b0370)
+    01e36a20 -> client.dll+0x37d79b0 (near ExtractModuleMetadata+0x19a06b0)
+    01e36a28 -> client.dll+0x3c19900 (near ExtractModuleMetadata+0x1de2600)
+    01e36a30 -> client.dll+0x37d3730 (near ExtractModuleMetadata+0x199c430)
+    01e36a38 -> client.dll+0x705faf0 (near InstallSchemaBindings+0x3075880)
+    01e36a40 -> client.dll+0x705f9d0 (near InstallSchemaBindings+0x3075760)
+    01e36a48 -> client.dll+0x3800000 (near ExtractModuleMetadata+0x19c8d00)
+    01e36a50 -> client.dll+0x37f05a0 (near ExtractModuleMetadata+0x19b92a0)
+    01e36a58 -> client.dll+0x3c13ec0 (near ExtractModuleMetadata+0x1ddcbc0)
+    01e36a60 -> client.dll+0x7062ab0 (near InstallSchemaBindings+0x3078840)
+    01e36a68 -> client.dll+0xa18740
+    01e36a70 -> client.dll+0x380be80 (near ExtractModuleMetadata+0x19d4b80)
+    01e36a78 -> client.dll+0x37d7790 (near ExtractModuleMetadata+0x19a0490)
+    01e36a80 -> client.dll+0x37b8f90 (near ExtractModuleMetadata+0x1981c90)
+    01e36a88 -> client.dll+0x6f8aea0 (near InstallSchemaBindings+0x2fa0c30)
+    01e36a90 -> client.dll+0x71fb6c0 (near InstallSchemaBindings+0x3211450)
+    01e36a98 -> client.dll+0x59e83c0 (near InstallSchemaBindings+0x19fe150)
+    01e36aa0 -> client.dll+0x59e83c0 (near InstallSchemaBindings+0x19fe150)
+    01e36aa8 -> client.dll+0x1be6a50
+    01e36ab0 -> client.dll+0x31a4300 (near ExtractModuleMetadata+0x136d000)
+    01e36ab8 -> client.dll+0x3da1790 (near ExtractModuleMetadata+0x1f6a490)
+    01e36ac0 -> client.dll+0x3816070 (near ExtractModuleMetadata+0x19ded70)
+    01e36ac8 -> client.dll+0x38275f0 (near ExtractModuleMetadata+0x19f02f0)
+    01e36ad0 -> client.dll+0x3b8fd10 (near ExtractModuleMetadata+0x1d58a10)
+    01e36ad8 -> client.dll+0x3f82710 (near ExtractModuleMetadata+0x214b410)
+    01e36ae0 -> client.dll+0x3795620 (near ExtractModuleMetadata+0x195e320)
+run at rva 0x1e36b48, 6 entries
+    01e36b48 -> client.dll+0xe3d450
+    01e36b50 -> client.dll+0x3891f80 (near ExtractModuleMetadata+0x1a5ac80)
+    01e36b58 -> client.dll+0x434bb60 (near InstallSchemaBindings+0x3618f0)
+    01e36b60 -> client.dll+0xe48640
+    01e36b68 -> client.dll+0x3b7f1e0 (near ExtractModuleMetadata+0x1d47ee0)
+    01e36b70 -> client.dll+0x65e7e70 (near InstallSchemaBindings+0x25fdc00)
+run at rva 0x1e36e10, 10 entries
+    01e36e10 -> panorama.dll+0x16d830 (near CreatePanoramaUIEngineInternal+0xcb830)
+    01e36e18 -> schemasystem.dll+0x6a920 (near GetResourceManifests+0x35af0)
+    01e36e20 -> steam_api64.dll!GetHSteamUser
+    01e36e28 -> tier0.dll+0x13bd70 (near MiniDumpCommentEnsureOSDescription+0x500)
+    01e36e30 -> tier0.dll+0x4c35c8 (near g_flConfigMaxCoord+0x4fac)
+    01e36e38 -> tier0.dll+0x4c35c0 (near g_flConfigMaxCoord+0x4fa4)
+    01e36e40 -> tier0.dll!??0KeyValues@@QEAA@PEBDPEAVIKeyValuesSystem@@_N@Z
+    01e36e48 -> tier0.dll!??1KeyValues@@QEAA@XZ
+    01e36e50 -> tier0.dll!?SetInt@KeyValues@@QEAAXPEBDH@Z
+    01e36e58 -> tier0.dll!?SetFloat@KeyValues@@QEAAXPEBDM@Z
+run at rva 0x217adb0, 7 entries
+    0217adb0 -> DXGI.DLL!CreateDXGIFactory1
+    0217adb8 -> nvapi64.dll!nvapi_QueryInterface
+    0217adc0 -> nvapi64.dll+0xea4e0
+    0217adc8 -> nvapi64.dll+0xeaa40
+    0217add0 -> nvapi64.dll+0x178cf0 (near nvapi_QueryInterface+0x75ef0)
+    0217add8 -> nvapi64.dll+0x18fa00 (near nvapi_QueryInterface+0x8cc00)
+    0217ade0 -> nvapi64.dll+0x1894d0 (near nvapi_QueryInterface+0x866d0)
+run at rva 0x22c54c8, 6 entries
+    022c54c8 -> KERNELBASE.dll!VirtualAlloc2FromApp
+    022c54d0 -> ntdll.dll!NtAllocateVirtualMemoryEx
+    022c54d8 -> ntdll.dll!RtlGetCurrentProcessorNumberEx
+    022c54e0 -> KERNEL32.DLL!GetNumaProcessorNodeEx
+    022c54e8 -> KERNEL32.DLL!GetNumaNodeProcessorMaskEx
+    022c54f0 -> KERNEL32.DLL!GetNumaProcessorNode
+
+executable stub sections:
+section .text2 rva=0x22ec000 size=0x1000
+  022ec0d3 jmp 0x9970
+  022ec1c2 mov rax,[0x22d8db8] -> 0x20 ; then 4c8d3c0149
+  022ec2a1 mov rax,[0x22d8db0] -> 0x10000 ; then 48c1e00449
+  022ec397 jmp 0x22ec63d
+  022ec3d2 jmp 0x22ec219
+  022ec501 jmp 0x22ec6fb
+section .rwx rva=0x22ee000 size=0x2d0000
+  022fe86c jmp 0x46322bdf
+  022fe923 jmp 0x22fe9e8
+  022fea7d jmp 0x22ff38c
+  022feab3 jmp 0x3886ec7
+  022feb0e jmp 0xa946f22
+  022febbe jmp 0x9e46fd2
+  022fec15 jmp 0x22ff38c
+  022fec46 jmp 0x22feb9e
+  022fec59 jmp 0x949706d
+  022fece8 jmp 0x22ff34a
+  022fecf7 jmp 0x22ff34a
+  022fed00 jmp 0x22ff34a
+  022fed29 jmp 0x879713d
+  022fedab jmp 0x22feff6
+  022fedcf jmp 0x7bd71e3
+  022fedf3 jmp 0x-4ec0d0fd
+  022fee29 jmp 0x763723d
+  022feea8 jmp 0x22ff341
+  022feec5 jmp 0x22fefdd
+  022feef1 jmp 0x69b7305
+  022fef3b jmp 0x22fefd5
+  022fef5f jmp 0x62d7373
+  022ff006 jmp 0x586741a
+  022ff052 jmp 0x22ff0e3
+  022ff070 jmp 0x51c7484
+  022ff0f9 jmp 0x4a9750d
+  022ff1a0 jmp 0x40275b4
+  022ff249 jmp 0x359765d
+  022ff29a jmp 0x30876ae
+  022ff376 jmp 0x3e7faf0
+  022ff481 jmp 0x7cf175cf
+  022ff4a2 jmp 0x7cf175f0
+  022ff5c9 jmp 0x27217717
+  022ff5f4 jmp 0x22ff621
+  022ff612 jmp 0x32f17760
+  022ff622 jmp 0x4c2eff70
+  022ff724 jmp 0x7ec25c6
+  022ff76d jmp 0x231ce4b
+  022ff772 jmp 0x235fc14
+  022ff817 jmp 0x11f17964
+  022ff87b jmp 0x22ff88e
+  022ff8c7 jmp 0x4b1a8214
+  022ff99f jmp 0x-7cda8513
+  022ffb68 jmp 0x26327d4
+  022ffc91 jmp 0x-7c997829
+  022ffd6e jmp 0x22ffe63
+  022ffe51 jmp 0x2300256
+  022ffec8 jmp 0x22fff4d
+  022fff6c jmp 0x-540e7f46
+  023001c0 jmp 0x42f1830d
+  023001e2 jmp 0xf68330
+  0230028d jmp 0x4c1d8bdb
+  023002d3 jmp 0x2300318
+  02300323 jmp 0x2300348
+  0230032d jmp 0x45e389e7
+  0230034b jmp 0x4c020c98
+  0230041e jmp 0x4c032d6b
+  02300435 jmp 0x230043b
+  02300473 jmp 0x4f0b35c4
+  023004ab jmp 0x4c080dfc
+  023004d3 jmp 0x-1a0e79e0
+  023004f6 jmp 0x4a4b9043
+  0230052d jmp 0x4a498e98
+  02300569 jmp 0x2300575
+section .text3 rva=0x25be000 size=0x1000
+section .text4 rva=0x25c0000 size=0x1000
+  025c01e7 mov rax,0x2955d17f098 -> 0x2955d17f098 ; then c60001b8
+  025c0204 mov rax,0x2955d180404 -> 0x2955d180404 ; then ffd0f7d0
+  025c0256 mov rax,0x2955d180974 -> 0x2955d180974 ; then baffff1f
+  025c029e mov rax,0x2955d180398 -> 0x2955d180398 ; then 31d241b9
+  025c02c7 mov rax,0x2955d180434 -> 0x2955d180434 ; then 31d2ffd0
+  025c093c jmp 0x115c0941

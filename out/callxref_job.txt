@@ -1,0 +1,12 @@
+=== 0x1403ac080  (2 refs)
+  jmp @0x1403ac14f  in golang.org/x/sys/windows.AssignProcessToJobObject
+  call @0x14099f553  in oa6PJZhd_qo.rMp8T1o
+=== 0x1403ac6a0  (2 refs)
+  jmp @0x1403ac779  in golang.org/x/sys/windows.CreateJobObject
+  call @0x14099f380  in oa6PJZhd_qo.kZcN4hEJ
+=== 0x1403aeca0  (2 refs)
+  jmp @0x1403aeda1  in golang.org/x/sys/windows.SetInformationJobObject
+  call @0x14099f3e0  in oa6PJZhd_qo.kZcN4hEJ
+=== 0x1403aedc0  (2 refs)
+  jmp @0x1403aee8e  in golang.org/x/sys/windows.TerminateJobObject
+  call @0x14099eecd  in oa6PJZhd_qo.(*VL8ZAdDIdzZN).gKgupKAqeczV

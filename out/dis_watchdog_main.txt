@@ -1,0 +1,30 @@
+
+==== main.main.func24  0x140c88c40..0x140c88c80 (64 bytes)
+  0x140c88c40: cmp      rsp, qword ptr [r14 + 0x10]
+  0x140c88c44: jbe      0x140c88c6b
+  0x140c88c46: push     rbp
+  0x140c88c47: mov      rbp, rsp
+  0x140c88c4a: sub      rsp, 0x10
+  0x140c88c4e: lea      rax, [rip + 0x12c2df3]  ; @0x141f4ba48
+  0x140c88c55: lea      rbx, [rip + 0x1a51b64]  ; @0x1426da7c0
+  0x140c88c5c: nop      dword ptr [rax]
+  0x140c88c60: call     0x140b9cec0  ; -> sBSMz1Sgq_aR.ZvDoKNwaF6d
+  0x140c88c65: add      rsp, 0x10
+  0x140c88c69: pop      rbp
+  0x140c88c6a: ret      
+  0x140c88c6b: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c88c70: jmp      0x140c88c40  ; -> main.main.func24
+  0x140c88c72: int3     
+  0x140c88c73: int3     
+  0x140c88c74: int3     
+  0x140c88c75: int3     
+  0x140c88c76: int3     
+  0x140c88c77: int3     
+  0x140c88c78: int3     
+  0x140c88c79: int3     
+  0x140c88c7a: int3     
+  0x140c88c7b: int3     
+  0x140c88c7c: int3     
+  0x140c88c7d: int3     
+  0x140c88c7e: int3     
+  0x140c88c7f: int3     

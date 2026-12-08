@@ -1,0 +1,21 @@
+
+==== sBSMz1Sgq_aR.uejzIOsD  0x140ba6940..0x140ba6ac0 (384 bytes)
+  0x140ba6980: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140ba6997: call     0x14000b720  ; -> runtime.mapaccess1_fast32
+  0x140ba69c0: call     0x14000b760  ; -> runtime.mapaccess2_fast32
+  0x140ba69f5: call     0x14000bda0  ; -> runtime.mapdelete_fast32
+  0x140ba6a17: call     0x14000bda0  ; -> runtime.mapdelete_fast32
+  0x140ba6a2c: mov      edx, 0xffffffff
+  0x140ba6a60: call     0x140099500  ; -> internal/sync.(*Mutex).unlockSlow
+  0x140ba6a83: call     0x140ae0ac0  ; -> D8MY8R.ThRnexaS21
+  0x140ba6a96: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140ba6aa3: jmp      0x140ba6940  ; -> sBSMz1Sgq_aR.uejzIOsD
+
+==== ibhoNvwwrT.(*E7MsSI).EndSession  0x140563380..0x140563440 (192 bytes)
+  0x1405633b6: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x1405633d0: call     0x1400855a0  ; -> runtime.mapdelete
+  0x1405633d7: mov      ebx, 0xffffffff
+  0x1405633e9: call     0x140099500  ; -> internal/sync.(*Mutex).unlockSlow
+  0x1405633f3: call     0x140563d20  ; -> ibhoNvwwrT.(*E7MsSI).kkbJmBm
+  0x14056340e: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140563420: jmp      0x140563380  ; -> ibhoNvwwrT.(*E7MsSI).EndSession

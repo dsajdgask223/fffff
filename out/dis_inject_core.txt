@@ -1,0 +1,298 @@
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda).oaken3Z  0x140b9a2e0..0x140b9acc0 (2528 bytes)
+  0x140b9a33b: lea      rdx, [rip + 0x1fc3e]  ; @0x140bb9f80 'I;f'
+  0x140b9a36c: call     0x140b98680  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).vi8R3fa7T
+  0x140b9a38a: movsd    xmm0, qword ptr [rip + 0x6a366e]  ; @0x14123da00 '333333'
+  0x140b9a392: lea      rax, [rip + 0x180a12]  ; @0x140d1adab 'Loading...%!Weekday(decompressterminatedold_bridgebinds_listrequest_id'
+  0x140b9a399: mov      ebx, 0xa
+  0x140b9a455: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b9a480: mov      edi, 0x40
+  0x140b9a490: mov      ecx, 0x3000
+  0x140b9a495: call     0x140bb5320  ; -> sBSMz1Sgq_aR.p_oC5S
+  0x140b9a4e0: call     0x140b99d80  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).wbU30tOWP
+  0x140b9a6c0: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9a719: call     0x140bb5820  ; -> sBSMz1Sgq_aR.jYKasju0FNE
+  0x140b9a744: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9a780: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9a7ba: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b9a7f0: lea      rax, [rip + 0x18d5bf]  ; @0x140d27db6 'Processing...Downloading: Finalizing.../subscription relative to parsi'
+  0x140b9a7f7: mov      ebx, 0xd
+  0x140b9a82b: mov      edi, 0x40
+  0x140b9a830: call     0x140bb5480  ; -> sBSMz1Sgq_aR.kNWDLaGy
+  0x140b9a86d: call     0x140b968a0  ; -> sBSMz1Sgq_aR.vU7kh2K
+  0x140b9a886: call     0x140bb5280  ; -> sBSMz1Sgq_aR.jqqDJhe
+  0x140b9a953: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9a989: call     0x140b985a0  ; -> sBSMz1Sgq_aR.bcINogoyNeM8
+  0x140b9a9b0: lea      rax, [rip + 0x18ae18]  ; @0x140d257cf 'Preparing...'
+  0x140b9a9b7: mov      ebx, 0xc
+  0x140b9a9d8: call     0x140b93100  ; -> sBSMz1Sgq_aR.g3T7_J
+  0x140b9aa00: call     0x140b968a0  ; -> sBSMz1Sgq_aR.vU7kh2K
+  0x140b9ab20: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9ab40: mov      word ptr [rsp + 0xb8], 0x69
+  0x140b9ab64: call     0x14001e660  ; -> runtime.convT
+  0x140b9ac21: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac26: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac2b: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac30: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac35: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac3a: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac40: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac45: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9ac4b: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9ac80: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9aca0: jmp      0x140b9a2e0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).oaken3Z
+
+==== sBSMz1Sgq_aR.qHMGm1A3QjVP  0x140b96d40..0x140b98500 (6080 bytes)
+  0x140b96d96: call     0x140ba8200  ; -> sBSMz1Sgq_aR.vmtEASUUm
+  0x140b96d9b: mov      dword ptr [rsp + 0x58], 0x100000
+  0x140b96daa: mov      ebx, 0x100000
+  0x140b96db1: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b96dcb: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b96e00: call     0x140ba8720  ; -> sBSMz1Sgq_aR.mPGYwT7U
+  0x140b96e21: mov      rdx, 0xffffffffffffffff
+  0x140b96eda: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b96f20: call     0x140bb1320  ; -> sBSMz1Sgq_aR.eM0Pt7eC
+  0x140b96f6f: call     0x140bb4d80  ; -> sBSMz1Sgq_aR.hEf1Joig4Qz
+  0x140b96fb5: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b96ff2: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97012: mov      word ptr [rsp + 0x368], 0x69
+  0x140b97034: call     0x14006ab00  ; -> runtime.concatstring2
+  0x140b97086: call     0x14001e660  ; -> runtime.convT
+  0x140b970a2: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b970e0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97100: mov      word ptr [rsp + 0x3b0], 0x69
+  0x140b97124: call     0x14001e660  ; -> runtime.convT
+  0x140b97140: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97181: call     0x140ba8800  ; -> sBSMz1Sgq_aR.d3BHMFO
+  0x140b971a1: call     0x140b96c80  ; -> sBSMz1Sgq_aR.q21jQ7
+  0x140b971c0: call     0x140ba8bc0  ; -> sBSMz1Sgq_aR.xMaX2RR_q
+  0x140b971ee: call     0x140ba8c60  ; -> sBSMz1Sgq_aR.jftCBk
+  0x140b97213: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140b97240: call     0x140b92f60  ; -> sBSMz1Sgq_aR.owgsAw4
+  0x140b97267: lea      rdx, [rip + 0x22a72]  ; @0x140bb9ce0 'I;f'
+  0x140b972ab: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b972e1: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97302: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9732f: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b973a4: call     0x140ba8800  ; -> sBSMz1Sgq_aR.d3BHMFO
+  0x140b973d4: call     0x140b96c80  ; -> sBSMz1Sgq_aR.q21jQ7
+  0x140b97420: call     0x140ba8b40  ; -> sBSMz1Sgq_aR.jtC2kkaRI9Oh
+  0x140b9745a: call     0x1400895c0  ; -> runtime.growslice
+  0x140b974c8: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140b974e0: call     0x140b96c80  ; -> sBSMz1Sgq_aR.q21jQ7
+  0x140b97538: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97566: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b975cf: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b975da: mov      eax, 0x10
+  0x140b975eb: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b9760f: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b97640: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97680: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b976ab: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b97711: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b9771c: mov      eax, 0x10
+  0x140b9772d: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b9774e: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b97780: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b977a5: call     0x140022260  ; -> runtime.newobject
+  0x140b977f2: mov      ecx, 0x3000
+  0x140b97800: call     0x140bb5320  ; -> sBSMz1Sgq_aR.p_oC5S
+  0x140b9783c: lea      rcx, [rip + 0x2245d]  ; @0x140bb9ca0 'I;f'
+  0x140b97880: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b978b7: call     0x140bb02e0  ; -> sBSMz1Sgq_aR.TxwMU3VpB
+  0x140b978e4: call     0x140bb5280  ; -> sBSMz1Sgq_aR.jqqDJhe
+  0x140b97907: lea      rcx, [rip + 0x22352]  ; @0x140bb9c60 'I;f'
+  0x140b9794b: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b97959: call     0x1400c37a0  ; -> time.Now
+  0x140b979ae: call     0x140bb5960  ; -> sBSMz1Sgq_aR.a8uRQW
+  0x140b979d5: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97a03: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97a31: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97a82: call     0x14008b3c0  ; -> time.Sleep
+  0x140b97ad1: call     0x140bb5820  ; -> sBSMz1Sgq_aR.jYKasju0FNE
+  0x140b97b39: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97b8c: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b97b97: mov      eax, 0x10
+  0x140b97ba8: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b97bc9: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b97c21: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b97c84: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97ca4: mov      word ptr [rsp + 0x3b0], 0x69
+  0x140b97cc8: call     0x14001e660  ; -> runtime.convT
+  0x140b97ce4: call     0x140bb51e0  ; -> sBSMz1Sgq_aR.jI3SlQSkea
+  0x140b97d56: lea      rax, [rip + 0x1bc726]  ; @0x140d54483 '%w; failed to re-suspend process: %v'
+  0x140b97d5d: mov      ebx, 0x24
+  0x140b97d69: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b97d74: mov      eax, 0x10
+  0x140b97d85: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b97d8a: mov      qword ptr [rax + 8], 0x24
+  0x140b97d92: lea      rdx, [rip + 0x1bc6ea]  ; @0x140d54483 '%w; failed to re-suspend process: %v'
+  0x140b97db6: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97de4: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97e34: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b97e52: mov      eax, 0x4c4b40
+  0x140b97e57: call     0x14008b3c0  ; -> time.Sleep
+  0x140b97e94: call     0x1400bd6e0  ; -> time.Since
+  0x140b97ece: call     0x140bb56e0  ; -> sBSMz1Sgq_aR.iuJ1EW4
+  0x140b97f20: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b97f73: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b97f7e: mov      eax, 0x10
+  0x140b97f8f: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b97fb0: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b98027: call     0x140bb56e0  ; -> sBSMz1Sgq_aR.iuJ1EW4
+  0x140b980c0: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9810a: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9812a: mov      word ptr [rsp + 0x3b0], 0x69
+  0x140b9814e: call     0x14001e660  ; -> runtime.convT
+  0x140b98176: call     0x140018d60  ; -> runtime.makechan
+  0x140b98183: mov      eax, 0x38
+  0x140b98194: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140b98199: lea      rcx, [rip + 0x21a20]  ; @0x140bb9bc0 'I;f'
+  0x140b981d5: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b98221: call     0x14005b9c0  ; -> runtime.newproc
+  0x140b9823a: call     0x1400bb680  ; -> time.NewTimer
+  0x140b98297: call     0x140063140  ; -> runtime.selectgo
+  0x140b982e5: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b98305: mov      word ptr [rsp + 0x3b0], 0x69
+  0x140b98329: call     0x14001e660  ; -> runtime.convT
+  0x140b9844e: call     0x1400895c0  ; -> runtime.growslice
+  0x140b98495: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9849a: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b984a0: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b984c4: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b984e8: jmp      0x140b96d40  ; -> sBSMz1Sgq_aR.qHMGm1A3QjVP
+
+==== sBSMz1Sgq_aR.TxwMU3VpB  0x140bb02e0..0x140bb1320 (4160 bytes)
+  0x140bb033f: mov      ebx, 0x58
+  0x140bb0344: call     0x140ba8800  ; -> sBSMz1Sgq_aR.d3BHMFO
+  0x140bb0381: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb03d4: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb03df: mov      eax, 0x10
+  0x140bb03f0: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb0411: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb044f: lea      rdx, [rip + 0xcfca]  ; @0x140bbd420 'I;f'
+  0x140bb0483: mov      ebx, 0x4df
+  0x140bb048a: call     0x1400894e0  ; -> runtime.makeslice
+  0x140bb04aa: mov      dword ptr [rbx + 0x30], 0x10001f
+  0x140bb04b9: call     0x140ba8ce0  ; -> sBSMz1Sgq_aR.jXiGoR6P
+  0x140bb04e9: mov      qword ptr [rsp + 0x258], 0x4df
+  0x140bb04f5: mov      qword ptr [rsp + 0x260], 0x4df
+  0x140bb0520: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb0573: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb057e: mov      eax, 0x10
+  0x140bb058f: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb05b0: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb0645: mov      ebx, 0x20
+  0x140bb064c: call     0x1401b2e40  ; -> crypto/rand.Read
+  0x140bb068b: call     0x140bafa40  ; -> sBSMz1Sgq_aR.(*yWuDbLPqv).y3btZddJKwb
+  0x140bb069c: mov      word ptr [rsp + 0x46], 0x201
+  0x140bb06d3: call     0x140bafa40  ; -> sBSMz1Sgq_aR.(*yWuDbLPqv).y3btZddJKwb
+  0x140bb06e4: mov      word ptr [rsp + 0x46], 0x201
+  0x140bb0720: call     0x140bafa40  ; -> sBSMz1Sgq_aR.(*yWuDbLPqv).y3btZddJKwb
+  0x140bb0731: mov      word ptr [rsp + 0x46], 0x201
+  0x140bb0771: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb079c: mov      ecx, 0x20
+  0x140bb07b2: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb07ba: mov      byte ptr [rdx + rax - 1], 0x9c
+  0x140bb07d4: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0800: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0805: mov      byte ptr [rbx + rax - 7], 0x50
+  0x140bb080a: mov      word ptr [rbx + rax - 6], 0x5251
+  0x140bb0811: mov      dword ptr [rbx + rax - 4], 0x57565553
+  0x140bb0825: mov      edi, 0x10
+  0x140bb0831: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0869: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb086e: mov      byte ptr [rbx + rax - 3], 0x48
+  0x140bb0873: mov      word ptr [rbx + rax - 2], 0xe589
+  0x140bb0891: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0896: mov      dword ptr [rbx + rax - 4], 0xf0e48348
+  0x140bb08b3: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb08b8: mov      dword ptr [rbx + rax - 4], 0x20ec8348
+  0x140bb08d5: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb08da: mov      byte ptr [rbx + rax - 7], 0x48
+  0x140bb08df: mov      word ptr [rbx + rax - 6], 0xec81
+  0x140bb08e6: mov      dword ptr [rbx + rax - 4], 0x200
+  0x140bb0903: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0908: mov      byte ptr [rbx + rax - 5], 0x48
+  0x140bb090d: mov      dword ptr [rbx + rax - 4], 0x2404ae0f
+  0x140bb0922: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb0940: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0945: mov      word ptr [rbx + rax - 2], 0xb948
+  0x140bb0976: mov      ecx, 0x20
+  0x140bb098c: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb09b1: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb09c3: call     0x140bafca0  ; -> sBSMz1Sgq_aR.hatPnayuq2OL
+  0x140bb09cd: call     0x140bafe80  ; -> sBSMz1Sgq_aR.dpBFZzs1O
+  0x140bb09e0: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb09f7: call     0x140bafca0  ; -> sBSMz1Sgq_aR.hatPnayuq2OL
+  0x140bb0a06: call     0x140baffa0  ; -> sBSMz1Sgq_aR.xvIQY5aV
+  0x140bb0a18: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb0a33: call     0x140bafca0  ; -> sBSMz1Sgq_aR.hatPnayuq2OL
+  0x140bb0a45: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb0a54: call     0x140bb0180  ; -> sBSMz1Sgq_aR.jWLGfdYUw
+  0x140bb0a71: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0a76: mov      word ptr [rbx + rax - 2], 0x474
+  0x140bb0a92: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0a97: mov      word ptr [rbx + rax - 2], 0x90f3
+  0x140bb0ad6: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0ae0: mov      byte ptr [rbx + rax - 2], 0xeb
+  0x140bb0b05: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0b0a: mov      byte ptr [rbx + rax - 5], 0x48
+  0x140bb0b0f: mov      dword ptr [rbx + rax - 4], 0x240cae0f
+  0x140bb0b31: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0b36: mov      byte ptr [rbx + rax - 7], 0x48
+  0x140bb0b3b: mov      word ptr [rbx + rax - 6], 0xc481
+  0x140bb0b42: mov      dword ptr [rbx + rax - 4], 0x200
+  0x140bb0b57: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb0b71: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0b76: mov      byte ptr [rbx + rax - 3], 0x48
+  0x140bb0b7b: mov      word ptr [rbx + rax - 2], 0xec89
+  0x140bb0b8b: mov      edi, 0x10
+  0x140bb0b97: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0bd1: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0bd6: mov      byte ptr [rbx + rax - 7], 0x5f
+  0x140bb0bdb: mov      word ptr [rbx + rax - 6], 0x5d5e
+  0x140bb0be2: mov      dword ptr [rbx + rax - 4], 0x58595a5b
+  0x140bb0c00: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0c05: mov      byte ptr [rbx + rax - 1], 0x9d
+  0x140bb0c17: call     0x140bafac0  ; -> sBSMz1Sgq_aR.j2F7QdB
+  0x140bb0c31: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0c36: mov      word ptr [rbx + rax - 6], 0x25ff
+  0x140bb0c6a: mov      ecx, 0x20
+  0x140bb0c80: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb0cbb: mov      ecx, 0x3000
+  0x140bb0cc5: call     0x140bb5320  ; -> sBSMz1Sgq_aR.p_oC5S
+  0x140bb0d02: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb0d55: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb0d60: mov      eax, 0x10
+  0x140bb0d71: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb0d92: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb0e20: call     0x140bb5820  ; -> sBSMz1Sgq_aR.jYKasju0FNE
+  0x140bb0e60: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb0eb3: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb0ebe: mov      eax, 0x10
+  0x140bb0ecf: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb0ef0: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb0f63: mov      edi, 0x20
+  0x140bb0f68: call     0x140bb5480  ; -> sBSMz1Sgq_aR.kNWDLaGy
+  0x140bb0fa5: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb1000: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb100b: mov      eax, 0x10
+  0x140bb1020: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb1042: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb10ba: call     0x140ba8d80  ; -> sBSMz1Sgq_aR.azd_kfsgS2K
+  0x140bb10e9: mov      qword ptr [rsp + 0x200], 0x4df
+  0x140bb10f5: mov      qword ptr [rsp + 0x208], 0x4df
+  0x140bb1120: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb1173: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb117e: mov      eax, 0x10
+  0x140bb118f: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb11b0: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bb1218: mov      qword ptr [rsp + 0x1d8], 0x4df
+  0x140bb1224: mov      qword ptr [rsp + 0x1e0], 0x4df
+  0x140bb1283: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bb1288: call     0x140084dc0  ; -> runtime.convTstring
+  0x140bb1297: call     0x140087140  ; -> runtime.gopanic
+  0x140bb12a0: call     0x14004e940  ; -> runtime.deferreturn
+  0x140bb12e0: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140bb1302: jmp      0x140bb02e0  ; -> sBSMz1Sgq_aR.TxwMU3VpB

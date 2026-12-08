@@ -1,0 +1,4 @@
+=== 0x14268b478
+  0x140ae093a  mov rsi, qword ptr [rip + 0x1baab37]   in D8MY8R.ZVVMdXfmY4T6
+  0x140ae094d  mov qword ptr [rip + 0x1baab24], rcx   in D8MY8R.ZVVMdXfmY4T6
+  0x140ae0ed6  mov rdx, qword ptr [rip + 0x1baa59b]   in D8MY8R.(*MpA6IiECoy).StopGame

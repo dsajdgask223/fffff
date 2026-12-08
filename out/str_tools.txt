@@ -1,0 +1,68 @@
+0x00d10c53 [.rdata] PaTagbanwaTai_ThamTai_VietTifinaghUgariticVithkuqihijackedHTTP/1.1If-MatchIf-RangeHTTP/2.0disjointoverlapsboundaryhttp/1.1ContinueAcceptedConflict
+0x00d142d2 [.rdata] yTypehsr6iXQyvhzZXDPSFcnewConfigrelocInfoi9OxJjHjohijackedviCa3iHnociF4zapTLLmtime_seciKMZxmi6DiPMNafZiriTfIw9NgQiXAXLZkBMsymbolLenigGSmRI49ihXkdW
+0x00d1f6d4 [.rdata] tassistQueuenetpollInitreflectOffsglobalAllocmSpanManualstart traceclobberfreegccheckmarkscheddetailunspecifiedcgocall nil s.nelems=   of size  ru
+0x00d2f891 [.rdata] m_writablestream/consumersbufio.ErrTooLonghttp.ErrHijackedhttp.ErrNoCookieio.ErrClosedPipeio.ErrNoProgressio.ErrShortWriteos.ErrPermissionexec.Err
+0x00d32ef3 [.rdata] onsoleOutputCPSetFileAttributesWTerminateJobObjectWriteProcessMemoryEnumProcessModulesGetModuleBaseNameWCommandLineToArgvWLoading Components
+0x00d33527 [.rdata] bad manualFreeListruntime: textAddr  frames elided...
+0x00d3f9c7 [.rdata] eWSetConsoleCursorPositionSetDefaultDllDirectoriesNtQuerySystemInformationSetupDiCreateDeviceInfoWSetupDiGetSelectedDeviceSetupDiSetSelectedDeviceGetWindowThreadPro
+0x00d4cb0c [.rdata] e-core.mdcommon/optional/repository.jsonfailed to hijack connection: %wmergeRuneSets odd length []runearchive/tar: invalid tar headerarchive/tar: 
+0x00d50e79 [.rdata] se %q as JSON number: %whttp: connection has been hijackedhttp: persistConn.readLoop exitinghttp: read on closed response body%s matches the same 
+0x00d62372 [.rdata] header without chunked transfer encodingnet/http: Hijack called after ServeHTTP finishedtableLiteralLengthstableOffsetstableMatchLengthsfail to re
+0x00d65d44 [.rdata] d datahttp.ResponseWriter does not implement http.HijackerSplitting currently only works with the "esm" format%s[watch] build finished, watching f
+0x00d6b134 [.rdata] eader call from %s (%s:%d)http: response.Write on hijacked connection from %s (%s:%d)http: HTTP/3 RoundTripper does not implement DialClientConncr
+0x00d6ba5f [.rdata] all of reflect.Value.Len on ptr to non-array Valuemanual span allocation called with non-manually-managed typeaddr range base and limit are not in
+0x00d6ba86 [.rdata] array Valuemanual span allocation called with non-manually-managed typeaddr range base and limit are not in the same memory segmentruntime: netpol
+0x00d6e8c3 [.rdata] g of allocated blockhttp: response.WriteHeader on hijacked connection from %s (%s:%d)net/http: Transport.DialTLS or DialTLSContext returned (nil, 
+0x00d72e9a [.rdata] etionPacket does notinvalid Body.Read call. After hijacked, the original Request must not be usedWebSocket protocol violation: handshake request m
+0x00d7392c [.rdata] cted Sec-WebSocket-Protocol from server: %qcannot manually encode TypeXHeader, TypeGNULongName, or TypeGNULongLink headerstls: client certificate 
+0x00d7854b [.rdata] Try downloading manually:
+0x00d78a77 [.rdata] lags>[a-f0-9]{2})(?:-.*)?$The WebView2 runtime is manually specified, but It is not valid. Check minimum required version and webview2 path.http2:
+0x00d89703 [.rdata] TmXwY015J5rGelz1nZjJuxc2kioaX29XJBnhMkP531rSdG5uMwIDAQABo4HuMIHr
+0x00d8b2a9 [.rdata] Xzze41xNG/cLJyuqC0J3U095ah2H2QIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00d8b9b2 [.rdata] WRt/uTp8n1wBnWIEwii9Cq08yhDsGwIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00d8c7c4 [.rdata] lH2A1761dHaceWkBRqcV3HkuFIGIlQIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00dff257 [.rdata] r:h,render:d,postRender:p}=o,_=()=>{const v=Tt.useManualTiming,x=v?s.timestamp:performance.now();n=!1,v||(s.delta=i?1e3/60:Math.max(Math.min(x-s.t
+0x00dff51b [.rdata] now:()=>(Fe===void 0&&H.set($.isProcessing||Tt.useManualTiming?$.timestamp:performance.now()),Fe),set:t=>{Fe=t,queueMicrotask(Gl)}},bo=t=>e=>typeo
+0x00e04b0b [.rdata] r(),this.finishedTime=null,this.isStopped=!1,this.manualStartTime=null,!e)return;const{element:n,name:i,keyframes:s,pseudoElement:r,allowFlatten:o
+0x00e04d37 [.rdata] is.notifyFinished()}}play(){this.isStopped||(this.manualStartTime=null,this.animation.play(),this.state==="finished"&&this.updateFinished())}pause
+0x00e050f5 [.rdata] set time(e){const n=this.finishedTime!==null;this.manualStartTime=null,this.finishedTime=null,this.animation.currentTime=G(e),n&&this.animation.pa
+0x00e0523f [.rdata] s.animation.playState}get startTime(){return this.manualStartTime??Number(this.animation.startTime)}set startTime(e){this.manualStartTime=this.ani
+0x00e05287 [.rdata] r(this.animation.startTime)}set startTime(e){this.manualStartTime=this.animation.startTime=e}attachTimeline({timeline:e,rangeStart:n,rangeEnd:i,ob
+0x00e0b265 [.rdata] sVariantNode&&(this.variantChildren=new Set),this.manuallyAnimateOnMount=!!(e&&e.current);const{willChange:c,...h}=this.scrapeMotionValuesFromProp
+0x00e0ea67 [.rdata] (_=m);let V=x===c[g]&&x!==f[g]&&T;if(V&&(i||s)&&t.manuallyAnimateOnMount&&(V=!1),v.protectedKeys={...p},!v.isActive&&C===null||!x&&!v.prevProp||sn
+0x00e0ee07 [.rdata] t W={type:g};if(typeof E=="string"&&(i||s)&&!X&&t.manuallyAnimateOnMount&&t.parent){const{parent:rt}=t,dt=Dt(rt,E);if(rt.enteringChildren&&dt){con
+0x00e0f02f [.rdata] rn i&&(f.initial===!1||f.initial===f.animate)&&!t.manuallyAnimateOnMount&&(y=!1),i=!1,s=!1,y?e(h):Promise.resolve()}function l(u,f){var h;if(n[u].
+0x00e10be3 [.rdata] ctionDirty=!1,this.isTransformDirty=!1,this.updateManuallyBlocked=!1,this.updateBlockedByResize=!1,this.isUpdating=!1,this.isSVG=!1,this.needsRese
+0x00e1177b [.rdata] t(this.updateProjection)}blockUpdate(){this.updateManuallyBlocked=!0}unblockUpdate(){this.updateManuallyBlocked=!1}isUpdateBlocked(){return this.u
+0x00e117a9 [.rdata] dateManuallyBlocked=!0}unblockUpdate(){this.updateManuallyBlocked=!1}isUpdateBlocked(){return this.updateManuallyBlocked||this.updateBlockedByResi
+0x00e117e0 [.rdata] llyBlocked=!1}isUpdateBlocked(){return this.updateManuallyBlocked||this.updateBlockedByResize}isTreeAnimationBlocked(){return this.isAnimationBloc
+0x00e18b2a [.rdata] ions:c,isSVG:r}),d.current&&h.current&&(h.current.manuallyAnimateOnMount=!0));const p=h.current,_=N(za);p&&!p.projection&&s&&(p.type==="html"||p.t
+0x010c3d13 [.rdata] IsDebuggerPresent
+0x0129be49 [.rdata] runtime.(*listHeadManual).push
+0x0129be68 [.rdata] runtime.(*listHeadManual).getNode
+0x0129be8a [.rdata] runtime.(*listHeadManual).pop
+0x0129bea8 [.rdata] runtime.(*listHeadManual).remove
+0x0129d301 [.rdata] runtime.(*listHeadManual).init
+0x0129e239 [.rdata] runtime.(*listHeadManual).empty
+0x0129f4dd [.rdata] runtime.(*mheap).allocManual
+0x0129f4fa [.rdata] runtime.spanAllocType.manual
+0x0129f623 [.rdata] runtime.(*mheap).freeManual
+0x012f425c [.rdata] net/http.(*conn).hijacked
+0x012f4276 [.rdata] net/http.(*conn).hijackLocked
+0x012f4d76 [.rdata] net/http.(*response).Hijack
+0x012f73f2 [.rdata] net/http.(*conn).hijacked.deferwrap1
+0x012f75bf [.rdata] net/http.(*response).Hijack.deferwrap1
+0x013038f1 [.rdata] golang.org/x/sys/windows.NtQuerySystemInformation
+0x013135e8 [.rdata] github.com/coder/websocket.hijacker
+0x014437cf [.rdata] nsrqqbSDDPbT/list_manual.go
+0x0144a542 [.rdata] wPvN4hu/hijack.go
+0x014a8fd3 [.rdata] VoObw2IuDT7/PnIDAq1TiJMs.go
+0x01da0fc2 [.rdata] Hijack
+0x01da712c [.rdata] hijacked
+0x01daa7c6 [.rdata] hijackedv
+0x01db7b1a [.rdata] hijackLocked
+0x01dbea22 [.rdata] manualFreeList
+0x01dbf0b8 [.rdata] *http.Hijacker
+0x01de2908 [.rdata] *runtime.listNodeManual
+0x01fec1b0 [.data] htaddingIslandassetsEmpireSchooleffortdirectnearlymanualSelect.
+0x026cfe00 [.idata] SetThreadContext

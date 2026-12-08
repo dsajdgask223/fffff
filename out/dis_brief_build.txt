@@ -1,0 +1,297 @@
+
+==== sBSMz1Sgq_aR.cCbQvrs3mtUL  0x140b83880..0x140b83aa0 (544 bytes)
+  0x140b838c0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b838c5: call     0x140bab3e0  ; -> sBSMz1Sgq_aR.x9K6B1H
+  0x140b838e0: call     0x140018d60  ; -> runtime.makechan
+  0x140b838ea: mov      eax, 0x20
+  0x140b83900: call     0x1400232c0  ; -> runtime.mallocgcSmallScanNoHeaderSC4
+  0x140b8391f: mov      eax, 0x10
+  0x140b83930: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b83935: lea      rcx, [rip + 0x35044]  ; sBSMz1Sgq_aR.cCbQvrs3mtUL.func1
+  0x140b8394f: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b83965: mov      eax, 0x10
+  0x140b83976: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b8397b: lea      rdx, [rip + 0x34f7e]  ; @0x140bb8900 'I;f'
+  0x140b83995: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b839d2: mov      eax, 0xc
+  0x140b839d7: call     0x14046ec20  ; -> v0Bj7T7McT7f.TsFiHihbn3
+  0x140b839f5: call     0x140019e00  ; -> runtime.chanrecv1
+  0x140b83a22: mov      eax, 0x10
+  0x140b83a33: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b83a38: mov      qword ptr [rax + 8], 0x14
+  0x140b83a40: lea      rdx, [rip + 0x1b49a5]  ; @0x140d383ec 'unexpected hash sizeCustomVM00000103_EndAuthorization failed'
+  0x140b83a80: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b83a8e: jmp      0x140b83880  ; -> sBSMz1Sgq_aR.cCbQvrs3mtUL
+
+==== sBSMz1Sgq_aR.cCbQvrs3mtUL.func1  0x140bb8980..0x140bb8e20 (1184 bytes)
+  0x140bb89e0: call     0x1404cd260  ; -> v0Bj7T7McT7f.(*FDkDh7YR70V).Unmarshal
+  0x140bb8a20: call     0x14001e7c0  ; -> runtime.convT32
+  0x140bb8a3c: lea      rax, [rip + 0x158bd0]  ; @0x140d11613 'error %d%d bytes15:04:05ThursdaySaturdayFebruaryNovemberDecember%!Mont'
+  0x140bb8a57: call     0x14013b2e0  ; -> fmt.errorf
+  0x140bb8a66: mov      eax, 0x10
+  0x140bb8a77: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bb8a84: lea      rdx, [rip + 0x158b88]  ; @0x140d11613 'error %d%d bytes15:04:05ThursdaySaturdayFebruaryNovemberDecember%!Mont'
+  0x140bb8ac1: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8b0a: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8b53: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8bad: call     0x140b9ebc0  ; -> sBSMz1Sgq_aR.uZL98xYokiW
+  0x140bb8be6: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140bb8c20: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140bb8c84: call     0x1400895c0  ; -> runtime.growslice
+  0x140bb8cba: call     0x14008ede0  ; -> runtime.memmove
+  0x140bb8cbf: mov      eax, 0x38
+  0x140bb8cd0: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140bb8d00: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140bb8d60: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8da0: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8de0: call     0x140018f80  ; -> runtime.chansend1
+  0x140bb8e01: call     0x14008cb80  ; -> runtime.morestack
+  0x140bb8e15: jmp      0x140bb8980  ; -> sBSMz1Sgq_aR.cCbQvrs3mtUL.func1
+
+==== sBSMz1Sgq_aR.nKgi4Q9hcb  0x140b848e0..0x140b84dc0 (1248 bytes)
+  0x140b84958: call     0x140018d60  ; -> runtime.makechan
+  0x140b84965: mov      eax, 0x10
+  0x140b84976: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b8497b: lea      rcx, [rip + 0x3475e]  ; @0x140bb90e0 'I;f'
+  0x140b84998: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b849cc: call     0x140169080  ; -> context.WithTimeout
+  0x140b849fc: mov      eax, 0x10
+  0x140b84a0d: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b84a12: lea      rdx, [rip + 0x34667]  ; @0x140bb9080 'I;f'
+  0x140b84a2f: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b84a55: call     0x140022260  ; -> runtime.newobject
+  0x140b84a62: mov      eax, 0x10
+  0x140b84a73: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b84a78: lea      rcx, [rip + 0x34581]  ; @0x140bb9000 'I;f'
+  0x140b84a95: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b84ab1: mov      eax, 0x18
+  0x140b84ac2: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b84ac7: lea      rdx, [rip + 0x344b2]  ; @0x140bb8f80 'I;f'
+  0x140b84aec: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b84b54: call     0x140461180  ; -> v0Bj7T7McT7f.X0m7OWNc_WP
+  0x140b84bd7: call     0x140063140  ; -> runtime.selectgo
+  0x140b84c1e: lea      rax, [rip + 0x1cb62f]  ; @0x140d50254 'build data download timed out: %wDownload failed, retrying (%d)...'
+  0x140b84c25: mov      ebx, 0x21
+  0x140b84c39: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b84c46: mov      eax, 0x10
+  0x140b84c57: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b84c5c: mov      qword ptr [rax + 8], 0x21
+  0x140b84c64: lea      rdx, [rip + 0x1cb5e9]  ; @0x140d50254 'build data download timed out: %wDownload failed, retrying (%d)...'
+  0x140b84d4f: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b84d95: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b84db3: jmp      0x140b848e0  ; -> sBSMz1Sgq_aR.nKgi4Q9hcb
+
+==== sBSMz1Sgq_aR.bcdVKAf  0x140b84dc0..0x140b85580 (1984 bytes)
+  0x140b84e40: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b84e45: call     0x140bab3e0  ; -> sBSMz1Sgq_aR.x9K6B1H
+  0x140b84e66: mov      eax, 0x28
+  0x140b84e77: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b84eae: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b84ed7: mov      qword ptr [rax + 0x20], 0xffffffffffffffff
+  0x140b84f00: call     0x140132de0  ; -> os.Remove
+  0x140b84f15: mov      ecx, 0x242
+  0x140b84f1a: mov      edi, 0x1b6
+  0x140b84f20: call     0x140130740  ; -> os.OpenFile
+  0x140b84f60: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b84fa4: lea      rdx, [rip - 0x8d69ab]  ; @0x1402ae600 'I;f'
+  0x140b84fb3: mov      qword ptr [rsp + 0x110], 0x29
+  0x140b84fbf: lea      rdx, [rip + 0x1d692a]  ; @0x140d5b8f0 'build data cache create failed for %s: %vtime: Reset called on uniniti'
+  0x140b8500c: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b85030: call     0x14012fd60  ; -> os.(*File).Write
+  0x140b85074: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b850ba: lea      rdx, [rip - 0x8d6ac1]  ; @0x1402ae600 'I;f'
+  0x140b850c9: mov      qword ptr [rsp + 0x110], 0x2f
+  0x140b850d5: lea      rdx, [rip + 0x1dcaea]  ; @0x140d61bc6 'build data cache header write failed for %s: %vdropped GAME_INFO submi'
+  0x140b85122: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b85135: call     0x140132b40  ; -> os.(*file).close
+  0x140b8514b: call     0x140132de0  ; -> os.Remove
+  0x140b8516c: mov      eax, 0x20
+  0x140b85180: call     0x1400232c0  ; -> runtime.mallocgcSmallScanNoHeaderSC4
+  0x140b851a4: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b85200: call     0x140132de0  ; -> os.Remove
+  0x140b85240: call     0x140b7f5a0  ; -> sBSMz1Sgq_aR.dU484r1fq6E
+  0x140b85262: call     0x140132b40  ; -> os.(*file).close
+  0x140b8528a: call     0x140132de0  ; -> os.Remove
+  0x140b852ba: call     0x140132b40  ; -> os.(*file).close
+  0x140b852f4: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b8533a: lea      rdx, [rip - 0x8d6d41]  ; @0x1402ae600 'I;f'
+  0x140b85349: mov      qword ptr [rsp + 0x110], 0x28
+  0x140b85355: lea      rdx, [rip + 0x1d5232]  ; @0x140d5a58e 'build data cache close failed for %s: %vSuccessfully windows submitted'
+  0x140b853a2: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b853b7: call     0x140132de0  ; -> os.Remove
+  0x140b853e5: call     0x140133060  ; -> os.rename
+  0x140b85420: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b85464: lea      rdx, [rip - 0x8d6e6b]  ; @0x1402ae600 'I;f'
+  0x140b85473: mov      qword ptr [rsp + 0x110], 0x2b
+  0x140b8547f: lea      rdx, [rip + 0x1d895b]  ; @0x140d5dde1 'build data cache finalize failed for %s: %vbufio: tried to rewind past'
+  0x140b854cc: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b854e2: call     0x140132de0  ; -> os.Remove
+  0x140b85532: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b85560: jmp      0x140b84dc0  ; -> sBSMz1Sgq_aR.bcdVKAf
+
+==== sBSMz1Sgq_aR.dU484r1fq6E  0x140b7f5a0..0x140b807e0 (4672 bytes)
+  0x140b7f612: lea      rcx, [rip + 0x38f87]  ; @0x140bb85a0 'I;f'
+  0x140b7f659: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b7f667: call     0x140022260  ; -> runtime.newobject
+  0x140b7f674: call     0x140c8b0a0  ; -> crypto/internal/fips140/sha256.(*Digest).Reset
+  0x140b7f68b: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7f6e1: call     0x14001e900  ; -> runtime.typeAssert
+  0x140b7f6f5: mov      eax, 0x20
+  0x140b7f706: call     0x1400232c0  ; -> runtime.mallocgcSmallScanNoHeaderSC4
+  0x140b7f731: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7f769: lea      rcx, [rip + 0x38c90]  ; @0x140bb8400 'I;f'
+  0x140b7f80e: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b7f813: mov      eax, 0x10
+  0x140b7f824: call     0x1400244c0  ; -> runtime.mallocgcSmallNoScanSC2
+  0x140b7f83c: mov      edi, 0x10
+  0x140b7f84d: call     0x1400c66e0  ; -> io.ReadAtLeast
+  0x140b7f883: call     0x14020eca0  ; -> crypto/aes.NewCipher
+  0x140b7f8b1: mov      edi, 0x10
+  0x140b7f8b8: call     0x14016d300  ; -> crypto/cipher.NewCTR
+  0x140b7f8ca: mov      eax, 0x20
+  0x140b7f8e0: call     0x1400232c0  ; -> runtime.mallocgcSmallScanNoHeaderSC4
+  0x140b7f90a: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7f947: call     0x14053bee0  ; -> github.com/klauspost/compress/zstd.NewReader
+  0x140b7f971: lea      rcx, [rip + 0x38a48]  ; @0x140bb83c0 'I;f'
+  0x140b7f9a0: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b7f9ae: call     0x140022260  ; -> runtime.newobject
+  0x140b7f9c2: mov      ebx, 0x1000
+  0x140b7f9c9: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b7f9fb: mov      qword ptr [rsp + 0x268], 0x1000
+  0x140b7fa07: mov      qword ptr [rsp + 0x270], 0x1000
+  0x140b7fa32: mov      qword ptr [rsp + 0x2a8], 0xffffffffffffffff
+  0x140b7fa3e: mov      qword ptr [rsp + 0x2b0], 0xffffffffffffffff
+  0x140b7fa62: call     0x1400261c0  ; -> runtime.wbMove
+  0x140b7fab8: call     0x140022260  ; -> runtime.newobject
+  0x140b7fad0: call     0x140b7ebe0  ; -> sBSMz1Sgq_aR.ug26ECI
+  0x140b7fbc3: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7fbf5: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7fc27: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7fc59: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7fcb1: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b7fcd6: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7fd27: call     0x1401639e0  ; -> encoding/binary.ReadUvarint
+  0x140b7fdad: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7fde7: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b7fe0f: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7fe7a: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b7fea4: lea      rdx, [rip + 0x384d5]  ; sBSMz1Sgq_aR.dU484r1fq6E.func3
+  0x140b7fed3: call     0x140170c80  ; -> math/rand/v2.(*Rand).Shuffle
+  0x140b7feec: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b7ff1a: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7ff40: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b7ffc0: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b80040: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b8006b: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b800c8: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b80122: call     0x1400895c0  ; -> runtime.growslice
+  0x140b80146: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b80191: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b801b6: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b801e8: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b8021a: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b8024d: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b80280: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b802f4: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b80332: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b80360: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b803d4: call     0x14015fac0  ; -> encoding/binary.Read
+  0x140b80413: call     0x140b7efa0  ; -> sBSMz1Sgq_aR.w_BeXWsfmp
+  0x140b80459: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b8048b: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b804c0: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b80507: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b80537: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b80579: call     0x1400c66e0  ; -> io.ReadAtLeast
+  0x140b805bc: mov      esi, 0x20
+  0x140b805c4: call     0x1400d1d00  ; -> bytes.Index
+  0x140b80620: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b80652: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b80700: mov      ebx, 0x1ff
+  0x140b80705: call     0x140170ba0  ; -> math/rand/v2.(*Rand).uint64n
+  0x140b80725: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b8074b: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b80750: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b80755: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b8075a: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b80760: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b80765: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b80793: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b807c0: jmp      0x140b7f5a0  ; -> sBSMz1Sgq_aR.dU484r1fq6E
+
+==== sBSMz1Sgq_aR.uhehfSI  0x140b818e0..0x140b81b80 (672 bytes)
+  0x140b8191a: call     0x14012c860  ; -> os.ReadDir
+  0x140b8194a: call     0x140097e80  ; -> errors.Is
+  0x140b81a2d: call     0x140213fc0  ; -> path/filepath.join
+  0x140b81a41: call     0x140130740  ; -> os.OpenFile
+  0x140b81a60: mov      eax, 0x20
+  0x140b81a71: call     0x140024980  ; -> runtime.mallocgcSmallNoScanSC4
+  0x140b81a8a: mov      edi, 0x20
+  0x140b81aa0: call     0x1400c66e0  ; -> io.ReadAtLeast
+  0x140b81ac0: call     0x140132b40  ; -> os.(*file).close
+  0x140b81afe: mov      ecx, 0x20
+  0x140b81b03: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b81b5a: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b81b78: jmp      0x140b818e0  ; -> sBSMz1Sgq_aR.uhehfSI
+
+==== sBSMz1Sgq_aR.e1tTME2GCcgG  0x140b81460..0x140b81740 (736 bytes)
+  0x140b81480: call     0x140b813e0  ; -> sBSMz1Sgq_aR.jBu7xNV6k6X
+  0x140b814c0: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b814e1: call     0x1401b2e40  ; -> crypto/rand.Read
+  0x140b81500: call     0x1400aae80  ; -> syscall.getCurrentProcessId
+  0x140b81509: call     0x1400c37a0  ; -> time.Now
+  0x140b81545: mov      edx, 0x20
+  0x140b81596: call     0x140084d60  ; -> runtime.convT64
+  0x140b815ba: call     0x140084d60  ; -> runtime.convT64
+  0x140b815d6: lea      rax, [rip + 0x183fd0]  ; @0x140d055ad '%d:%d%s:%dMarchApril+0530+0430+0545+0630+0330+0845+1030+1245+1345-0930'
+  0x140b815f1: call     0x14013e240  ; -> fmt.Sprintf
+  0x140b81601: call     0x14006b3e0  ; -> runtime.stringtoslicebyte
+  0x140b81606: call     0x14016f4c0  ; -> crypto/sha256.Sum256
+  0x140b8163a: call     0x14008ede0  ; -> runtime.memmove
+  0x140b8168a: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b816d5: lea      r10, [rip + 0x1ad9ad]  ; @0x140d2f089 '0123456789abcdeftransfer stalled%w: source=%s %sinvalid languagefusion'
+  0x140b81709: call     0x14006b220  ; -> runtime.slicebytetostring
+  0x140b81717: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b81720: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b81726: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b8172b: jmp      0x140b81460  ; -> sBSMz1Sgq_aR.e1tTME2GCcgG
+
+==== sBSMz1Sgq_aR.HzqtA0_EoVsB  0x140b80b20..0x140b81300 (2016 bytes)
+  0x140b80bad: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b80c60: call     0x1400895c0  ; -> runtime.growslice
+  0x140b80c9a: call     0x14008ede0  ; -> runtime.memmove
+  0x140b80ceb: call     0x140562be0  ; -> ibhoNvwwrT.(*E7MsSI).VersionSubscriptionIDs
+  0x140b80d31: call     0x1400895c0  ; -> runtime.growslice
+  0x140b80d6f: call     0x14008ede0  ; -> runtime.memmove
+  0x140b80da0: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b80dbc: lea      rax, [rip + 0x1abc74]  ; @0x140d2ca37 'unknown game %qVersion changedNo subscriptionDownload failedduplicate:'
+  0x140b80dc3: mov      ebx, 0xf
+  0x140b80dd7: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b80de6: mov      eax, 0x10
+  0x140b80df7: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b80dfc: mov      qword ptr [rax + 8], 0xf
+  0x140b80e04: lea      rdx, [rip + 0x1abc2c]  ; @0x140d2ca37 'unknown game %qVersion changedNo subscriptionDownload failedduplicate:'
+  0x140b80ec6: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b80ee9: lea      rax, [rip + 0x182771]  ; @0x140d03661 'x86%#xop= / +%d*?[SunMonTueWedThuFriSatJanFebMarAprMayJunJulAugSepOctN'
+  0x140b80ef0: lea      rcx, [rip + 0x182767]  ; @0x140d0365e 'x64x86%#xop= / +%d*?[SunMonTueWedThuFriSatJanFebMarAprMayJunJulAugSepO'
+  0x140b80f00: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b80f1c: lea      rax, [rip + 0x184685]  ; @0x140d055a8 '%d_%s%d:%d%s:%dMarchApril+0530+0430+0545+0630+0330+0845+1030+1245+1345'
+  0x140b80f37: call     0x14013e240  ; -> fmt.Sprintf
+  0x140b80f60: lea      rbx, [rip + 0x6e6df9]  ; @0x141267d60 '`}&A'
+  0x140b80f76: call     0x14009d640  ; -> internal/sync.(*HashTrieMap[go.shape.interface {},go.shape.interface {}]).Load
+  0x140b80fb2: call     0x140b81300  ; -> sBSMz1Sgq_aR.yATPsjya36r
+  0x140b80fb8: call     0x140134e20  ; -> os.removeAll
+  0x140b8104b: call     0x1400895c0  ; -> runtime.growslice
+  0x140b81082: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b810da: call     0x140067060  ; -> runtime.moveSliceNoCap
+  0x140b81138: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b81145: mov      eax, 0x18
+  0x140b81156: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b8117a: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b81220: call     0x1400895c0  ; -> runtime.growslice
+  0x140b81240: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b812a0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b812cd: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b812d2: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b812e2: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b812f1: jmp      0x140b80b20  ; -> sBSMz1Sgq_aR.HzqtA0_EoVsB

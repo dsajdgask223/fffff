@@ -1,0 +1,145 @@
+
+==== oa6PJZhd_qo.rMp8T1o  0x14099f460..0x14099f680 (544 bytes)
+  0x14099f460: cmp      rsp, qword ptr [r14 + 0x10]
+  0x14099f464: jbe      0x14099f64b
+  0x14099f46a: push     rbp
+  0x14099f46b: mov      rbp, rsp
+  0x14099f46e: sub      rsp, 0x78
+  0x14099f472: movq     qword ptr [rsp + 0x70], xmm15
+  0x14099f479: mov      qword ptr [rsp + 0x88], rax
+  0x14099f481: mov      dword ptr [rsp + 0x90], ebx
+  0x14099f488: mov      byte ptr [rsp + 0x2f], 0
+  0x14099f48d: movups   xmmword ptr [rsp + 0x40], xmm15
+  0x14099f493: mov      eax, 0x101
+  0x14099f498: mov      ecx, ebx
+  0x14099f49a: xor      ebx, ebx
+  0x14099f49c: nop      dword ptr [rax]
+  0x14099f4a0: call     0x1403ae020  ; -> golang.org/x/sys/windows.OpenProcess
+  0x14099f4a5: test     rbx, rbx
+  0x14099f4a8: je       0x14099f528
+  0x14099f4aa: movups   xmmword ptr [rsp + 0x60], xmm15
+  0x14099f4b0: je       0x14099f4b6
+  0x14099f4b2: mov      rbx, qword ptr [rbx + 8]
+  0x14099f4b6: mov      qword ptr [rsp + 0x60], rbx
+  0x14099f4bb: mov      qword ptr [rsp + 0x68], rcx
+  0x14099f4c0: lea      rax, [rip + 0x390162]  ; @0x140d2f629 'open process: %wdefault dacl: %w0123456789ABCDEFapplication/wasmConten'
+  0x14099f4c7: mov      ebx, 0x10
+  0x14099f4cc: lea      rcx, [rsp + 0x60]
+  0x14099f4d1: mov      edi, 1
+  0x14099f4d6: mov      esi, edi
+  0x14099f4d8: call     0x14013b2e0  ; -> fmt.errorf
+  0x14099f4dd: nop      dword ptr [rax]
+  0x14099f4e0: test     rax, rax
+  0x14099f4e3: jne      0x14099f518
+  0x14099f4e5: nop      
+  0x14099f4e6: mov      eax, 0x10
+  0x14099f4eb: lea      rbx, [rip + 0x14ad46e]  ; @0x141e4c960
+  0x14099f4f2: mov      ecx, 1
+  0x14099f4f7: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x14099f4fc: mov      qword ptr [rax + 8], 0x10
+  0x14099f504: lea      rdx, [rip + 0x39011e]  ; @0x140d2f629 'open process: %wdefault dacl: %w0123456789ABCDEFapplication/wasmConten'
+  0x14099f50b: mov      qword ptr [rax], rdx
+  0x14099f50e: mov      rbx, rax
+  0x14099f511: lea      rax, [rip + 0x15a3810]  ; @0x141f42d28
+  0x14099f518: mov      qword ptr [rsp + 0x40], rax
+  0x14099f51d: mov      qword ptr [rsp + 0x48], rbx
+  0x14099f522: add      rsp, 0x78
+  0x14099f526: pop      rbp
+  0x14099f527: ret      
+  0x14099f528: lea      rcx, [rip + 0x2d11]  ; @0x1409a2240 'I;f'
+  0x14099f52f: mov      qword ptr [rsp + 0x30], rcx
+  0x14099f534: mov      qword ptr [rsp + 0x38], rax
+  0x14099f539: lea      rcx, [rsp + 0x30]
+  0x14099f53e: mov      qword ptr [rsp + 0x70], rcx
+  0x14099f543: mov      byte ptr [rsp + 0x2f], 1
+  0x14099f548: mov      rbx, rax
+  0x14099f54b: mov      rax, qword ptr [rsp + 0x88]
+  0x14099f553: call     0x1403ac080  ; -> golang.org/x/sys/windows.AssignProcessToJobObject
+  0x14099f558: nop      dword ptr [rax + rax]
+  0x14099f560: test     rax, rax
+  0x14099f563: je       0x14099f601
+  0x14099f569: movups   xmmword ptr [rsp + 0x50], xmm15
+  0x14099f56f: je       0x14099f575
+  0x14099f571: mov      rax, qword ptr [rax + 8]
+  0x14099f575: mov      qword ptr [rsp + 0x50], rax
+  0x14099f57a: mov      qword ptr [rsp + 0x58], rbx
+  0x14099f57f: lea      rax, [rip + 0x3925d7]  ; @0x140d31b5d 'assign to job: %wresume: no threadgit_settings.jsonMicrosoft VS CodeOc'
+  0x14099f586: mov      ebx, 0x11
+  0x14099f58b: lea      rcx, [rsp + 0x50]
+  0x14099f590: mov      edi, 1
+  0x14099f595: mov      esi, edi
+  0x14099f597: call     0x14013b2e0  ; -> fmt.errorf
+  0x14099f59c: nop      dword ptr [rax]
+  0x14099f5a0: test     rax, rax
+  0x14099f5a3: jne      0x14099f5d8
+  0x14099f5a5: nop      
+  0x14099f5a6: mov      eax, 0x10
+  0x14099f5ab: lea      rbx, [rip + 0x14ad3ae]  ; @0x141e4c960
+  0x14099f5b2: mov      ecx, 1
+  0x14099f5b7: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x14099f5bc: mov      qword ptr [rax + 8], 0x11
+  0x14099f5c4: lea      rdx, [rip + 0x392592]  ; @0x140d31b5d 'assign to job: %wresume: no threadgit_settings.jsonMicrosoft VS CodeOc'
+  0x14099f5cb: mov      qword ptr [rax], rdx
+  0x14099f5ce: mov      rbx, rax
+  0x14099f5d1: lea      rax, [rip + 0x15a3750]  ; @0x141f42d28
+  0x14099f5d8: mov      qword ptr [rsp + 0x40], rax
+  0x14099f5dd: mov      qword ptr [rsp + 0x48], rbx
+  0x14099f5e2: mov      byte ptr [rsp + 0x2f], 0
+  0x14099f5e7: mov      rdx, qword ptr [rsp + 0x70]
+  0x14099f5ec: mov      rax, qword ptr [rdx]
+  0x14099f5ef: call     rax
+  0x14099f5f1: mov      rax, qword ptr [rsp + 0x40]
+  0x14099f5f6: mov      rbx, qword ptr [rsp + 0x48]
+  0x14099f5fb: add      rsp, 0x78
+  0x14099f5ff: pop      rbp
+  0x14099f600: ret      
+  0x14099f601: mov      eax, dword ptr [rsp + 0x90]
+  0x14099f608: call     0x14099f680  ; -> oa6PJZhd_qo.t0hr1RiRn
+  0x14099f60d: mov      qword ptr [rsp + 0x40], rax
+  0x14099f612: mov      qword ptr [rsp + 0x48], rbx
+  0x14099f617: mov      byte ptr [rsp + 0x2f], 0
+  0x14099f61c: mov      rdx, qword ptr [rsp + 0x70]
+  0x14099f621: mov      rcx, qword ptr [rdx]
+  0x14099f624: call     rcx
+  0x14099f626: mov      rax, qword ptr [rsp + 0x40]
+  0x14099f62b: mov      rbx, qword ptr [rsp + 0x48]
+  0x14099f630: add      rsp, 0x78
+  0x14099f634: pop      rbp
+  0x14099f635: ret      
+  0x14099f636: call     0x14004e940  ; -> runtime.deferreturn
+  0x14099f63b: mov      rax, qword ptr [rsp + 0x40]
+  0x14099f640: mov      rbx, qword ptr [rsp + 0x48]
+  0x14099f645: add      rsp, 0x78
+  0x14099f649: pop      rbp
+  0x14099f64a: ret      
+  0x14099f64b: mov      qword ptr [rsp + 8], rax
+  0x14099f650: mov      dword ptr [rsp + 0x10], ebx
+  0x14099f654: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x14099f659: mov      rax, qword ptr [rsp + 8]
+  0x14099f65e: mov      ebx, dword ptr [rsp + 0x10]
+  0x14099f662: jmp      0x14099f460  ; -> oa6PJZhd_qo.rMp8T1o
+  0x14099f667: int3     
+  0x14099f668: int3     
+  0x14099f669: int3     
+  0x14099f66a: int3     
+  0x14099f66b: int3     
+  0x14099f66c: int3     
+  0x14099f66d: int3     
+  0x14099f66e: int3     
+  0x14099f66f: int3     
+  0x14099f670: int3     
+  0x14099f671: int3     
+  0x14099f672: int3     
+  0x14099f673: int3     
+  0x14099f674: int3     
+  0x14099f675: int3     
+  0x14099f676: int3     
+  0x14099f677: int3     
+  0x14099f678: int3     
+  0x14099f679: int3     
+  0x14099f67a: int3     
+  0x14099f67b: int3     
+  0x14099f67c: int3     
+  0x14099f67d: int3     
+  0x14099f67e: int3     
+  0x14099f67f: int3     

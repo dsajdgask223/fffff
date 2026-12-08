@@ -1,0 +1,11 @@
+t=+0.00s memloop start: duration=2s interval=400ms procs=explorer.exe,octarine-client.exe patterns=['H\x83ì(H\x8d\r']
+t=+0.00s note: MEM_IMAGE regions skipped; PE headers reported by address; exec regions reported when they appear; other pattern hits reported only when new after the first complete pass
+t=+0.01s pid=5252 explorer.exe started
+t=+0.01s pid=19196 octarine-client.exe started
+t=+1.11s pid=19196 octarine-client.exe: OpenProcess failed, error 5 (run elevated)
+t=+1.11s note: pass took 1.11s, longer than the interval
+t=+2.25s pid=19196 octarine-client.exe: OpenProcess failed, error 5 (run elevated)
+t=+2.25s note: pass took 1.14s, longer than the interval
+t=+2.25s summary pid=5252 explorer.exe: exec regions=11 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+2.25s summary pid=19196 octarine-client.exe: exec regions=0 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+2.25s memloop done

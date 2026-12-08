@@ -1,0 +1,13 @@
+=== 0x14012e0e0  (0 refs)
+=== 0x14012e160  (0 refs)
+=== 0x1403aeea0  (10 refs)
+  jmp @0x1403aef6e  in golang.org/x/sys/windows.TerminateProcess
+  call @0x140b92d38  in sBSMz1Sgq_aR.lOXVKiCaJRNz
+  call @0x140b96b0a  in sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  call @0x140b9d4e2  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140b9d9fa  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140b9da42  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140b9dc81  in sBSMz1Sgq_aR.lk2rQ5C
+  call @0x140ba72ac  in sBSMz1Sgq_aR.m9UcBPNvhdli
+  call @0x140bb9560  in sBSMz1Sgq_aR.PpNbyc.func1
+  call @0x140bbb305  in sBSMz1Sgq_aR.ZvDoKNwaF6d.func2.2

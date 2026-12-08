@@ -1,0 +1,410 @@
+0x00000251 [?] @.idata
+0x007a92fd [.text] debuggerL
+0x009a82cc [.text] zxIDAT
+0x00bf8398 [.text] DebuggerH97
+0x00d02eec [.rdata] ivNtocCertRGBAFileRoleRandMapTHostBoolPortFromCRLsSeenRowsPipeCmdsPartBindDaysZoneLikeIqmpMaskNoteHwidACKsAutoLinkNcmdTermMetaCondSpanHeldWhenSendLastLeftGiftSymsOIDSCoreDeclDateIntoQinvNextMyIDStmtURLsGUIDTagsWordElemFormHeadInitNodeTierIsCAVarsPoolLeafMACsExprDictLoadURIsDialRuneOrigDoneFlagFuncBaseR
+0x00d03492 [.rdata] IHDRPLTEtRNSIDATIENDfLaCRIFFlong.ps13125yarnpnpmv %d%w: COM1COM2COM3COM4COM5COM6COM7COM8COM9LPT1LPT2LPT3LPT4LPT5LPT6LPT7LPT8LPT9shchinityear.cjs
+0x00d03634 [.rdata] ga.ogg.ogv.pdf.pjp.ppt.rdf.rtf.tif.vtt.wav.xbl.xbm.xht.xls.xml.xsl.zipDATAPINGOpen0x%xX4_2xn--sha1voidasn1htmlNavyTealGreyLimeBlueAquaRed3Red1Bold: %wAMP;Acy;Afr;And;Bcy;Bfr;Cap;Cfr;Chi;Cup;Dcy;Del;Dfr;Dot;ENG;ETH;Ecy;Efr;Eta;Fcy;Ffr;Gcy;Gfr;Hat;Hfr;Icy;Ifr;Int;Jcy;Jfr;Kcy;Kfr;Lcy;Lfr;Lsh;Map;Mcy;Mfr;N
+0x00d058fa [.rdata] CommitAT_oVgAWTja8AWhCaWBottomAaJFz6LocaleBufferAcdbC7AgbzaNConfigAgwpIwAiZhQ7HeaderAjujsPAma8rrCallIDAmktGsAmpca_GCDataApwUdcAqcDOmChangeAsc98gAxINVtAxaPlEAmountAzrRWfB3wXD8B3yjFXImagesB6HykJB8AZGxB8laz9B98q4WUint32BBatMiBD86vqBE75fxBENtGPOffsetBGv9BdBHuDdRBIbTubLatestBLFe5pHeightBOkFCQBST2XpBVbRFQBWD
+0x00d07a0a [.rdata] local/globalru.ws.hk.ws.WARN: wss://severecause=Banned%s: %wSundayMondayFridayAugustUTC-11UTC-02UTC-08UTC-09UTC+12UTC+13minutesecondtime: presetpausedeffortrun_idsha256before[]byte' for stringsetenvreadatrenamehangupkilledGetAceGetACPlistensendto%w: %wfrozenforgotsynceddeniedv
+0x00d0ba40 [.rdata] KBloading%s (%s)/silentlt500msskippedchangercs2.exeblockedfolder %d / %dnil keyPATHEXTsystray[%s] %suc.zonenixwareaimwarefecurityougame__bindshotkeys.legacyGIT_DIRGIT_SSHnetworktoo_oldmanagergit.exeBearer --short--count--prune--depthgit: %wConsole--lang=\\.\%c:upgradeOPTIONSresolveoutputsimport retiredSwap
+0x00d0ba47 [.rdata] ng%s (%s)/silentlt500msskippedchangercs2.exeblockedfolder %d / %dnil keyPATHEXTsystray[%s] %suc.zonenixwareaimwarefecurityougame__bindshotkeys.legacyGIT_DIRGIT_SSHnetworktoo_oldmanagergit.exeBearer --short--count--prune--depthgit: %wConsole--lang=\\.\%c:upgradeOPTIONSresolveoutputsimport retiredSwapperINVA
+0x00d0ba4e [.rdata] s)/silentlt500msskippedchangercs2.exeblockedfolder %d / %dnil keyPATHEXTsystray[%s] %suc.zonenixwareaimwarefecurityougame__bindshotkeys.legacyGIT_DIRGIT_SSHnetworktoo_oldmanagergit.exeBearer --short--count--prune--depthgit: %wConsole--lang=\\.\%c:upgradeOPTIONSresolveoutputsimport retiredSwapperINVALIDSUCC
+0x00d091db [.rdata] mandVersionABcUOfuACe5Gn9ADi0Ra2AE2bowVAH24oK7AHN0uY2Index32AK6LB1MAKa7e8tAL1WfSKAMUCFe7PeersIDIPCGUIDAOnxVqLAQKCGTCRefusedASFhpEnInstallRecipesKeyBlobSubjectAUcREh9AUz1sCeConfirmAVZkcNIAYPEVaISiblingPartialAaQIp9FAaWQF9QAaiIOnXAbN5nsmAdEjPs6CacheMsAeSAmzrOutlineAeaOdLFOptionsAgYPIZWRLESizeAguK4SMAi9DH
+0x00d0a863 [.rdata] ectsjobsMtxdirinfonextMacaFnE68NhandleraJMKLattoCloseaKgpGQGaLrgGonaNER509aOwLg3_aP3qMtaaPlA_KqcurveIDaWmmSJVaYl4yCcreadbufaiZsafHaim4yBWajF8k_ZalzCoVkam1IyLsmatchesaqSnALBaqn3yTRpersistmaxBitsatx_kQAawQ6yoFawqntiVbyteBufb3ix3H0b5LdyYboptionssubGamebEb_cpNbGAmErUoutflowpipereqbRYhRmHbS7i6_3bSgcAH0bUgq4
+0x00d0bf4d [.rdata] -RSAserial:cRLSignshallowpushurlrefs/%stype %q*******<empty>%w: tagF[none]KM_MODEKM_TYPEQM_MODEVLAN_IDavx512fruntimeos/execfips140net/urltls3des
+0x00d0ce06 [.rdata] ;lowast;lowbar;lparlt;lrhard;lsaquo;lsquor;lstrok;lthree;ltimes;ltlarr;ltrPar;mapsto;marker;mcomma;midast;midcir;middot;minusb;minusd;mnplus;models;mstpos;nVDash;nVdash;nacute;ncaron;ncedil;nearhk;nequiv;nesear;nexist;nltrie;nprcue;nrtrie;nsccue;nsimeq;ntilde;numero;nvDash;nvHarr;nvdash;nvlArr;nvrArr;n
+0x00d0dc9a [.rdata] y1PjXB8s2NPtQDysymtabBA_XSDv3BBKRbhzTBCXJV1ehNotAfterBINhidwXBIkN1ClCDNSNamesBNbStBS_WarningsBRVIuWNiDayCountWorktreeSnapshotValueLocBaNOnFT8CommentsTpmStateBegIQvuFBf1A487pFlagSignBiLyWcpaStreamIDOutTableBlG79ppfBlTy7GSkBoyEpC50BpL0_LrABpVTZK0OFragmentSortableRevisionBw_059_1BwwXi2pvUntaggedFontNameC0
+0x00d10cab [.rdata] iticVithkuqihijackedHTTP/1.1If-MatchIf-RangeHTTP/2.0disjointoverlapsboundaryhttp/1.1ContinueAcceptedConflictECDH PCTBlock1MbBlock4Mboffsets:%s %s:%d not in Paletted
+0x00d118ab [.rdata] ganakatakanacolgroupfieldsetnoscriptoptgrouptextarealeft-toptop-leftviewportstyleset-webkit-:%s(...)debugger"delete""export""import""return""switch""typeof"thetasym__PURE__preserveinternalproducerconsumerPANIC=%vdurationHostnameBindings%s.%s.%sPromise<import {SigEd448warning:3des-cbchost keynistp256nistp384
+0x00d11f20 [.rdata] Fd0NFieldNodeAzL3gQ7TDIdleGraceScopeKindB2knG0jEJB3roUS2jbB5F3yXe5NB6WwamfaaB992T4QixB9GV6_HHgBARO47iDaBA_qKyd7lBBhudZebgBFChHRBQYRangeNodeBH7LExUlQBJm_cKp2rBKb1fSYHbBM1a2oac5BO9QPdJN5BOhwmB3suBPCmPVafFFullBytesEdDSASigRBVBFUU4XjBWIUo4NEOBYqVwnSqWBZtUTvDUXBcA0tnPcENundefsymMandatoryBg9iQxfOiBgHKtonVUBg
+0x00d14e73 [.rdata] denhandshaketimed outnot foundUpdate %sfusion-wsWednesdaySeptemberavailablegame_gonemenu.jsonupload_idaudio/wavmenu_hashspent_rub01234567_fork/execRemoveAllinterruptbus errorntdll.dllole32.dllpsapi.dllwinmm.dllFindCloseLocalFreeMoveFileWPurgeCommSetupCommWriteFileWSASendToscheduledbad_inputcancelled
+0x00d16148 [.rdata] estKey_hasError%s%s%s=%s_tls_wrapconstantsinspector"default"conditionthey comeurl.Errorinfo_hashcandidatestop iter^[^:]+://%s %s
+0x00d165f8 [.rdata] AtXpointsAtYpointsAtZrepeatDurimage/jxlimage/jp2image/jpximage/jpmvideo/jpmimage/bpgaudio/mp3audio/midaudio/apeaudio/amraudio/aacvideo/3gpvideo/3g2video/asfencoding=xl/theme/xl/_rels/ppt/tags/
+0x00d16c4a [.rdata] zDEaU3djmnKDEwTqNPnTPDFIrPDmsvSSubmethodsDigestInfoDO4aoaUQhPDPvwiiFf6GDQVdSthhRYDU62oYXAX9D_ZGAOS9CiDakz5L2IE8Db45I7a8MpDdBb79TLeiDdaNUsb8CaDdd4PqSxx6Den6BSTdOCDh9uXfAsluDmu7LcI1P_DnUr77pWfADoAEaGnTZFBodyCloserDp_qnuW_a2Drbva6rd1VSignerInfoDv6oUORYuyServerNameE1wWMCsacjComplex128PostCreateE9wNuPgz3FEA
+0x00d1784c [.rdata] cSQ42bwLWtLU9nMwELaw19itVTGCategoriesReferencesLdyXUBJAzGDefineNameSteamAppIDLoAUUPsgtpLqPPmRZFLQValidAfterLtJ79NNQ_aLtKSbH6tZcExtraNamesM25iZ42C3QM2s3gR44N7M2xUfqsxjjIPCTimeoutMAlub7534xMIcnBEAaACFileFilterMUFVhRlfwzMVaEB83p_ASymbolUsesNumberNodeMYv34nYEvrMdZegH6N6gMehwVK1zaGMfnEq5AhB7Mgk5pwZBTFDefine
+0x00d1b346 [.rdata] i-roundeddevanagariblockquotetop-centerannotationsource-outtranslateYtranslateZidentifier"continue""debugger""function"jsxRuntimehash tokenpercentageML-KEM-768ML-KEM PCTcurve25519SecureJoinkeyPackagevalueArraywrong size_reserved7_reserved6_reserved5_reserved4_reserved3_reserved2_reserved1aes128-ctraes192-ct
+0x00d1ee31 [.rdata] XwaiIgQvIfKla4IcAlearlySecretvMDGfA64YvWsystemClockvR6mQDJFgmavT1iBpkHIzavVLv6AIBh75connOrErrorinvalidatedpacketsSenterrorReaderreqCancelervraBX79TNYwvuJOrJmQJ6Fw00iygeUhdaw42TpNB9kMnw49sVMUaC1Rw7Ma0FNJFLvwFf7ezsihRmwH91_0W_eqAwHzmwizUrWewO7ItsPaRfcerrChanPoolwWHAslxzqPUwbTestt845NrebuildArgsforwardLis
+0x00d22b23 [.rdata] W_nf3atbvGiEWfllBHU2T_BvWkqf9vbJNVmLWlgaPmbqd9ssWlkRcMGxpV55WsO_gaTix7NyWvJqwaKHumhfWwXYhnlnSNMUDropDebuggerX1IBv2kbqo2RX6aocJTtP34pX7R7GI5KKQJWImportRecordXAJn7Cwvk7pOXCj2s1GNNP5_XK0UxhqED9pZDepthCommitsHideTitleBarXTDLoQa6uZn7XV0QSL1ayUiCXXTutWnjA0QlXXk4_zhal2alXajmOiBrXt2cSmallCapsuleDependenciesXg6GzGIW
+0x00d234a7 [.rdata] dqaXfkGYjL5xdrt_NHWam2yIdtMFJoA_NzOCparentCommitdykFtaz5RVkxmatchLengthse0AHW31hEPDwe1abf4gh2zOqdropDebuggereAWzHNt0B6HxeD21E8TbylnAeE_VDDui62nqeKw37v_ScodHeRAhtsLB1SyOcloseSentErreTIta2bwKR9ffipsApprovedeVCaWD6RpRI6firstRefNameeX4eL8VzLsn_decodeOutputjsCacheEntryebEOMwQG2Y0hwroteHeaderswriteFrameMuemn5iHeq
+0x00d209c0 [.rdata] itsmarkerWidthrepeatCountstartOffsetstitchTilestableValuestext/x-perlimage/x-bmpimage/x-psdaudio/x-midaudio/x-wavaudio/basicaudio/x-m4avideo/x-m4vvideo/3gpp2audio/3gpp2video/x-flvimage/x-dwgdrawing/dwgaudio/qcelpimage/x-xcfword/media/word/headerword/footerppt/slides/A2GjrdiNjlRxA5Ol5IUFnHCxA6EaMUpr9Saq
+0x00d23953 [.rdata] uaQXclientTicketkeyShareKeyshvod_0xGOOUoi2oZdlDasl4Xi38rTiHAAMzRi3oA_iH9AQCEi72ELuyoULmiiCq3cJmOP1eZiDAm_xLeSdr6iDOPd45cOd5liFLwJK93yGjfiOJXqY2sVcJCiPaqsJlZXdI6iQBWZFiZvJl2mangleQuotediQlZ9h8jOdMZiSSfKJiSy1MQabsOutputDiriVAnfDmLWN2miWLPDsofxX0Kia7OkGB_uzb1latestHashesib4hwXY92XzaprevTableLogibqIzv0Uq4G
+0x00d2ad42 [.rdata] SystemTimesSysAllocStringDragQueryFileWDragQueryPointGetWindowTextWScreenToClientSetWindowLongWInvalidateRectReleaseCaptureClientToScreenCallNextHookExNotImplementedCloseThemeDataSetWindowThemeAlt+Ctrl+ShiftBrowserForwardBrowserRefreshMediaNextTrackMediaPrevTrackMediaPlayPauseMS Shell Dlg 2failed SetMe
+0x00d2b054 [.rdata] SignerCharacteristicsCriticalOptionsReferralBalanceRejectionReasonKeepDescriptorsExtraExtensionsForbidArgumentsDigestAlgorithmValidPrincipalsFullSizeContentTpmManufacturerKeyLifetimeSecsTPMManufacturerPreferQuotedKeyWait100ContinueConnectionStatePrintNameOffsetLabelStmtIsLoopTextUnmarshalerAdditionalBy
+0x00d2bd52 [.rdata] GetDateFormatExconflictCloseAtconfigs-changedpreview_expirednothing_to_takesubscription_idwizard.git_initsave dialog: %vfile dialog: %vdevmode-changed127.0.0.1:46087unknown call %q/scripts_files/no bundle statsWails panic: 
+0x00d2cf77 [.rdata] HTMLMetaElementHTMLSlotElementHTMLSpanElementHTMLTimeElementHashChangeEventPerformanceMarkRTCIceCandidateTransitionEventWebGLActiveInfoWebKitCSSMatrixXPathExpressionisSecureContextonpointercancelontransitionendontransitionrunspeechSynthesisanimation-delaybackdrop-filterbackground-clipbackground-sizebor
+0x00d34848 [.rdata] ractiveRevocationListEntryQUICEncryptionLevelWindowIsTranslucentSignedByFingerprintKeyserverPrefsValidAssertOrWithKeywordReasonForRevocationMaxHeaderValueCountSECURITY_DESCRIPTORRevokedCertificatesGSSAPIWithMICConfigPreAuthConnCallbackPermittedDNSDomainsImportRecordIndicesRequestSpecificDataPermittedUR
+0x00d35e53 [.rdata] ct typereference not foundwrong delta commandinvalid auth methodnot a packed scriptALE_ORIGINAL_APP_IDARRIVAL_TUNNEL_TYPEAUTHENTICATION_TYPEEMBEDDED_LOCAL_PORTIP_DESTINATION_PORTIP_LOCAL_ADDRESS_V4IP_LOCAL_ADDRESS_V6KM_AUTH_NAP_CONTEXTNEXTHOP_TUNNEL_TYPEORIGINAL_PROFILE_IDRPC_PROXY_AUTH_TYPESUB_INTERFA
+0x00d38b3d [.rdata] alueImportsverbatimModuleSyntax  Resolving %q in %qhttp.ErrNotSupportedhttp.ErrNotMultipartnet.InvalidAddrErrorurl.InvalidHostErrorhex.InvalidByteErrorunsupported KDF %04xinvalid integer typeunexpected error: %sempty wants providedencoding want %q: %smalformed packed-reftmp_objdir-incoming-cannot open 
+0x00d39c96 [.rdata] Debugger.scriptParsedsec-websocket-versionurl port is malformed(?:\.ts|\.tsx|\.jsx)$ package may import "reflectlite.Value.Lenbrotli: invalid stateEXUBERANT_META_NIBBLECreateIpForwardEntry2DeleteIpForwardEntr
+0x00d41794 [.rdata] GetFinalPathNameByHandleWGetQueuedCompletionStatusQueryInformationJobObjectUpdateProcThreadAttributeNtQueryInformationProcessSetupDiCallClassInstallerSetupDiGetDevicePropertyWSetupDiGetSelectedDriverWSetupDiSetSelectedDriverW with too many arguments value_required:scriptNamelocal scripts are foldersLoading injection data...
+0x00d46180 [.rdata] ED_LOCAL_ADDRESS_TYPEIP_DESTINATION_ADDRESS_TYPENEXTHOP_SUB_INTERFACE_INDEXVSWITCH_SOURCE_INTERFACE_IDALE_AUTH_CONNECT_V4_DISCARDALE_AUTH_CONNECT_V6_DISCARDEGRESS_VSWITCH_TRANSPORT_V4EGRESS_VSWITCH_TRANSPORT_V6INBOUND_IPPACKET_V4_DISCARDINBOUND_IPPACKET_V6_DISCARDOUTBOUND_MAC_FRAME_ETHERNETin number (e
+0x00d4b7b2 [.rdata] on Jan 02 15:04:05 -0700 2006: timezone minute out of rangemultipart/form-data; boundary=missing validateFirstLine funcmalformed MIME header line: %qmime: duplicate parameter namechunked line ends with bare LFstream error: stream ID %d; %vframe_settings_ack_with_lengthillegal window increment valueHEAD
+0x00d4fd83 [.rdata] nt valuesfailed to marshal close frame: %wreceived fragmented control frameWEBVIEW2_PIPE_FOR_SCRIPT_DEBUGGERarchive/tar: cannot encode headernegative size on header-only typearchive/tar: unknown file mode %vrecovered from errgroup.Group: %vconnection doesn't support ML-DSAtls: malformed outer client hellotl
+0x00d57365 [.rdata] entifierx509: empty name constraints extensionx509: failed to parse EC private key: x509: cannot validate certificate for config invalid key in remote or branchCALLOUT_RESERVED_AUTH_CONNECT_LAYER_V4CALLOUT_RESERVED_AUTH_CONNECT_LAYER_V6CALLOUT_TCP_TEMPLATES_CONNECT_LAYER_V4CALLOUT_TCP_TEMPLATES_CONNECT
+0x00d5b2e5 [.rdata] ified chainx509: OID components must be non-negativex509: cannot parse URI %q: invalid domain%d candidate chains with invalid policiesfsnotify: can't remove non-existent watchfsnotify: not supported with this backendpacked script corrupt or the key is wrongCALLOUT_SET_OPTIONS_AUTH_CONNECT_LAYER_V4CALLO
+0x00d61673 [.rdata] 509: malformed public key algorithm identifierx509: invalid ML-DSA private key ASN.1 encoding%d candidate chains with incompatible key usageGo struct field %s has malformed `json` tag: %vflow control update exceeds maximum window sizewr.done != nil for write100ContinueHeadersFrame1xx informational resp
+0x00d6692a [.rdata] onn: too many idle connections for hostnon-CONNECT pattern with unclean path can never matchdescribeConflict called with non-conflicting patternsnet/http: CloseNotify called after ServeHTTP finishedframe content size %d given, but %d bytes was writtenexpected handshake response status code %v but got %vMust
+0x00d66943 [.rdata] tions for hostnon-CONNECT pattern with unclean path can never matchdescribeConflict called with non-conflicting patternsnet/http: CloseNotify called after ServeHTTP finishedframe content size %d given, but %d bytes was writtenexpected handshake response status code %v but got %vMust use "outdir" when there 
+0x00d6723e [.rdata] mt: scanning called UnreadRune with no rune availabledefault-src 'none'; style-src 'unsafe-inline'; sandboxfrontend/dist/assets/TTFirsNeue-Regular-BqFlXYlK.woff2binary.Write: some values are not fixed-sized in type 
+0x00d6beb2 [.rdata] ne matched %sbranch config: rebase must be one of 'true' or 'interactive'Go struct fields %s and %s conflict over JSON object name %qclient connection is closing (BUG: this is not user visible)internal error: attempt to send frame on a closed stream: %vmalformed response from server: missing status pseudo h
+0x00d7323b [.rdata] nction continued iteration after function for loop body returned falsepattern %q (registered at %s) conflicts with pattern %q (registered at %s):
+0x00d73d5e [.rdata] ion (%T) returned a nil *Response with a nil errorbug: unexpected way for two patterns %s and %s to conflict: methods %s, paths %scrypto/ecdh: internal error: nistec ScalarBaseMult failed for a fixed-size inputsize of data directories(%d) is inconsistent with number of data directories(%d)tls: either Server
+0x00d74c60 [.rdata] ut leaf contains unknown or unconstrained name:  (possibly because of %q while trying to verify candidate authority certificate %q)embedded Go struct field %s of non-struct type must be explicitly given a JSON nameUsing an arbitrary value as the second argument to "import()" is not possible in %sCSS ne
+0x00d7f71a [.rdata] pSpecifiedIsPromiscuousIsAuthFWIsReclassifyIsOutboundPassThruIsInboundPassThruIsConnectionRedirectedConflicting program detected
+0x00d81024 [.rdata]   "webSocketDebuggerUrl": "ws://127.0.0.1:%d/%s"
+0x00d8288e [.rdata] HSAEDDAKMAgGBmeBDAECATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veWUuYy5s
+0x00d833d7 [.rdata] MAgGBmeBDAECATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veDIuYy5sZW5jci5v
+0x00d89703 [.rdata] TmXwY015J5rGelz1nZjJuxc2kioaX29XJBnhMkP531rSdG5uMwIDAQABo4HuMIHr
+0x00d89ef2 [.rdata] ATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veXIuYy5sZW5jci5vcmcvMA0GCSqG
+0x00d8b2a9 [.rdata] Xzze41xNG/cLJyuqC0J3U095ah2H2QIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00d8b9b2 [.rdata] WRt/uTp8n1wBnWIEwii9Cq08yhDsGwIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00d8c7c4 [.rdata] lH2A1761dHaceWkBRqcV3HkuFIGIlQIDAQABo4H4MIH1MA4GA1UdDwEB/wQEAwIB
+0x00d8cd32 [.rdata] wpaymentrequestrikeytypeallowusermediagroupingaltfooterubyasyncanvasidefaultitleaudioncancelautofocusandboxmplaceholderautoplaysinlinebdoncanplaythrough1bgsoundisabledivarbigblinkindraggablegendblockquotebuttonabortcitempropenoncecolgrouplaintextrackcolorcolspannotation-xmlcommandcontrolsectionblurcoordsha
+0x00d8ceb3 [.rdata] dforeignObjectforeignobjectformactionautocompleteerrorformenctypemustmatchallengeformmethodformnovalidatetimeformtargethiddenoscripthigh3hreflanghttp-equivideonclickiframeimageimglyph4isindexismappletitemtypemarqueematheadersmallowfullscreenmaxlength5minlength6mtextareadonlymultiplemutedoncloseamlessor
+0x00efb439 [.rdata] flex-wrap:wrap}.conn-overlay-meta-item{display:inline-flex;align-items:center;gap:6px}.conn-overlay.conflict-overlay{z-index:10000}.conflict-overlay-ring{position:relative;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin-bottom:6px}.conflict-overlay-
+0x00efb459 [.rdata] a-item{display:inline-flex;align-items:center;gap:6px}.conn-overlay.conflict-overlay{z-index:10000}.conflict-overlay-ring{position:relative;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin-bottom:6px}.conflict-overlay-ring svg{position:absolute;top:0
+0x00efb4f8 [.rdata] 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin-bottom:6px}.conflict-overlay-ring svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;transform:rotate(-90deg)}.conflict-overlay-ring-track{fill:none;stroke:#e05a5a24;stroke-width:5}.conflict-overl
+0x00efb573 [.rdata] vg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;transform:rotate(-90deg)}.conflict-overlay-ring-track{fill:none;stroke:#e05a5a24;stroke-width:5}.conflict-overlay-ring-bar{fill:none;stroke:var(--error);stroke-width:5;stroke-linecap:round;transition:stroke-dashoffset .1s linear;filte
+0x00efb5ba [.rdata] 0%;transform:rotate(-90deg)}.conflict-overlay-ring-track{fill:none;stroke:#e05a5a24;stroke-width:5}.conflict-overlay-ring-bar{fill:none;stroke:var(--error);stroke-width:5;stroke-linecap:round;transition:stroke-dashoffset .1s linear;filter:drop-shadow(0 0 6px rgba(224,90,90,.45))}.conflict-overlay-seconds{fo
+0x00efb66f [.rdata] ecap:round;transition:stroke-dashoffset .1s linear;filter:drop-shadow(0 0 6px rgba(224,90,90,.45))}.conflict-overlay-seconds{font-size:36px;font-weight:700;line-height:1;color:var(--text-primary);font-variant-numeric:tabular-nums}.conflict-overlay-unit{margin-top:2px;font-size:10px;font-weight:600;letter-sp
+0x00efb6f2 [.rdata] ize:36px;font-weight:700;line-height:1;color:var(--text-primary);font-variant-numeric:tabular-nums}.conflict-overlay-unit{margin-top:2px;font-size:10px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--text-muted)}.modal-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;background
+0x00f150b2 [.rdata] display:flex;align-items:center;gap:6px;margin-top:4px;font-size:11px;color:var(--accent-text)}.wiz-conflicts{display:flex;flex-direction:column;gap:6px}.ls-title-row>.tip-anchor{flex:0 0 auto;max-width:45%;margin-top:4px}.ls-title-row>.tip-anchor .ls-git-chip{max-width:100%;margin-top:0}.ls-sections{displa
+0x00f2dac9 [.rdata] victionBody:"You were signed out because this account signed in on another device.",evictionOk:"OK",conflictTitle:"Conflicting program detected",conflictBody:"Another program is interfering with Octarine or the game: another cheat, a skin changer or a similar program. Close all such programs, then start the
+0x00f2dad8 [.rdata] u were signed out because this account signed in on another device.",evictionOk:"OK",conflictTitle:"Conflicting program detected",conflictBody:"Another program is interfering with Octarine or the game: another cheat, a skin changer or a similar program. Close all such programs, then start the client again. 
+0x00f2daf6 [.rdata]  account signed in on another device.",evictionOk:"OK",conflictTitle:"Conflicting program detected",conflictBody:"Another program is interfering with Octarine or the game: another cheat, a skin changer or a similar program. Close all such programs, then start the client again. If this keeps happening, your 
+0x00f2dbdf [.rdata]  such programs, then start the client again. If this keeps happening, your account may be blocked.",conflictClosingIn:"The client will close in",conflictClosing:"Closing the client",conflictSeconds:"sec",conflictSteamNote:"Steam and running games will close too",restrictBanTitle:"Account banned",restrictBan
+0x00f2dc0c [.rdata] If this keeps happening, your account may be blocked.",conflictClosingIn:"The client will close in",conflictClosing:"Closing the client",conflictSeconds:"sec",conflictSteamNote:"Steam and running games will close too",restrictBanTitle:"Account banned",restrictBanGenericBody:"Access to your account has been 
+0x00f2dc31 [.rdata]  may be blocked.",conflictClosingIn:"The client will close in",conflictClosing:"Closing the client",conflictSeconds:"sec",conflictSteamNote:"Steam and running games will close too",restrictBanTitle:"Account banned",restrictBanGenericBody:"Access to your account has been restricted.",restrictMaintenanceTitle
+0x00f2dc47 [.rdata] lictClosingIn:"The client will close in",conflictClosing:"Closing the client",conflictSeconds:"sec",conflictSteamNote:"Steam and running games will close too",restrictBanTitle:"Account banned",restrictBanGenericBody:"Access to your account has been restricted.",restrictMaintenanceTitle:"Under maintenance",r
+0x00f30fa3 [.rdata] mits:"The limits show once the AI is there in a game.",aiHours:"{h} h {m} min",aiMinutes:"{m} min",aiDays:"{d} d {h} h",notifSoundTitle:"Notification sound",notifSoundEnabled:"Play a sound on new notifications",notifSoundVolume:"Volume",notifSoundVolumeValue:"{value}%",notifSoundType:"Sound type",notif
+0x00f318e9 [.rdata] t sent successfully",withdrawalErrorInsufficientBalance:"Insufficient balance.",withdrawalErrorInvalidAmount:"Invalid amount.",withdrawalErrorInvalidMethod:"Invalid withdrawal method. Only USDT TRC 20 is allowed.",withdrawalErrorRefused:"The server refused the request.",withdrawalErrorNotConnected:"No 
+0x00f3394a [.rdata] he SDK's folder is not a clone: delete it and update again.",wizPackageManager:"Package manager",wizConflicts:"The folder has {n} of the template's files already.",wizOnlyMissing:"Add only the missing files (the ones there stay as they are)",wizWarn_sdk_there:"The SDK's folder was there already: left as it 
+0x00f35d9f [.rdata] es with an update. Restart the game after it.",lcDevToolsOpen:"Open DevTools",lcDevToolsTip:"The V8 debugger as in Chrome: breakpoints, stepping, profiler, heap snapshots. Beta build only.",lcDevToolsNotBeta:"DevTools is only in the game
+0x00f41c12 [.rdata] ",conflictTitle:"
+0x00f41c65 [.rdata] ",conflictBody:"
+0x00f41e09 [.rdata] .",conflictClosingIn:"
+0x00f41e48 [.rdata] ",conflictClosing:"
+0x00f41e7a [.rdata] ",conflictSeconds:"
+0x00f41e93 [.rdata] ",conflictSteamNote:"Steam 
+0x00f4692c [.rdata] ",aiDays:"{d} 
+0x00f476bf [.rdata] .",withdrawalErrorInvalidAmount:"
+0x00f4a74b [.rdata] ",wizConflicts:"
+0x00f59ff3 [.rdata] ",conflictClosingIn:"
+0x00f5d9ec [.rdata] ",withdrawalErrorInvalidAmount:"
+0x00f77760 [.rdata] })]})})}const od=1e4,pr=44,hs=2*Math.PI*pr;function Fa(){var c;const t=((c=Pt.value)==null?void 0:c.conflictCloseAt)??0,[n,r]=m(()=>Date.now());if(_(()=>{if(t<=0)return;r(Date.now());const o=setInterval(()=>r(Date.now()),100);return()=>clearInterval(o)},[t]),t<=0)return null;const s=Math.max(0,t-n),a=Math.m
+0x00f77872 [.rdata] l;const s=Math.max(0,t-n),a=Math.min(1,s/od),l=Math.ceil(s/1e3);return e("div",{class:"conn-overlay conflict-overlay",role:"alertdialog","aria-modal":"true",children:e("div",{class:"conn-overlay-card",children:[e("div",{class:"conn-overlay-icon","aria-hidden":"true",children:[e("span",{class:"conn-overlay-i
+0x00f7799e [.rdata] verlay-icon-pulse"}),e(T,{name:"alert",size:34})]}),e("div",{class:"conn-overlay-title",children:i("conflictTitle")}),e("div",{class:"conn-overlay-subtitle",children:i("conflictBody")}),e("div",{class:"conn-overlay-timer-block",children:l>0?e(re,{children:[e("div",{class:"conflict-overlay-ring",children:[e(
+0x00f779e3 [.rdata] onn-overlay-title",children:i("conflictTitle")}),e("div",{class:"conn-overlay-subtitle",children:i("conflictBody")}),e("div",{class:"conn-overlay-timer-block",children:l>0?e(re,{children:[e("div",{class:"conflict-overlay-ring",children:[e("svg",{viewBox:"0 0 100 100","aria-hidden":"true",children:[e("circle
+0x00f77a4b [.rdata] lictBody")}),e("div",{class:"conn-overlay-timer-block",children:l>0?e(re,{children:[e("div",{class:"conflict-overlay-ring",children:[e("svg",{viewBox:"0 0 100 100","aria-hidden":"true",children:[e("circle",{class:"conflict-overlay-ring-track",cx:"50",cy:"50",r:pr}),e("circle",{class:"conflict-overlay-ring-b
+0x00f77abd [.rdata] ay-ring",children:[e("svg",{viewBox:"0 0 100 100","aria-hidden":"true",children:[e("circle",{class:"conflict-overlay-ring-track",cx:"50",cy:"50",r:pr}),e("circle",{class:"conflict-overlay-ring-bar",cx:"50",cy:"50",r:pr,"stroke-dasharray":hs,"stroke-dashoffset":hs*(1-a)})]}),e("span",{class:"conflict-overlay
+0x00f77b04 [.rdata] children:[e("circle",{class:"conflict-overlay-ring-track",cx:"50",cy:"50",r:pr}),e("circle",{class:"conflict-overlay-ring-bar",cx:"50",cy:"50",r:pr,"stroke-dasharray":hs,"stroke-dashoffset":hs*(1-a)})]}),e("span",{class:"conflict-overlay-seconds",children:l}),e("span",{class:"conflict-overlay-unit",children
+0x00f77b7d [.rdata] -bar",cx:"50",cy:"50",r:pr,"stroke-dasharray":hs,"stroke-dashoffset":hs*(1-a)})]}),e("span",{class:"conflict-overlay-seconds",children:l}),e("span",{class:"conflict-overlay-unit",children:i("conflictSeconds")})]}),e("div",{class:"conn-overlay-timer-label",children:i("conflictClosingIn")})]}):e(re,{children:
+0x00f77bb5 [.rdata] -dashoffset":hs*(1-a)})]}),e("span",{class:"conflict-overlay-seconds",children:l}),e("span",{class:"conflict-overlay-unit",children:i("conflictSeconds")})]}),e("div",{class:"conn-overlay-timer-label",children:i("conflictClosingIn")})]}):e(re,{children:[e("div",{class:"conn-overlay-dots","aria-hidden":"true"
+0x00f77bd8 [.rdata] ,{class:"conflict-overlay-seconds",children:l}),e("span",{class:"conflict-overlay-unit",children:i("conflictSeconds")})]}),e("div",{class:"conn-overlay-timer-label",children:i("conflictClosingIn")})]}):e(re,{children:[e("div",{class:"conn-overlay-dots","aria-hidden":"true",children:[e("span",{}),e("span",{}
+0x00f77c25 [.rdata] rlay-unit",children:i("conflictSeconds")})]}),e("div",{class:"conn-overlay-timer-label",children:i("conflictClosingIn")})]}):e(re,{children:[e("div",{class:"conn-overlay-dots","aria-hidden":"true",children:[e("span",{}),e("span",{}),e("span",{})]}),e("div",{class:"conn-overlay-timer-label",children:i("confl
+0x00f77cf0 [.rdata] en:[e("span",{}),e("span",{}),e("span",{})]}),e("div",{class:"conn-overlay-timer-label",children:i("conflictClosing")})]})}),e("div",{class:"conn-overlay-meta",children:e("span",{class:"conn-overlay-meta-item",children:[e(T,{name:"info",size:13}),i("conflictSteamNote")]})})]})})}function dd(t){var r;const n
+0x00f77d86 [.rdata] lay-meta",children:e("span",{class:"conn-overlay-meta-item",children:[e(T,{name:"info",size:13}),i("conflictSteamNote")]})})]})})}function dd(t){var r;const n=(r=zt.find(s=>s.id===t.gameId))==null?void 0:r.displayName;switch(t.kind){case li.scriptDownload:return i("resourcesDownloading");case li.scriptsPrep
+0x00f7b22b [.rdata] At}):e(Te,{mode:"wait",children:Y?e(Sd,{label:ee},"overlay"):e(Q.form,{class:"form",onSubmit:h,noValidate:!0,initial:{opacity:0},animate:{opacity:1},transition:{duration:.35,ease:"easeOut"},children:[e("div",{class:"auth-title",children:i("signIn")}),e(Lt,{type:"text",icon:"account",placeholder:i("emai
+0x00f7bde9 [.rdata] e.restriction,loginRetryAt:te.loginRetryAt,backTo:"/login"}):e("form",{class:"form",onSubmit:P,noValidate:!0,children:[e("div",{class:"auth-title",children:i("signUp")}),e(Lt,{type:"text",icon:"account",placeholder:i("usernameLabel"),autoComplete:"username",value:r,onInput:o,onBlur:()=>k("username"),er
+0x00f7ca31 [.rdata] dateInfo,x=n==="email"?i("sendCode"):i("resetSubmit");return e("form",{class:"form",onSubmit:S,noValidate:!0,children:[e("div",{class:"auth-title",children:i("forgotPasswordTitle")}),e("div",{class:"auth-subtitle",children:n==="email"?i("resetStepEmail"):i("resetStepCode")}),e(Lt,{type:"email",icon:"ma
+0x00f7e5b2 [.rdata] le")}),e("p",{class:"sub-card-subtitle",children:ue})]})]}),e("form",{class:"form",onSubmit:Re,noValidate:!0,children:[e(je,{size:"md",type:"email",icon:"mail",placeholder:i("newEmailPlaceholder"),autoComplete:"email",value:L,disabled:r||x==="code",onInput:nt,onBlur:()=>{R(!0),te(Jt(L))},error:Z??void 
+0x00f98ba6 [.rdata] balance":return"withdrawalErrorInsufficientBalance";case"invalid_amount":return"withdrawalErrorInvalidAmount";case"invalid_method":return"withdrawalErrorInvalidMethod";case"not_connected":return"withdrawalErrorNotConnected";case"timeout":return"withdrawalErrorTimeout";default:return"withdrawalErrorRefu
+0x00f9f199 [.rdata] .ceil(t/6e4);if(n<=1)return i("aiResetsSoon");const r=Math.floor(n/60),s=Math.floor(r/24),a=s>0?i("aiDays").replace("{d}",String(s)).replace("{h}",String(r%24)):r>0?i("aiHours").replace("{h}",String(r)).replace("{m}",String(n%60)):i("aiMinutes").replace("{m}",String(n));return i("aiResetsIn").replace("
+0x00fa52b7 [.rdata] e,onlyMissing:pe});_(()=>{var ke;if(d!==4||!a)return;let q=!0;return(ke=z())==null||ke.PreviewScriptConflicts(ve()).then(Me=>{q&&me(Me??[])}).catch(()=>{}),()=>{q=!1}},[d,a,h,S]);const Ae=async()=>{const q=z();if(!(!q||ye||Qe||U.length>0&&!pe)){le(""),ue(!0),Xi(Ys,L.trim()),Xi(Qs,Y.join(","));try{const ke=a
+0x00fa65ed [.rdata] .packageManagers)??[]).map(q=>({value:q,label:q})),onChange:nt})]}),U.length>0&&e("div",{class:"wiz-conflicts",children:[e("div",{class:"ls-row-note",children:i("wizConflicts").replace("{n}",String(U.length))}),e("pre",{class:"clone-log",children:U.slice(0,12).join(`
+0x00fa662e [.rdata] }),U.length>0&&e("div",{class:"wiz-conflicts",children:[e("div",{class:"ls-row-note",children:i("wizConflicts").replace("{n}",String(U.length))}),e("pre",{class:"clone-log",children:U.slice(0,12).join(`
+0x00ffbdc0 [.rdata]           validateHydratableInstance(
+0x00ffc559 [.rdata]           validateHydratableTextInstance(
+0x01018fba [.rdata]                   workInProgressRootDidAttachPingListener &&
+0x0101ac33 [.rdata]     didAttemptEntireTree
+0x0101ad24 [.rdata]     didAttemptEntireTree && (root.warmLanes |= suspendedLanes);
+0x0101ad65 [.rdata]     didAttemptEntireTree = root.expirationTimes;
+0x0101ae14 [.rdata]       didAttemptEntireTree[index$4] = -1;
+0x0101b515 [.rdata]     workInProgressRootDidAttachPingListener = !1;
+0x01021f5f [.rdata]       ((workInProgressRootDidAttachPingListener = !0),
+0x01027d2e [.rdata]   var validateHydratableInstance = $$$config.validateHydratableInstance,
+0x01027d76 [.rdata]     validateHydratableTextInstance = $$$config.validateHydratableTextInstance,
+0x0102d5a5 [.rdata]     workInProgressRootDidAttachPingListener = !1,
+0x0103f36d [.rdata] o||o===void 0))if(Object.hasOwnProperty.call(t,r))i[r]=t[r](l,o);else throw new Error("Config merge conflict for field "+r)}for(let s in e)i[s]===void 0&&(i[s]=e[s]);return i}class $t{eq(e){return this==e}range(e,t=e){return Ei.create(e,t,this)}}$t.prototype.startSide=$t.prototype.endSide=0;$t.prototype.poi
+0x01071cf8 [.rdata] replace(/\??\.$/,""),prefix:i,dotted:s}}const lO="async await break case catch class const continue debugger default delete do else enum export extends false finally for function if import in instanceof interface let new null of return static super switch this throw true try typeof undefined var void while 
+0x0108736f [.rdata]  const using function class extends":m.definitionKeyword,"import export from":m.moduleKeyword,"with debugger new":m.keyword,TemplateString:m.special(m.string),super:m.atom,BooleanLiteral:m.bool,this:m.self,null:m.null,Star:m.modifier,VariableName:m.variableName,"CallExpression/VariableName TaggedTemplateExp
+0x01087d13 [.rdata] e:504,switch:508,case:514,try:520,catch:524,finally:528,return:532,throw:536,break:540,continue:544,debugger:548},nm={__proto__:null,async:129,get:131,set:133,declare:195,public:197,private:197,protected:197,static:199,abstract:201,override:203,readonly:209,accessor:211,new:403},sm={__proto__:null,"<":193},
+0x0108159d [.rdata]  i}forceReduce(){let{parser:e}=this.p,t=e.stateSlot(this.state,5);if((t&65536)==0)return!1;if(!e.validAction(this.state,t)){let i=t>>19,s=t&65535,r=this.stack.length-i*3;if(r<0||e.getGoto(this.stack[r],s,!1)<0){let o=this.findForcedReduction();if(o==null)return!1;t=o}this.storeNode(0,this.pos,this.pos,
+0x01086363 [.rdata] return 0}stateSlot(e,t){return this.states[e*6+t]}stateFlag(e,t){return(this.stateSlot(e,0)&t)>0}validAction(e,t){return!!this.allActions(e,i=>i==t?!0:null)}allActions(e,t){let i=this.stateSlot(e,4),s=i?t(i):void 0;for(let r=this.stateSlot(e,1);s==null;r+=3){if(this.data[r]==65535)if(this.data[r+1]==1)
+0x01095890 [.rdata] finally ReturnStatement return ThrowStatement throw BreakStatement break ContinueStatement continue DebuggerStatement debugger LabeledStatement ExpressionStatement SingleExpression SingleClassItem",maxTerm:381,context:Ng,nodeProps:[["isolate",-8,5,6,14,37,39,51,53,55,""],["group",-26,9,17,19,68,208,212,216,
+0x010958a2 [.rdata] ement return ThrowStatement throw BreakStatement break ContinueStatement continue DebuggerStatement debugger LabeledStatement ExpressionStatement SingleExpression SingleClassItem",maxTerm:381,context:Ng,nodeProps:[["isolate",-8,5,6,14,37,39,51,53,55,""],["group",-26,9,17,19,68,208,212,216,217,219,222,225,23
+0x010a0229 [.rdata] .didat
+0x010bd021 [.rdata] Friday
+0x010c2eac [.rdata] .idata$5
+0x010c314d [.rdata] .didat$2
+0x010c3161 [.rdata] .didat$3
+0x010c3175 [.rdata] .didat$4
+0x010c3189 [.rdata] .didat$6
+0x010c319d [.rdata] .didat$7
+0x010c31b0 [.rdata] .idata$2
+0x010c31c4 [.rdata] .idata$3
+0x010c31d8 [.rdata] .idata$4
+0x010c31ec [.rdata] .idata$6
+0x010c3245 [.rdata] .didat$5
+0x010c3d13 [.rdata] IsDebuggerPresent
+0x010c3f43 [.rdata] OutputDebugStringW
+0x0129be31 [.rdata] runtime.lfnodeValidate
+0x0129eb13 [.rdata] runtime.(*pallocData).findScavengeCandidate
+0x012ca975 [.rdata] crypto/rsa.(*PrivateKey).Validate
+0x012e3342 [.rdata] net/textproto.noValidation
+0x012e4ba8 [.rdata] vendor/golang.org/x/net/idna.validateAndMap
+0x012e4cc3 [.rdata] vendor/golang.org/x/net/idna.validateFromPunycode
+0x012e4d00 [.rdata] vendor/golang.org/x/net/idna.(*Profile).validateLabel
+0x012e4d36 [.rdata] vendor/golang.org/x/net/idna.(*Profile).validateLabels
+0x012e7b4a [.rdata] net/http/internal/httpcommon.validateHeaders
+0x012e870b [.rdata] net/http/internal/http2.(*FrameHeader).invalidate
+0x012efa9f [.rdata] net/http/internal/http2.(*DataFrame).invalidate
+0x012efc65 [.rdata] net/http/internal/http2.(*HeadersFrame).invalidate
+0x012efed6 [.rdata] net/http/internal/http2.(*PingFrame).invalidate
+0x012effd8 [.rdata] net/http/internal/http2.(*WindowUpdateFrame).invalidate
+0x012f00cb [.rdata] net/http/internal/http2.(*RSTStreamFrame).invalidate
+0x012f01b9 [.rdata] net/http/internal/http2.(*SettingsFrame).invalidate
+0x012f029d [.rdata] net/http/internal/http2.(*GoAwayFrame).invalidate
+0x012f055d [.rdata] net/http/internal/http2.MetaHeadersFrame.invalidate
+0x012f0594 [.rdata] net/http/internal/http2.(*MetaHeadersFrame).invalidate
+0x012f06df [.rdata] net/http/internal/http2.(*PriorityFrame).invalidate
+0x012f07eb [.rdata] net/http/internal/http2.(*PriorityUpdateFrame).invalidate
+0x012f0d8d [.rdata] net/http/internal/http2.(*UnknownFrame).invalidate
+0x012f0e8f [.rdata] net/http/internal/http2.(*ContinuationFrame).invalidate
+0x012f0f8c [.rdata] net/http/internal/http2.(*PushPromiseFrame).invalidate
+0x012f2306 [.rdata] net/http.validateClientConnRequest
+0x012f3710 [.rdata] net/http.describeConflict
+0x012f3e5c [.rdata] net/http.(*routingIndex).possiblyConflictingPatterns
+0x012f3e91 [.rdata] net/http.(*routingIndex).possiblyConflictingPatterns.func1
+0x012f5693 [.rdata] net/http.(*socksDialer).validateTarget
+0x012f5de5 [.rdata] net/http.validateHeaders
+0x012f76eb [.rdata] net/http.(*pattern).conflictsWith
+0x01304b24 [.rdata] encoding/json/jsontext.(*decodeBuffer).invalidatePreviousRead
+0x01304b62 [.rdata] encoding/json/jsontext.(*decodeBuffer).invalidatePreviousRead.func1
+0x0130666f [.rdata] encoding/json/jsontext.(*stateMachine).InvalidateDisabledNamespaces
+0x013066b1 [.rdata] encoding/json/jsontext.(*stateEntry).invalidateNamespace
+0x013086c8 [.rdata] encoding/json/v2.makeInvalidArshaler
+0x01309787 [.rdata] encoding/json/v2.makeInvalidArshaler.func2
+0x013097b2 [.rdata] encoding/json/v2.makeInvalidArshaler.func1
+0x01339565 [.rdata] github.com/google/uuid.Validate
+0x0133a215 [.rdata] os/exec.validateLookPath
+0x0133e7ac [.rdata] text/template.(*state).validateType
+0x0133f982 [.rdata] archive/tar.validateSparseEntries
+0x0134262d [.rdata] github.com/evanw/esbuild/internal/helpers.UTF16ToStringWithValidation
+0x01348cf4 [.rdata] github.com/evanw/esbuild/internal/css_parser.isInvalidAnimationName
+0x0134ef45 [.rdata] github.com/evanw/esbuild/internal/js_parser.(*parser).validateFunctionName
+0x0134ef90 [.rdata] github.com/evanw/esbuild/internal/js_parser.(*parser).validateDeclaredSymbolName
+0x013503fb [.rdata] github.com/evanw/esbuild/internal/js_parser.(*parser).isValidAssignmentTarget
+0x0135ae8d [.rdata] github.com/evanw/esbuild/internal/bundler.(*scanner).validateTLA
+0x0135d576 [.rdata] github.com/evanw/esbuild/internal/js_printer.wrapToAvoidAmbiguousElse
+0x0135e278 [.rdata] github.com/evanw/esbuild/internal/linker.(*linkerContext).validateComposesFromProperties
+0x0135e472 [.rdata] github.com/evanw/esbuild/internal/linker.(*linkerContext).maybeForbidArbitraryModuleNamespaceIdentifier
+0x0135fa6a [.rdata] github.com/evanw/esbuild/internal/linker.(*linkerContext).validateComposesFromProperties.func1
+0x013609fb [.rdata] github.com/evanw/esbuild/pkg/api.validatePathTemplate
+0x01360a31 [.rdata] github.com/evanw/esbuild/pkg/api.validateFeatures
+0x01360acd [.rdata] github.com/evanw/esbuild/pkg/api.validateSupported
+0x01360b00 [.rdata] github.com/evanw/esbuild/pkg/api.validateGlobalName
+0x01360b34 [.rdata] github.com/evanw/esbuild/pkg/api.validateRegex
+0x01360b63 [.rdata] github.com/evanw/esbuild/pkg/api.validateExternals
+0x01360b96 [.rdata] github.com/evanw/esbuild/pkg/api.validateAlias
+0x01360bc5 [.rdata] github.com/evanw/esbuild/pkg/api.validateResolveExtensions
+0x01360c32 [.rdata] github.com/evanw/esbuild/pkg/api.validateLoaders
+0x01360c63 [.rdata] github.com/evanw/esbuild/pkg/api.validateLoader
+0x01360c93 [.rdata] github.com/evanw/esbuild/pkg/api.validateJSXExpr
+0x01360cc4 [.rdata] github.com/evanw/esbuild/pkg/api.validateDefines
+0x01360cf5 [.rdata] github.com/evanw/esbuild/pkg/api.validateLogOverrides
+0x01360d2b [.rdata] github.com/evanw/esbuild/pkg/api.validateLogLevel
+0x01360d5d [.rdata] github.com/evanw/esbuild/pkg/api.validatePath
+0x01360d8b [.rdata] github.com/evanw/esbuild/pkg/api.validateOutputExtensions
+0x01360dc5 [.rdata] github.com/evanw/esbuild/pkg/api.validateBannerOrFooter
+0x01360dfd [.rdata] github.com/evanw/esbuild/pkg/api.validateKeepNames
+0x01360fbb [.rdata] github.com/evanw/esbuild/pkg/api.validateColor
+0x01361162 [.rdata] github.com/evanw/esbuild/pkg/api.validateBuildOptions
+0x01361198 [.rdata] github.com/evanw/esbuild/pkg/api.validatePlatform
+0x0136124f [.rdata] github.com/evanw/esbuild/pkg/api.validateSourceMap
+0x01361282 [.rdata] github.com/evanw/esbuild/pkg/api.validateLegalComments
+0x013612b9 [.rdata] github.com/evanw/esbuild/pkg/api.validateASCIIOnly
+0x013612ec [.rdata] github.com/evanw/esbuild/pkg/api.validateTreeShaking
+0x01361321 [.rdata] github.com/evanw/esbuild/pkg/api.validateFormat
+0x01361351 [.rdata] github.com/evanw/esbuild/pkg/api.validateExternalPackages
+0x013614f1 [.rdata] github.com/evanw/esbuild/pkg/api.(*pluginImpl).validatePathsArray
+0x0136273e [.rdata] github.com/go-git/go-git/v5/plumbing.ReferenceName.Validate
+0x01363420 [.rdata] github.com/go-git/go-git/v5/plumbing.(*ReferenceName).Validate
+0x01363ce9 [.rdata] github.com/go-git/go-git/v5/plumbing/format/index.validateHeader
+0x013690aa [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*curve25519).ValidateECDH
+0x013694ac [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*ed25519).ValidateEdDSA
+0x013698cc [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*ed448).ValidateEdDSA
+0x01369e43 [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*genericCurve).validate
+0x01369e91 [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*genericCurve).ValidateECDSA
+0x01369ee4 [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*genericCurve).ValidateECDH
+0x0136a1da [.rdata] github.com/ProtonMail/go-crypto/openpgp/internal/ecc.(*x448).ValidateECDH
+0x01372a75 [.rdata] github.com/go-git/go-git/v5/config.(*Branch).Validate
+0x01372c4f [.rdata] github.com/go-git/go-git/v5/config.(*Config).Validate
+0x013731db [.rdata] github.com/go-git/go-git/v5/config.(*RemoteConfig).Validate
+0x013733c6 [.rdata] github.com/go-git/go-git/v5/config.(*Submodule).Validate
+0x0137346c [.rdata] github.com/go-git/go-git/v5/config.RefSpec.Validate
+0x01373704 [.rdata] github.com/go-git/go-git/v5/config.(*URL).Validate
+0x01373956 [.rdata] github.com/go-git/go-git/v5/config.(*RefSpec).Validate
+0x0137460d [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp/capability.(*List).validate
+0x0137465d [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp/capability.(*List).validateNoEmptyArgs
+0x01375798 [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*GitProtoRequest).validate
+0x01375f11 [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*UploadRequest).Validate
+0x01375f5f [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*UploadRequest).validateRequiredCapabilities
+0x01375fc6 [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*UploadRequest).validateConflictCapabilities
+0x01376dd3 [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*ReferenceUpdateRequest).validate
+0x01376e1b [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*Command).validate
+0x0137743c [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*UploadPackRequest).Validate
+0x0137769b [.rdata] github.com/go-git/go-git/v5/plumbing/protocol/packp.(*ReferenceUpdateRequest).validate-fm
+0x01377c94 [.rdata] github.com/go-git/go-git/v5/plumbing/transport.(*ProxyOptions).Validate
+0x013780cd [.rdata] github.com/go-git/go-git/v5/plumbing/format/idxfile.validateHeader
+0x01385657 [.rdata] golang.org/x/crypto/ssh.validateKey
+0x0138606c [.rdata] golang.org/x/crypto/ssh.validateECPublicKey
+0x0138d449 [.rdata] github.com/kevinburke/ssh_config.validate
+0x0138dbb5 [.rdata] golang.org/x/net/internal/socks.(*Dialer).validateTarget
+0x01391284 [.rdata] github.com/wailsapp/wails/v2/pkg/options/assetserver.Options.Validate
+0x013912cd [.rdata] github.com/wailsapp/wails/v2/pkg/options/assetserver.(*Options).Validate
+0x01399bab [.rdata] ADL02nkxrR79.(*S6TIgb).Validate
+0x01399bcb [.rdata] ADL02nkxrR79.(*S6TIgb).Validate.func1
+0x0139a07e [.rdata] image/png.(*decoder).parseIDAT
+0x0139a273 [.rdata] image/png.(*encoder).writeIDATs
+0x0139e127 [.rdata] EGf7m8btFy8O.(*JPEhoCMG).Conflicts
+0x013a82cd [.rdata] github.com/wailsapp/wails/v2/internal/frontend/utils.ValidateAndSanitizeURL
+0x013a8d73 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/desktop/windows/winc/w32.InvalidateRect
+0x013ab88f [.rdata] github.com/wailsapp/wails/v2/internal/frontend/desktop/windows/winc.(*ControlBase).Invalidate
+0x013b0349 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/desktop/windows/winc.(*Form).Invalidate
+0x013bb35a [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.NewOriginValidator
+0x013bb3ac [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.(*OriginValidator).parseAllowedOrigins
+0x013bb412 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.(*OriginValidator).IsOriginAllowed
+0x013bb474 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.(*OriginValidator).matchesOriginPattern
+0x013bb4db [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.(*OriginValidator).wildcardPatternToRegex
+0x013bb544 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/originvalidator.(*OriginValidator).GetOriginFromURL
+0x013c92a5 [.rdata] github.com/wailsapp/wails/v2/internal/frontend/desktop/windows.(*Window).Invalidate
+0x013cd9a7 [.rdata] D8MY8R.(*MpA6IiECoy).PreviewScriptConflicts
+0x013cec4e [.rdata] D8MY8R.(*wvfqSQL3).bp1IJRFpidA
+0x013d9089 [.rdata] www.velocidex.com/golang/go-pe.(*CV_RSDS_HEADER).GUIDAge
+0x01400e73 [.rdata] crypto/internal/fips140/nistec.p224SqrtCandidate
+0x01401a98 [.rdata] crypto/internal/fips140/nistec.p384SqrtCandidate
+0x01401ef6 [.rdata] crypto/internal/fips140/nistec.p521SqrtCandidate
+0x01401fff [.rdata] crypto/internal/fips140/nistec.p224SqrtCandidate.func1
+0x0148eab4 [.rdata] OeL1Jbr/validators.go
+0x014908ac [.rdata] gEx2FOZi6/xIDa_zP.go
+0x014a8fd3 [.rdata] VoObw2IuDT7/PnIDAq1TiJMs.go
+0x014b1a7a [.rdata] ndU529QPooF/urlValidator.go
+0x014b27e5 [.rdata] GMtYSoiF6p/originValidator.go
+0x014b82da [.rdata] D8MY8R/Vj4LOoIDa0au.go
+0x014b9c25 [.rdata] D8MY8R/iDafca4VE5W.go
+0x014c895d [.rdata] BidaOCgeVp/unicode.go
+0x014c8973 [.rdata] BidaOCgeVp/override.go
+0x014d3a76 [.rdata] sBSMz1Sgq_aR/IDAwodqVdS.go
+0x014e4da4 [.rdata] Sqf4AnL/nTJ6QmuVIDaO.go
+0x014e8059 [.rdata] Sqf4AnL/idAdOL.go
+0x01da4234 [.rdata] GUIDAge
+0x01da7783 [.rdata] Validate
+0x01da7b43 [.rdata] validate
+0x01daac4e [.rdata] parseIDAT
+0x01daaedd [.rdata] Conflicts
+0x01daeef9 [.rdata] writeIDATs
+0x01daef0c [.rdata] idatLength
+0x01dafa39 [.rdata] invalidate
+0x01db0b17 [.rdata] ValidAfter
+0x01db0c81 [.rdata] Invalidate
+0x01db1f81 [.rdata] bp1IJRFpidA
+0x01db481c [.rdata] validateTLA
+0x01db635e [.rdata] iDAm_xLeSdr6
+0x01db7d85 [.rdata] validateNorm
+0x01db907f [.rdata] validateType
+0x01db92f6 [.rdata] DropDebugger
+0x01db955e [.rdata] dropDebugger
+0x01db9c41 [.rdata] ValidateECDH
+0x01dbb0bd [.rdata] conflictsWith
+0x01dbc3cb [.rdata] validateTable
+0x01dbd253 [.rdata] ValidateECDSA
+0x01dbd271 [.rdata] ValidateEdDSA
+0x01dbf0d5 [.rdata] validateTarget
+0x01dc496a [.rdata] ForbidArguments
+0x01dc58a4 [.rdata] originValidator
+0x01dcc627 [.rdata] *js_ast.SDebugger
+0x01dcf64c [.rdata] validatePathsArray
+0x01dd3644 [.rdata] invalidateNamespace
+0x01dd45c3 [.rdata] validateNoEmptyArgs
+0x01dd8323 [.rdata] validateFunctionName
+0x01ddada7 [.rdata] *net.InvalidAddrError
+0x01dde57f [.rdata] PreviewScriptConflicts
+0x01ddfd17 [.rdata] invalidatePreviousRead
+0x01de3ef5 [.rdata] isValidAssignmentTarget
+0x01de8c3e [.rdata] *syscall.SIDAndAttributes
+0x01decea0 [.rdata] validateDeclaredSymbolName
+0x01dee67a [.rdata] possiblyConflictingPatterns
+0x01df1327 [.rdata] InvalidateDisabledNamespaces
+0x01df1d20 [.rdata] validateConflictCapabilities
+0x01df1d39 [.rdata] validateRequiredCapabilities
+0x01df3426 [.rdata] json:"conflicts"
+0x01df5f62 [.rdata] validateComposesFromProperties
+0x01df9db2 [.rdata]  *originvalidator.OriginValidator
+0x01e0e5c9 [.rdata] -maybeForbidArbitraryModuleNamespaceIdentifier
+0x01e27672 [.rdata] >github.com/wailsapp/wails/v2/internal/frontend/originvalidator
+0x01f8bcb7 [.data] IDATx^
+0x01fbb9fc [.data] DVIIIDa.m.DkcalDp.m.DviiiD
+0x01fea46d [.data] vidacasootroforosolootracualdijosidograntipotemadebealgoqu
+0x01fec5ae [.data] erturkey);var forestgivingerrorsDomain}else{insertBlog</footerlogin.fasteragents<body 10px 0pragmafridayjuniordollarplacedcoversplugin5,000 page">boston.test(avatartested_countforumsschemaindex,filledsharesreaderalert(appearSubmitline">body">
+0x01fee2d7 [.data] puestodiariopuebloquieremanuelpropiocrisisciertoseguromuertefuentecerrargrandeefectopartesmedidapropiaofrecetierrae-mailvariasformasfuturoobjetoseguirriesgonormasmismos
+0x01fee3f1 [.data] reassalidaenv
+0x01fee444 [.data] nclaseshumanotenidobilbaounidadest
+0x01fef139 [.data] elated</form>includewhetherdefinedSciencecatalogArticlebuttonslargestuniformjourneysidebarChicagoholidayGeneralpassage,&quot;animatefeelingarrivedpassingnaturalroughly.
+0x01fef722 [.data] ghestinsteadutilityquarterCulturetestingclearlyexposedBrowserliberal} catchProjectexamplehide();FloridaanswersallowedEmperordefenseseriousfreedomSeveral-buttonFurtherout of != nulltrainedDenmarkvoid(0)/all.jspreventRequestStephen
+0x01ff012c [.data] elopconcertdiagramdollarsclusterphp?id=alcohol);})();using a><span>vesselsrevivalAddressamateurandroidallegedillnesswalkingcentersqualifymatchesunifiedextinctDefensedied in
+0x01ff2033 [.data] sgraciasnuestraprocesoestadoscalidadpersonan
+0x01ff25a0 [.data] er">purchasepoliciesregionalcreativeargumentbookmarkreferrerchemicaldivisioncallbackseparateprojectsconflicthardwareinterestdeliverymountainobtained= false;for(var acceptedcapacitycomputeridentityaircraftemployedproposeddomesticincludesprovidedhospitalverticalcollapseapproachpartnerslogo"><adaughterauthor" 
+0x01ff29f3 [.data] rpreparedcontrolsaccuratebirthdaystrategyofficialgraphicscriminalpossiblyconsumerPersonalspeakingvalidateachieved.jpg" />machines</h2>
+0x01ff3182 [.data] After guidance</td><tdencodingmiddle">came to displaysscottishjonathanmajoritywidgets.clinicalthailandteachers<head>
+0x01ff323b [.data] affectedsupportspointer;toString</small>oklahomawill be investor0" alt="holidaysResourcelicensed (which . After considervisitingexplorerprimary search" android"quickly meetingsestimate;return ;color:# height=approval, &quot; checked.min.js"magnetic></a></hforecast. While thursd
+0x01ff38cc [.data] sentoncesespecialmiembrosrealidadc
+0x01ff395c [.data] blicaobjetivoalicantebuscadorcantidadentradasaccionesarchivossuperiormayor
+0x01ff3b7d [.data] orecibidatribunaltenerifecanci
+0x01ff3c22 [.data] rminounidadess
+0x01ff47f2 [.data] ing tonecessaryportrayedelectionsElizabeth</iframe>discoveryinsurances.length;legendaryGeographycandidatecorporatesometimesservices.inherited</strong>CommunityreligiouslocationsCommitteebuildingsthe worldno longerbeginningreferencecannot befrequencytypicallyinto the relative;recordingpresidentinitially
+0x01ff5163 [.data]  divisionsmoleculesfranchiseintentionattractedchildhoodalso useddedicatedsingaporedegree offather ofconflicts</a></p>
+0x01ff523e [.data] isonersadvent ofUTF-8" /><![CDATA[">ContactSouthern bgcolor="series of. It was in Europepermittedvalidate.appearingofficialsseriously-languageinitiatedextendinglong-terminflationsuch thatgetCookiemarked by</button>implementbut it isincreasesdown the requiringdependent-->
+0x01ff6050 [.data] squedacomunidadseguridadprincipalpreguntascontenidorespondervenezuelaproblemasdiciembrerelaci
+0x01ff60d7 [.data] nnoviembresimilaresproyectosprogramasinstitutoactividadencuentraeconom
+0x01ff613a [.data] ncancionescapacidadencontraran
+0x01ff61af [.data] cterpropiedadprincipionecesidadmunicipalcreaci
+0x01ff7672 [.data] ity ofswfobject.understandnearly allwritten byinterviews" width="1withdrawalfloat:leftis usuallycandidatesnewspapersmysteriousDepartmentbest knownparliamentsuppressedconvenientremembereddifferent systematichas led topropagandacontrolledinfluencesceremonialproclaimedProtectionli class="Scientificclass="
+0x01ff8592 [.data] npublicidadrespuestasresultadosimportantereservadosart
+0x01ff8600 [.data] nministerioprivacidaddirectorioformaci
+0x01ff8678 [.data] aespecialesdisponibleactualidadreferenciavalladolidbibliotecarelacionescalendariopol
+0x01ffb878 [.data] inacomentariosuniversidadcondicionesactividadesexperienciatecnolog
+0x01ffb949 [.data] nimportantesimportanciaposibilidadinteresantecrecimientonecesidadessuscribirseasociaci
+0x01ffb9d8 [.data] nguadalajararegistradosoportunidadcomercialesfotograf
+0x01ffb9f7 [.data] aautoridadesingenier
+0x01ffba5c [.data] nconformidadline-height:font-family:" : "http://applicationslink" href="specifically//<![CDATA[
+0x01fffa6c [.data] <meta name="are typicallyconflict withHowever, the An example ofcompared withquantities ofrather than aconstellationnecessary forreported thatspecificationpolitical and&nbsp;&nbsp;<references tothe same yearGovernment ofgeneration of
+0x02002a16 [.data] )responsabilidadadministraci
+0x02006218 [.data] to determine whetherquite different frommarked the beginningdistance between thecontributions to theconflict between thewidely considered towas one of the firstwith varying degreeshave speculated that(document.getElementparticipating in theoriginally developedeta charset="utf-8"> type="text/css" />
+0x02034593 [.data] W+rkwEJx7G6LIA+WjcaTKto4B2jb5d3XCiaMkXKMoclCy3YmhZTScykvOOPOkN1aw4ax8MU/Dfqh9rORjlePw/hMO0STm2OgaHZTIdAWa8iqtY1I1DpE7XrbGJOaPDcYUD5WXnQGQ/WZ8zbmwwAGozp01dVyOBoVRxAn1F3YwkV+10tNvK4mRDQzqEHL8B6X81e++670n7jx18MlKw86lZm0u8c+6JY/nI44AYIN+eUaTDfHDbc7HkVoWokHPfbnR0+TBPGfO9hi1E/NkNwA4v9nYqQZ8Nr9W58lK747eV6eHy3
+0x0203ad06 [.data] kj0CJcwh4AEDBMMvA16xGzHivIPZcDQWRWWVezA8OXONm59JA4Mkx0yM/VCaB682cF8/dJbWRp00NATgGY73V7GaBtwqlOI5WBnQidAyD+GTQ1l9/HtE/Axy60MIMuHxrf2KBBgwYNuujoozfc9OJS8GcADvu9bIbNwXGbzea7Dby5E8D5TMCoGcRLAAOIz7MZUS6Vr9lgXtzonZ0RZJC34/uiZCyH80rX/7NMwbmR72qfhcTzefZZ+ekRgKQMPnqtllui3pRvSlSonopgQHX+dHKIfrJ1+iRu+J3JszT7n8388
+0x0203d09d [.data] rVNWktniHUA8QAsvOdof5jUZW7zc+LMRvS8vcNj1u2UddcMv2nAbT96711fxKBBgwZ9m7RhiG/0D7/rmqsBvN4MtxR3DABvBPCXMidA7Qy5Y55mtPtjWGQWpQ8B805+4lwHXhGeQxq5Yuq00J2Nm5MhzlRkgwuXwwONe7oriUFY5bFmXCjxILRGA86e18tQY5N3tWUZJ7miobVK0njZPOBM93r51fvNcgPoaqW6Lph2Eg6hrN5u6H4qp7wH13e2A3dsc70BEI2sJp2ZPQHgx99+z7HPYdCgQZclfeLAwb9egN8z
+0x02040752 [.data] 0uXV7Quyanix4ZmPHIvsvzoE8BuA3Av9u/tXX2W849aNCgQN/6Jzho0DNMf/Tq669ewd4wRwgcXhkOF+CNBrxIveBKbVCMO/GqoaIDagx1JFOuGgDRJmVDhJcatIGyBKOiEhn+PnhP8gAAbgfwV245eufxb0lhgwYNuiTo0zceugqG30XB30gR0vy7D2mn+Vc3mImv92MLeHHKh37GOOtP1TnB+TpQO//Dm+4xH90MMJvx2+hM0AqEvDbnn2bdeU2+82UQotEJ6hQw0UfjEyMKPPz/oRM7935j58wNXn6rRz8Dq
+0x0204b60f [.data] HDIDd5QMAAHwEwKsA/Ma06z6zbGOC4Hyx+766QRBsa6655MBDEvAOAV46Kkxdanvr5lup1ppfcG1OY+d2va700a98A6zPoZH+EtnidaaLmBgvPsYpu95+7kMrw6HuV7vXDb1t+jj2CNhaADbiP7RJjhOPcbyMhTuHfSJjDpJeLM3LvvsEuDP1gn8TwNHn3xPR/b3Iuy9b+XdI+CnAimtm1NlmhOzwXYb93nmx7FuaJyrmSU3n5yrChwN8IT3Fi/Qxk+2zlCvI62+R/w1s2aTX8IUUq98eFtjOtvr3YuT3S+oVAX
+0x02054d99 [.data] yoJABo9acgl3cu6iATw7w6iG8qbM2CnepUAKDvlz4xUy3YsNJAud39+XKRa5vU24/MPVuFcpuHE/yUaAMuUyqzwSNI3rIsYqnIPmIda11FiwJUG4v9jJAAQHQ0AYKxvCYDHK61ByaIz6U+UdECMQub0+dz7Kw3PP3SPUjqze11I6Xdt6FL5uflW7r11Y3jIjlc6S9hIAKSBBoB0lyTemyC6/awLABJh/UZv0T0AUor/S4s3AMzj/8bnH7q91gV0jAbA8qSSAGBWOK5UGj0Sz7W58vJ/j7SuYxO3S/qSxqmgKyRd
+0x0205547e [.data] BgzDIBsGkDoHBuTdIZS6plu7ZaAnCa7P69OSf3ft6rFGABhXOZbOL/55V/sgfAcKSSAGBQGFcqz/Mtqq+/DnupNQDuIek/WRcBxEIDABizTABstQTgEZKOWUYhO7DVANsy/v82w3MP3WMkPWTJ57xF0qfKz5faACibcehYucfJCdZ1lEgAxJVKAuDrNIaTkloDQJJeWjj3BOsigBh4MwOMJZsAUPrxfyndBsAXcu+Z0Ytnr8E5P5h7f3v5+TKXAKwp7X04+uxEpfN+hH8v4kqlAUCjJy0pNgB2STq3cO6+1oUAX
+0x0205984e [.data] KIDATx
+0x0205a033 [.data] IDATx
+0x0205a448 [.data] _IDATH
+0x0209dc4e [.data] IDATC
+0x0209fc5a [.data] IDATh
+0x020b7cea [.data] IDATryV
+0x020bdd0e [.data] IDAT<
+0x020c1d26 [.data] mIDAT
+0x02218027 [.data] models/issues_manager/descriptions/CoepCoopSandboxedIframeCannotNavigateToCoopPage.md.br
+0x02223037 [.data] models/issues_manager/descriptions/connectionAllowlistInvalidAllowlistItemType.md.br
+0x02235840 [.data] models/issues_manager/descriptions/federatedAuthUserInfoRequestInvalidAccountsResponse.md.br
+0x0223902f [.data] models/issues_manager/descriptions/genericFormEmptyIdAndNameAttributesForInputError.md.br
+0x02250425 [.data] models/issues_manager/descriptions/sriValidationFailedIntegrityMismatch.md.br
+0x02250825 [.data] models/issues_manager/descriptions/sriValidationFailedInvalidLength.md.br
+0x02250c25 [.data] models/issues_manager/descriptions/sriValidationFailedSignatureExpired.md.br
+0x02251025 [.data] models/issues_manager/descriptions/sriValidationFailedSignatureMismatch.md.br
+0x022c2c38 [.data] GdTBIda
+0x0230520b [.data] panels/browser_debugger/browser_debugger-meta.js.br
+0x02305a0b [.data] panels/browser_debugger/browser_debugger.js.br

@@ -1,0 +1,6 @@
+0x00d2e249 [.rdata] nnectNamedPipeCreateDirectoryWCreateJobObjectWCreateNamedPipeWDefineDosDeviceWFindFirs
+0x00d32ee1 [.rdata] soleOutputCPSetFileAttributesWTerminateJobObjectWriteProcessMemoryEnumProcessModulesGetM
+0x00d3d907 [.rdata] ileTimeSetEnvironmentVariableWSetInformationJobObjectSetNamedPipeHandleStateSetProcessPriorit
+0x00d41762 [.rdata] ndleWGetQueuedCompletionStatusQueryInformationJobObjectUpdateProcThreadAttributeNtQueryInformat
+0x0130374c [.rdata] golang.org/x/sys/windows.SetInformationJobObject
+0x0130377d [.rdata] golang.org/x/sys/windows.TerminateJobObject

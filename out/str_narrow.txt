@@ -1,0 +1,159 @@
+0x00d0df86 [.rdata] NDSv1jQVqCallbackDTClwWCTDU2fD17TDX4sH6_rFrontendDalK9vMaCSSCacheDcZh72QuLicensesDg0ogGxIPipeNodeDgEYrf9vManifestDhD5rq3ILocationDiP0E6raDmx1l3m2DnBlMfJBDpQ4aaayPasswordDrUHI6j6Dsq3EjtRFiletimeDvCJf9u8DxDMjzqFDyayexJTProvinceE1d8zAo6E4pmv8W9NeedsMapPipelineE9hCz6SXTrayMenuEE_fenJqValidityEK0jsNYIEKd6X70SCABundleAliasLocEQk4R
+0x00d13fba [.rdata] cementearlyDataeuBcajny1eworKBouyextOI9YsEezUdprDnJezide2qHobuildHashf1tvlv9jcstoreFilefFhDAkw3DfJ9UZrlBZrecoveredlinestartfieldKindfreqcachezoneTransfPXW2iFuoechConfigfPflcM8HVfPkiiq6PwfTJC4_i02fWknkfJF2fileStatefdHfp1UHafdRaOCQ90bytesSentcountByteblockTypewatchDatafjoHqgUx3fmcroHmsefpKswVlBLfqTh838hrcallbacksreadLimitg2FFhnnV
+0x00d1ded0 [.rdata] RZ2_4Vo1WNdRenDQ0IYszdVSb4vH7jupdW7JPRIse4fdWwvZwzifdVobjectCachedXnh9Es9Dm0d_83z9KEzcEdaGaPzI4otqbodyReadMsgdhO0DBNvDHzstreamStatedoncSLDpWy8literalFreqdsJMt8vLsXppushEnableddtndPvHSNv5dupaYiJx7judwbap7nt_x_dyykZ8MQxWgdz3DYhAIq9odzSOw6xh9qae3sL40xrt9Ue3uftsOZQfre7fp0za99yCeEE6iAi2j0aeFOisNd3QaIeMHEEcdUyc8addConnCallcontentT
+0x00d290db [.rdata] PoolinUnmarshalXMLmaxDecodedSizeagentUnlockMsggame_link.jsonInjector state
+0x00d29121 [.rdata] IPC server: %vscripts-build:Not authorizedblob not foundblob forbiddenai.limit_totalai.overage_capai.bad_requestai.tier_pausedai.media_limitrestriction-v1notify-text-v1device-mark-v1code-attest-v1error %d %d %d: extra text: ipc_decompressconfigs: save:config_changedexit status 0xComputerNameExControlS
+0x00d291bb [.rdata] usedai.media_limitrestriction-v1notify-text-v1device-mark-v1code-attest-v1error %d %d %d: extra text: ipc_decompressconfigs: save:config_changedexit status 0xComputerNameExControlServiceCreateServiceWCryptGenRandomIsWellKnownSidMakeAbsoluteSDOpenSCManagerWSetThreadTokenCertCloseStoreClearCommBreakClearCommErrorCreateEventExWCreat
+0x00d291c0 [.rdata] i.media_limitrestriction-v1notify-text-v1device-mark-v1code-attest-v1error %d %d %d: extra text: ipc_decompressconfigs: save:config_changedexit status 0xComputerNameExControlServiceCreateServiceWCryptGenRandomIsWellKnownSidMakeAbsoluteSDOpenSCManagerWSetThreadTokenCertCloseStoreClearCommBreakClearCommErrorCreateEventExWCreat
+0x00d2b24e [.rdata] ErrorHandlerLocTLSClientConfigEndOfIndexEntryImportedModulesBuildDataHeaderCompressionAlgoConnectionErrorLightModeBorderSupportedCurvesEmailOrUsernameCSSDragPropertyMaxConnsPerHostNotifyAvailableTabFocusesLinksPrivateSourceIDSigningIdentityHandshakeSecretTransportConfigIsHumanReadableMessageEncodingExportHashOrOrdExclusiveAccessCopyS
+0x00d2b398 [.rdata] CopySourceIndexSubjectUniqueIdEncryptedDigestNumberOfSymbolsCacheSessionKeyNextEntryOffsetTreeEntrySorterDeclaredSymbolsReadMetaHeadersEncoderCallbackDiscountPercentNotificationIdsAutoUpdateDelayCSSDropPropertySendPingTimeoutSupportedPointsCertificateListWaitingForGamesSupportedProtosInjectedDefinesTransformResultSyscallTemplateCallb
+0x00d2e071 [.rdata] seIDunstartedHandlerseenSettingsChanselectedIdentitystartup.injectorscript packs: %v0123456789abcdeftransfer stalled%w: source=%s %sinvalid languagefusion-ws-sharedInjection failedLaunch continuedversion-changed:Rel: can't make time: bad [0-9]*invalid durationipc_read_timeoutconfigs: create:configs: delete:expected integerexpe
+0x00d30ea4 [.rdata] er g already scannedmark - bad statusscanObject n == 0swept cached spanmarkBits overflowruntime: summary[runtime: level = , p.searchAddr = RtlGetCurrentPeb
+0x00d322ce [.rdata] d by userLaunchMediaSelectSetWindowTheme %dfailed CreateMenu/wails/runtime.jssocket closed: %wSysAllocStringLenSafeArrayCopyDataSafeArrayCreateExfediffuselightingfedisplacementmapfeDiffuseLightingfeDisplacementMapgradienttransformlimitingconeanglegradientTransformlimitingConeAngleapplication/x-tarapplication/x-xarapplication/x-pdfap
+0x00d34d96 [.rdata]  hosts file: %wscan hosts file: %wdeveloper_mode.jsonupdate.running-hashupdater unavailablebypass: not startedsend channel closedwrite chan overflowno available serverSubscription frozenTarget process deadVersion unavailablebad value for fieldEgypt Standard TimeSudan Standard TimeLibya Standard TimeBahia Standard TimeHaiti Standar
+0x00d3542a [.rdata] cksgit: user token: %wthread snapshot: %wCode - Insiders.exeintegrity level: %wversion_unavailableversion_save_failedConsole 
+0x00d37338 [.rdata] openSSHRSAPrivateKeylargeObjectThresholdignoreDCEAnnotationscachedLookExtensions to run your copies.startup.cleanup-pathhttps://octarine.cc/
+0x00d39303 [.rdata] butionPointsExcludeSourcesContentclientFinishedIsFirstlegacyBuildDataHeadertbsCertificateRequestinsteadOfRulesAppliedrstStreamPingsBlockedunsupportedJSFeaturesuserAuthRequestGSSAPIephemeralPublicX25519channelOpenFailureMsgpeerMaxHeaderListSizerequireExplicitPolicyscriptsRuntimeVersionchannelOpenConfirmMsgprioritizeIncrementalfileFull
+0x00d3992c [.rdata] eSessionsWdacl pointer mismatchsacl pointer mismatchinvalid cached update%w: truncated section%w: missing installerWails: small icon: %vmatch-history-updatedshare_version_retired%w; repair failed: %v%s cannot be read: %vfrontend/dist/assets/dev_mode_unknown_gamedefault_deadlock.jsonwrite resource %s: %w.octarine-write-*.tmpD
+0x00d3b052 [.rdata] ecking%s%s: Record<%s, %s>; has no TSName methodRendererCodeIntegrity--disable-features=%sknownhosts: %s:%d: %vSystemParametersInfoWImageList_ReplaceIconGetTextExtentExPointWGetTextExtentPoint32WCreateStreamOnHGlobalTranslateAcceleratorWGdiplusNotInitializedInsertMenuItem failedWincV0.InvokeCallbackGetRequest failed: %sGetItera
+0x00d51dc1 [.rdata] ingleArgNonSpreadCallCountEstimateWebviewDisableRendererCodeIntegrity
+0x00d5b4fd [.rdata] etting %vCloseNotify called after Handler finishedhttp2: no cached connection was availablehttp2: Transport health check failure: %vtransport got GOAWAY with error code = %vidna: internal error in punycode encodingasn1: internal error in parseTagAndLength%s slice too big: %d elements of %d bytesreflect.Value flag field has c
+0x00d61304 [.rdata] cdh: public key is the identity elementrequest Origin %q is not authorized for Host %qfailed to wait for close read goroutine to exitfailed to read random data from rand.Reader: %wInvalid output extension: %q (valid: .css, .js)The "keep names" setting cannot be used with %stls: malformed encrypted_client_hello extensionfirst record 
+0x00d6111f [.rdata] lock: sleeping while lock is availableP has cached GC work at end of mark terminationfailed to acquire lock to start a GC transitionfinishGCTransition called without starting one?tried to sleep scavenger from another goroutineruntime: CreateIoCompletionPort failed (errno= racy sudog adjustment due to parking 
+0x00d6cdb5 [.rdata] ) cannot be matched against constraintsx509: certificate is not authorized to sign other certificatesx509: certificate is valid for %d IP SANs, but none matched %sx509: certificate private key does not implement crypto.Signer0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZGo struct field %s has duplicate appearance of 
+0x00d71cec [.rdata] a node built-incrypto/fips140: FIPS 140-3 mode enabled, but integrity check didn't passhttps://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json= if (seen.has(k) || !/^[A-Za-z_$][\w$]*$/.test(k)) continue; seen.add(k);package is marked as a bundle but has no index.ts, index.tsx or index.jsxgo package net: GODEBUG
+0x00d74352 [.rdata] .x509: a root or intermediate certificate is not authorized to sign for this name: Go struct field %s has invalid appearance of `%s` tag option; specify `%s` insteadinvalid character %q at start of option (expecting Unicode letter or single quote)refusing to use HTTP_PROXY value in CGI environment; see golang.org/s/cg
+0x00d755ec [.rdata] ist is populatedx509: a root or intermediate certificate is not authorized for an extended key usage: embedded Go struct field %s of type %s must not implement marshal or unmarshal methodsOctarine 
+0x00d8ce3b [.rdata] hapecrossoriginslotranslatefacenterfieldsetfigcaptionafterprintegrityfigurequiredforeignObjectforeignobjectformactionautocompleteerrorformenctypemustmatchallengeformmethodformnovalidatetimeformtargethiddenoscripthigh3hreflanghttp-equivideonclickiframeimageimglyph4isindexismappletitemtypemarqueematheadersmallowfullscreenmaxlengt
+0x00f232d6 [.rdata] Se=null;function Ui(){var t;if(!window.go)return null;if((t=window.go.wails_ui)!=null&&t.App&&typeof window.go.wails_ui.App.Ping=="function")return window.go.wails_ui.App;const e=["Ping","PollUIState","GetLanguage","SetLanguageFromUI","MinimizeWindow","HideWindow","GetAuthState"];for(const n of Object.keys(window.go)){const a=wi
+0x00f232ff [.rdata] )return null;if((t=window.go.wails_ui)!=null&&t.App&&typeof window.go.wails_ui.App.Ping=="function")return window.go.wails_ui.App;const e=["Ping","PollUIState","GetLanguage","SetLanguageFromUI","MinimizeWindow","HideWindow","GetAuthState"];for(const n of Object.keys(window.go)){const a=window.go[n];if(!(!a||typeof a!="object"))f
+0x00f2332e [.rdata] .App&&typeof window.go.wails_ui.App.Ping=="function")return window.go.wails_ui.App;const e=["Ping","PollUIState","GetLanguage","SetLanguageFromUI","MinimizeWindow","HideWindow","GetAuthState"];for(const n of Object.keys(window.go)){const a=window.go[n];if(!(!a||typeof a!="object"))for(const r of Object.keys(a)){const o=a[r];if(o
+0x00f20d73 [.rdata] childList:!0,subtree:!0});function n(r){const o={};return r.integrity&&(o.integrity=r.integrity),r.referrerPolicy&&(o.referrerPolicy=r.referrerPolicy),r.crossOrigin==="use-credentials"?o.credentials="include":r.crossOrigin==="anonymous"?o.credentials="omit":o.credentials="same-origin",o}function a(r){if(r.ep)return;r.ep=!0;cons
+0x00f20d81 [.rdata] ubtree:!0});function n(r){const o={};return r.integrity&&(o.integrity=r.integrity),r.referrerPolicy&&(o.referrerPolicy=r.referrerPolicy),r.crossOrigin==="use-credentials"?o.credentials="include":r.crossOrigin==="anonymous"?o.credentials="omit":o.credentials="same-origin",o}function a(r){if(r.ep)return;r.ep=!0;const o=n(r);fetch
+0x00f20d8d [.rdata] function n(r){const o={};return r.integrity&&(o.integrity=r.integrity),r.referrerPolicy&&(o.referrerPolicy=r.referrerPolicy),r.crossOrigin==="use-credentials"?o.credentials="include":r.crossOrigin==="anonymous"?o.credentials="omit":o.credentials="same-origin",o}function a(r){if(r.ep)return;r.ep=!0;const o=n(r);fetch(r.href,o)}}
+0x00f245d1 [.rdata] dow.localStorage.setItem(ei,e)}catch{}});const ni="octarine.launcher.listCollapsed";function bn(){try{return window.localStorage.getItem(ni)==="1"}catch{return!1}}const Tn=v(bn());Tn.subscribe(e=>{try{window.localStorage.setItem(ni,e?"1":"0")}catch{}});const ai=v(!1),Cn=v(!1),kn=v(null),Re=v(!1),_n=v(null),vr=v(null);try{window
+0x00f32cbd [.rdata]  no need to restart the launcher. Packs shared with you work without it.",gitGateTooOld:"Found {version}; {min} or newer is needed.",gitGateBroken:"Found {path}, but it does not answer.",gitDownload:"Download Git",gitCopyWinget:"Copy the winget command",gitWingetCopied:"Command copied",gitRec
+0x00f35a63 [.rdata] e console window.",lcWindowNoLauncher:"No connection to the launcher. If it has closed, this window closes with it.",lcPinTip:"Keep above every other window",lcUnpinTip:"Unpin: the window stops staying above the others",lcExpandTip:"Back to the full launcher",lcShowLauncherTip:"Open the launcher",lcPhase_off:"Developer mode is 
+0x00f36bb0 [.rdata] t be shown. Open it again; if it happens again, restart the launcher.",sectionCrashedRetry:"Open again",lsDetailBuild:"Build",lsDetailBuildOk:"no errors",lsDetailBuildError:"Build error",lsBuildFolderMissing:"The folder is gone from the disk: {path}. Put it back, or remove the script from the list.",lsBuildFolderUnwatchable:"Th
+0x00f37f5c [.rdata]  template is broken or newer than this launcher: update the launcher.",wizErrRequired:"Fill it in: {field}",wizErrTooLong:"Too long: {field}",wizErrInvalid:"Not accepted: {field}",wizErrReserved:"This script name is taken: choose another.",gitErrRequired:"Git is needed.",gitErrBadUrl:"An address like https://github.com/owner/re
+0x01083f69 [.rdata] tual||f.start!=e.pos||f.mask!=o||f.context!=l)&&(this.updateCachedToken(f,c,e),f.mask=o,f.context=l),f.lookAhead>f.end+25&&(a=Math.max(f.lookAhead,a)),f.value!=0)){let u=t;if(f.extended>-1&&(t=this.addActions(e,f.extended,f.end,t)),t=this.addActions(e,f.value,f.end,t),!c.extend&&(i=f,t>u))break}}for(;this.actions.length>t;)t
+0x010841f2 [.rdata] eam.end),t.value=i==s.stream.end?s.parser.eofTerm:0,t}updateCachedToken(e,t,i){let s=this.stream.clipPos(i.pos);if(t.token(this.stream.reset(s,e),i),e.value>-1){let{parser:r}=i.p;for(let o=0;o<r.specialized.length;o++)if(r.specialized[o]==e.value){let l=r.specializers[o](this.stream.read(e.start,e.end),i);if(l>=0&&i.p.parser
+0x012baebc [.rdata] os.UserCacheDir
+0x012e79af [.rdata] net/http/internal/httpcommon.CachedCanonicalHeader
+0x012eb82d [.rdata] net/http/internal/http2.noCachedConnError.IsHTTP2NoCachedConnError
+0x012eb870 [.rdata] net/http/internal/http2.noCachedConnError.Error
+0x012f0893 [.rdata] net/http/internal/http2.(*noCachedConnError).Error
+0x012f08c6 [.rdata] net/http/internal/http2.(*noCachedConnError).IsHTTP2NoCachedConnError
+0x012f33c7 [.rdata] net/http.http2isNoCachedConnError
+0x0131a5aa [.rdata] v0Bj7T7McT7f.(*BPB2Ghsdb).GetBuildHash
+0x01358b87 [.rdata] ub.com/evanw/esbuild/internal/resolver.resolverQuery.dirInfoCached
+0x01358c68 [.rdata] .com/evanw/esbuild/internal/resolver.resolverQuery.dirInfoUncached
+0x01406267 [.rdata] crypto/internal/fips140/edwards25519.(*projCached).FromP3
+0x014062a3 [.rdata] crypto/internal/fips140/edwards25519.(*affineCached).FromP3
+0x01406463 [.rdata] crypto/internal/fips140/edwards25519.(*affineCached).Select
+0x0140649f [.rdata] crypto/internal/fips140/edwards25519.(*affineCached).CondNeg
+0x01406e1e [.rdata] crypto/internal/fips140/edwards25519.(*affineCached).Zero
+0x01db33db [.rdata] _Age_cached
+0x01db5b2d [.rdata] GetBuildHash
+0x01db7e4c [.rdata] _Base_cached
+0x01db7e5a [.rdata] _Name_cached
+0x01db7e92 [.rdata] _Type_cached
+0x01dbb4c0 [.rdata] _Data1_cached
+0x01dbb4cf [.rdata] _Data2_cached
+0x01dbb4de [.rdata] _Data3_cached
+0x01dbb4ed [.rdata] _Data4_cached
+0x01dbb50b [.rdata] _Magic_cached
+0x01dbb51a [.rdata] _names_cached
+0x01dbb574 [.rdata] _LowId_cached
+0x01dbb583 [.rdata] _Flags_cached
+0x01dbf3ca [.rdata] _HighId_cached
+0x01dbf3fa [.rdata] _Length_cached
+0x01dc02b6 [.rdata] OnlyCachedConn
+0x01dc3330 [.rdata] _E_magic_cached
+0x01dc3374 [.rdata] _funcs64_cached
+0x01dc33c9 [.rdata] _Ordinal_cached
+0x01dc340d [.rdata] __Blocks_cached
+0x01dc341e [.rdata] __Buffer_cached
+0x01dc3473 [.rdata] _DirSize_cached
+0x01dc6e82 [.rdata] mapCachedConnErr
+0x01dc7123 [.rdata] _E_lfanew_cached
+0x01dc7159 [.rdata] _CheckSum_cached
+0x01dc716b [.rdata] _ordinals_cached
+0x01dc718f [.rdata] _DataSize_cached
+0x01dc71a1 [.rdata] _CodePage_cached
+0x01dc71b3 [.rdata] __Entries_cached
+0x01dc71d7 [.rdata] _Function_cached
+0x01dc71fb [.rdata] _Revision_cached
+0x01dcafe5 [.rdata] _ImageBase_cached
+0x01dcaff8 [.rdata] _Signature_cached
+0x01dcf0c9 [.rdata] _NameOffset_cached
+0x01dd2abb [.rdata] _ValueLength_cached
+0x01dd6010 [.rdata] cachedLookExtensions
+0x01dd6af2 [.rdata] _NameIsString_cached
+0x01dd6b08 [.rdata] _OffsetToData_cached
+0x01ddb12d [.rdata] _DataDirectory_cached
+0x01ddb144 [.rdata] _SizeOfHeaders_cached
+0x01ddb15b [.rdata] _NumberOfNames_cached
+0x01ddb1a0 [.rdata] _SizeOfRawData_cached
+0x01ddb1b7 [.rdata] _AddressOfData_cached
+0x01ddf2d2 [.rdata] _AddressOfNames_cached
+0x01ddf2ea [.rdata] _VirtualAddress_cached
+0x01ddf332 [.rdata] _NumberOfBlocks_cached
+0x01de2cd7 [.rdata] _Characteristics_cached
+0x01de2cf0 [.rdata] _DataIsDirectory_cached
+0x01de2d09 [.rdata] _ForwarderString_cached
+0x01de2d22 [.rdata] _OffsetToEntries_cached
+0x01de2d54 [.rdata] _CertificateType_cached
+0x01de61a8 [.rdata] IsHTTP2NoCachedConnError
+0x01de629b [.rdata] _AddressOfRawData_cached
+0x01de62b5 [.rdata] _NumberOfSections_cached
+0x01de62cf [.rdata] _TimeDateStampRaw_cached
+0x01de6303 [.rdata] _PointerToRawData_cached
+0x01de6e0c [.rdata] *http2.noCachedConnError
+0x01de93fa [.rdata] _NumberOfFunctions_cached
+0x01de9415 [.rdata] _OffsetToDirectory_cached
+0x01de9430 [.rdata] _NumberOfIdEntries_cached
+0x01dec0b1 [.rdata] _AddressOfFunctions_cached
+0x01dec0cd [.rdata] _OriginalFirstThunk_cached
+0x01df0a6e [.rdata] _SizeOfOptionalHeader_cached
+0x01df0aaa [.rdata] _NumberOfNamedEntries_cached
+0x01df3313 [.rdata] _AddressOfNameOrdinals_cached
+0x01dfe35a [.rdata] #WebviewDisableRendererCodeIntegrity
+0x01e0794d [.rdata] )*interface { IsHTTP2NoCachedConnError() }
+0x01f615dc [.data] !t){console.error("Unsupported Platform");return}o&&(window.WailsInvoke=e=>window.chrome.webview.postMessage(e)),t&&(window.WailsInvoke=e=>window.webkit.messageHandlers.external.postMessage(e))})();})();
+0x01f6161c [.data] sInvoke=e=>window.chrome.webview.postMessage(e)),t&&(window.WailsInvoke=e=>window.webkit.messageHandlers.external.postMessage(e))})();})();
+0x01fa430a [.data] LogWarning:()=>q,SetLogLevel:()=>Z});function u(e,t){window.WailsInvoke("L"+e+t)}function J(e){u("T",e)}function X(e){u("P",e)}function $(e){u("D",e)}function Y(e){u("I",e)}function q(e){u("W",e)}function Q(e){u("E",e)}function _(e){u("F",e)}function Z(e){u("S",e)}var K={TRACE:1,DEBUG:2,INFO:3,WARNING:4,ERROR:5};var y=class{const
+0x01fa46bb [.data] name:e,data:[].slice.apply(arguments).slice(1)};P(t),window.WailsInvoke("EE"+JSON.stringify(t))}function g(e){delete w[e],window.WailsInvoke("EX"+e)}function x(e,...t){g(e),t.length>0&&t.forEach(n=>{g(n)})}function M(){Object.keys(w).forEach(t=>{g(t)})}function ee(e){let t=e.eventName;w[t]!==void 0&&(w[t]=w[t].filter(n=>n!==e),w[
+0x01fa4700 [.data] ke("EE"+JSON.stringify(t))}function g(e){delete w[e],window.WailsInvoke("EX"+e)}function x(e,...t){g(e),t.length>0&&t.forEach(n=>{g(n)})}function M(){Object.keys(w).forEach(t=>{g(t)})}function ee(e){let t=e.eventName;w[t]!==void 0&&(w[t]=w[t].filter(n=>n!==e),w[t].length===0&&g(t))}var c={};function te(){var e=new Uint32Array(1);
+0x01fa49a4 [.data] :i,resolve:o};try{let d={name:e,args:t,callbackID:r};window.WailsInvoke("C"+JSON.stringify(d))}catch(d){console.error(d)}})}window.ObfuscatedCall=(e,t,n)=>(n==null&&(n=0),new Promise(function(o,i){var r;do r=e+"-"+D();while(c[r]);var l;n>0&&(l=setTimeout(function(){i(Error("Call to method "+e+" timed out. Request ID: "+r))},n)),c
+0x01fa4b08 [.data] ct:i,resolve:o};try{let d={id:e,args:t,callbackID:r};window.WailsInvoke("c"+JSON.stringify(d))}catch(d){console.error(d)}}));function z(e){let t;try{t=JSON.parse(e)}catch(i){let r=`Invalid JSON passed to callback: ${i.message}. Message: ${e}`;throw runtime.LogDebug(r),new Error(r)}let n=t.callbackid,o=c[n];if(!o){let i=`Callback 
+0x01fa5160 [.data] function oe(){window.location.reload()}function ie(){window.WailsInvoke("WR")}function re(){window.WailsInvoke("WASDT")}function se(){window.WailsInvoke("WALT")}function le(){window.WailsInvoke("WADT")}function ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function 
+0x01fa5187 [.data] function ie(){window.WailsInvoke("WR")}function re(){window.WailsInvoke("WASDT")}function se(){window.WailsInvoke("WALT")}function le(){window.WailsInvoke("WADT")}function ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function 
+0x01fa51b1 [.data] ction re(){window.WailsInvoke("WASDT")}function se(){window.WailsInvoke("WALT")}function le(){window.WailsInvoke("WADT")}function ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")
+0x01fa51da [.data] nction se(){window.WailsInvoke("WALT")}function le(){window.WailsInvoke("WADT")}function ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:
+0x01fa5203 [.data] nction le(){window.WailsInvoke("WADT")}function ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:"+e+":"+t)}function pe(){return a(":wails
+0x01fa522b [.data] unction ae(){window.WailsInvoke("Wc")}function we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:"+e+":"+t)}function pe(){return a(":wails:WindowGetSize")}function ge(e,t){window
+0x01fa5254 [.data] ction we(e){window.WailsInvoke("WT"+e)}function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:"+e+":"+t)}function pe(){return a(":wails:WindowGetSize")}function ge(e,t){window.WailsInvoke("WZ:"+e+":"+t)}function me(e
+0x01fa527b [.data] function de(){window.WailsInvoke("WF")}function fe(){window.WailsInvoke("Wf")}function ue(){return a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:"+e+":"+t)}function pe(){return a(":wails:WindowGetSize")}function ge(e,t){window.WailsInvoke("WZ:"+e+":"+t)}function me(e,t){window.WailsInvoke("Wz:"+e+":"+t)}f
+0x01fa52d9 [.data] turn a(":wails:WindowIsFullscreen")}function ce(e,t){window.WailsInvoke("Ws:"+e+":"+t)}function pe(){return a(":wails:WindowGetSize")}function ge(e,t){window.WailsInvoke("WZ:"+e+":"+t)}function me(e,t){window.WailsInvoke("Wz:"+e+":"+t)}function ve(e){window.WailsInvoke("WATP:"+(e?"1":"0"))}function We(e,t){window.WailsInvoke("Wp:
+0x01fa533b [.data] (){return a(":wails:WindowGetSize")}function ge(e,t){window.WailsInvoke("WZ:"+e+":"+t)}function me(e,t){window.WailsInvoke("Wz:"+e+":"+t)}function ve(e){window.WailsInvoke("WATP:"+(e?"1":"0"))}function We(e,t){window.WailsInvoke("Wp:"+e+":"+t)}function xe(){return a(":wails:WindowGetPos")}function De(){window.WailsInvoke("WH")}fu
+0x01fa536e [.data] ){window.WailsInvoke("WZ:"+e+":"+t)}function me(e,t){window.WailsInvoke("Wz:"+e+":"+t)}function ve(e){window.WailsInvoke("WATP:"+(e?"1":"0"))}function We(e,t){window.WailsInvoke("Wp:"+e+":"+t)}function xe(){return a(":wails:WindowGetPos")}function De(){window.WailsInvoke("WH")}function he(){window.WailsInvoke("WS")}function Ee(){
+0x01fa539f [.data] ,t){window.WailsInvoke("Wz:"+e+":"+t)}function ve(e){window.WailsInvoke("WATP:"+(e?"1":"0"))}function We(e,t){window.WailsInvoke("Wp:"+e+":"+t)}function xe(){return a(":wails:WindowGetPos")}function De(){window.WailsInvoke("WH")}function he(){window.WailsInvoke("WS")}function Ee(){window.WailsInvoke("WM")}function be(){window.Wai
+0x01fa53d8 [.data] ow.WailsInvoke("WATP:"+(e?"1":"0"))}function We(e,t){window.WailsInvoke("Wp:"+e+":"+t)}function xe(){return a(":wails:WindowGetPos")}function De(){window.WailsInvoke("WH")}function he(){window.WailsInvoke("WS")}function Ee(){window.WailsInvoke("WM")}function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}fun
+0x01fa5436 [.data] n xe(){return a(":wails:WindowGetPos")}function De(){window.WailsInvoke("WH")}function he(){window.WailsInvoke("WS")}function Ee(){window.WailsInvoke("WM")}function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}function Te(){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}functio
+0x01fa545d [.data] function De(){window.WailsInvoke("WH")}function he(){window.WailsInvoke("WS")}function Ee(){window.WailsInvoke("WM")}function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}function Te(){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}functio
+0x01fa5484 [.data] function he(){window.WailsInvoke("WS")}function Ee(){window.WailsInvoke("WM")}function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}function Te(){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}function Ce(){return a(":wails:WindowIsMinimis
+0x01fa54ab [.data] function Ee(){window.WailsInvoke("WM")}function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}function Te(){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}function Ce(){return a(":wails:WindowIsMinimised")}function Ie(){return a(":wails:Win
+0x01fa54d2 [.data] function be(){window.WailsInvoke("Wt")}function ye(){window.WailsInvoke("WU")}function Te(){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}function Ce(){return a(":wails:WindowIsMinimised")}function Ie(){return a(":wails:WindowIsNormal")}function Oe(e,t,n,o){let 
+0x01fa552c [.data] ){return a(":wails:WindowIsMaximised")}function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}function Ce(){return a(":wails:WindowIsMinimised")}function Ie(){return a(":wails:WindowIsNormal")}function Oe(e,t,n,o){let i=JSON.stringify({r:e||0,g:t||0,b:n||0,a:o||255});window.WailsInvoke("Wr:"+i)}var S={};p(S
+0x01fa5553 [.data] function Se(){window.WailsInvoke("Wm")}function ke(){window.WailsInvoke("Wu")}function Ce(){return a(":wails:WindowIsMinimised")}function Ie(){return a(":wails:WindowIsNormal")}function Oe(e,t,n,o){let i=JSON.stringify({r:e||0,g:t||0,b:n||0,a:o||255});window.WailsInvoke("Wr:"+i)}var S={};p(S,{ScreenGetAll:()=>Le});function Le(){r
+0x01fa561a [.data] et i=JSON.stringify({r:e||0,g:t||0,b:n||0,a:o||255});window.WailsInvoke("Wr:"+i)}var S={};p(S,{ScreenGetAll:()=>Le});function Le(){return a(":wails:ScreenGetAll")}var k={};p(k,{BrowserOpenURL:()=>Ae});function Ae(e){window.WailsInvoke("BO:"+e)}var C={};p(C,{ClipboardGetText:()=>Fe,ClipboardSetText:()=>Pe});function Pe(e){return a
+0x01fa56bd [.data] var k={};p(k,{BrowserOpenURL:()=>Ae});function Ae(e){window.WailsInvoke("BO:"+e)}var C={};p(C,{ClipboardGetText:()=>Fe,ClipboardSetText:()=>Pe});function Pe(e){return a(":wails:ClipboardSetText",[e])}function Fe(){return a(":wails:ClipboardGetText")}var I={};p(I,{CanResolveFilePaths:()=>V,OnFileDrop:()=>Me,OnFileDropOff:()=>ze,Re
+0x01fa63e3 [.data] t.disabled))return;e.preventDefault()}}function Ge(){window.WailsInvoke("Q")}function He(){window.WailsInvoke("S")}function Ue(){window.WailsInvoke("H")}function Ve(){return a(":wails:Environment")}window.runtime={...b,...T,...k,...S,...C,...I,EventsOn:W,EventsOnce:A,EventsOnMultiple:v,EventsEmit:R,EventsOff:x,EventsOffAll:M,Envi
+0x01fa6409 [.data] }function Ge(){window.WailsInvoke("Q")}function He(){window.WailsInvoke("S")}function Ue(){window.WailsInvoke("H")}function Ve(){return a(":wails:Environment")}window.runtime={...b,...T,...k,...S,...C,...I,EventsOn:W,EventsOnce:A,EventsOnMultiple:v,EventsEmit:R,EventsOff:x,EventsOffAll:M,Environment:Ve,Show:He,Hide:Ue,Quit:Ge};wi
+0x01fa642f [.data] }function He(){window.WailsInvoke("S")}function Ue(){window.WailsInvoke("H")}function Ve(){return a(":wails:Environment")}window.runtime={...b,...T,...k,...S,...C,...I,EventsOn:W,EventsOnce:A,EventsOnMultiple:v,EventsEmit:R,EventsOff:x,EventsOffAll:M,Environment:Ve,Show:He,Hide:Ue,Quit:Ge};window.wails={Callback:z,EventsNotify:F,
+0x01fa691e [.data] er("mousedown",e=>{if(window.wails.flags.resizeEdge){window.WailsInvoke("resize:"+window.wails.flags.resizeEdge),e.preventDefault();return}if(Ne(e)){if(window.wails.flags.disableScrollbarDrag&&(e.offsetX>e.target.clientWidth||e.offsetY>e.target.clientHeight))return;window.wails.flags.deferDragToMouseMove?window.wails.flags.should
+0x01fa6a50 [.data] window.wails.flags.shouldDrag=!0:(e.preventDefault(),window.WailsInvoke("drag"));return}else window.wails.flags.shouldDrag=!1});window.addEventListener("mouseup",()=>{window.wails.flags.shouldDrag=!1});function f(e){document.documentElement.style.cursor=e||window.wails.flags.defaultCursor,window.wails.flags.resizeEdge=e}window.ad
+0x01fa6bfc [.data] ldDrag=!1,(e.buttons!==void 0?e.buttons:e.which)>0)){window.WailsInvoke("drag");return}if(!window.wails.flags.enableResize)return;window.wails.flags.defaultCursor==null&&(window.wails.flags.defaultCursor=document.documentElement.style.cursor),window.outerWidth-e.clientX<window.wails.flags.borderThickness&&window.outerHeight-e.cli
+0x01fa6f9b [.data] .disableDefaultContextMenu?e.preventDefault():N(e)});window.WailsInvoke("runtime:ready");})();
+0x02250432 [.data] models/issues_manager/descriptions/sriValidationFailedIntegrityMismatch.md.br

@@ -1,0 +1,10 @@
+t=+0.00s memloop start: duration=4s interval=400ms procs=explorer.exe,octarine-client.exe patterns=[]
+t=+0.00s note: MEM_IMAGE regions skipped; PE headers reported by address; exec regions reported when they appear; other pattern hits reported only when new after the first complete pass
+t=+0.01s pid=5252 explorer.exe started
+t=+0.94s note: pass took 0.94s, longer than the interval
+t=+1.87s note: pass took 0.93s, longer than the interval
+t=+2.78s note: pass took 0.91s, longer than the interval
+t=+3.71s note: pass took 0.93s, longer than the interval
+t=+4.65s note: pass took 0.94s, longer than the interval
+t=+4.65s summary pid=5252 explorer.exe: exec regions=11 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+4.65s memloop done

@@ -1,0 +1,1568 @@
+
+==== sBSMz1Sgq_aR.XaEC32oHe  0x140b9e460..0x140b9e840 (992 bytes)
+  0x140b9e460: lea      r12, [rsp - 0x20]
+  0x140b9e465: cmp      r12, qword ptr [r14 + 0x10]
+  0x140b9e469: jbe      0x140b9e7f4
+  0x140b9e46f: push     rbp
+  0x140b9e470: mov      rbp, rsp
+  0x140b9e473: sub      rsp, 0x98
+  0x140b9e47a: mov      qword ptr [rsp + 0xa8], rax
+  0x140b9e482: mov      qword ptr [rsp + 0xc0], rdi
+  0x140b9e48a: movq     qword ptr [rsp + 0x90], xmm15
+  0x140b9e494: mov      byte ptr [rsp + 0x47], 0
+  0x140b9e499: test     rbx, rbx
+  0x140b9e49c: je       0x140b9e4a5
+  0x140b9e49e: nop      
+  0x140b9e4a0: test     rsi, rsi
+  0x140b9e4a3: jne      0x140b9e4ae
+  0x140b9e4a5: add      rsp, 0x98
+  0x140b9e4ac: pop      rbp
+  0x140b9e4ad: ret      
+  0x140b9e4ae: mov      qword ptr [rsp + 0xc8], rsi
+  0x140b9e4b6: mov      qword ptr [rsp + 0xc0], rdi
+  0x140b9e4be: mov      rcx, rbx
+  0x140b9e4c1: mov      rbx, rax
+  0x140b9e4c4: xor      eax, eax
+  0x140b9e4c6: call     0x14006b220  ; -> runtime.slicebytetostring
+  0x140b9e4cb: mov      qword ptr [rsp + 0x70], rax
+  0x140b9e4d0: mov      qword ptr [rsp + 0x50], rbx
+  0x140b9e4d5: nop      
+  0x140b9e4d6: nop      
+  0x140b9e4d7: mov      rcx, rax
+  0x140b9e4da: xor      eax, eax
+  0x140b9e4dc: lea      rdx, [rip + 0x1af23bd]  ; @0x1426908a0
+  0x140b9e4e3: mov      esi, 1
+  0x140b9e4e8: lock cmpxchg dword ptr [rdx], esi
+  0x140b9e4ec: sete     dl
+  0x140b9e4ef: test     dl, dl
+  0x140b9e4f1: jne      0x140b9e509
+  0x140b9e4f3: lea      rax, [rip + 0x1af23a6]  ; @0x1426908a0
+  0x140b9e4fa: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140b9e4ff: mov      rcx, qword ptr [rsp + 0x70]
+  0x140b9e504: mov      rbx, qword ptr [rsp + 0x50]
+  0x140b9e509: lea      rdx, [rip + 0x1d330]  ; @0x140bbb840 'I;f'
+  0x140b9e510: mov      qword ptr [rsp + 0x80], rdx
+  0x140b9e518: lea      rdx, [rip + 0x1af2381]  ; @0x1426908a0
+  0x140b9e51f: mov      qword ptr [rsp + 0x88], rdx
+  0x140b9e527: lea      rdx, [rsp + 0x80]
+  0x140b9e52f: mov      qword ptr [rsp + 0x90], rdx
+  0x140b9e537: mov      byte ptr [rsp + 0x47], 1
+  0x140b9e53c: cmp      qword ptr [rip + 0x1af2364], 0  ; @0x1426908a8
+  0x140b9e544: jne      0x140b9e57d
+  0x140b9e546: call     0x140085500  ; -> runtime.makemap_small
+  0x140b9e54b: cmp      dword ptr [rip + 0x1b3d13e], 0  ; @0x1426db690
+  0x140b9e552: je       0x140b9e56c
+  0x140b9e554: mov      rdx, qword ptr [rip + 0x1af234d]  ; @0x1426908a8
+  0x140b9e55b: nop      dword ptr [rax + rax]
+  0x140b9e560: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9e565: mov      qword ptr [r11], rax
+  0x140b9e568: mov      qword ptr [r11 + 8], rdx
+  0x140b9e56c: mov      qword ptr [rip + 0x1af2335], rax  ; @0x1426908a8
+  0x140b9e573: mov      rcx, qword ptr [rsp + 0x70]
+  0x140b9e578: mov      rbx, qword ptr [rsp + 0x50]
+  0x140b9e57d: mov      rdx, qword ptr [rip + 0x1af2324]  ; @0x1426908a8
+  0x140b9e584: lea      rax, [rip + 0x11f0f65]  ; @0x141d8f4f0
+  0x140b9e58b: mov      rdi, rbx
+  0x140b9e58e: mov      rbx, rdx
+  0x140b9e591: call     0x14000c960  ; -> runtime.mapaccess2_faststr
+  0x140b9e596: test     bl, bl
+  0x140b9e598: jne      0x140b9e63d
+  0x140b9e59e: mov      rcx, qword ptr [rip + 0x1af231b]  ; @0x1426908c0
+  0x140b9e5a5: mov      rbx, qword ptr [rip + 0x1af230c]  ; @0x1426908b8
+  0x140b9e5ac: inc      rbx
+  0x140b9e5af: mov      rax, qword ptr [rip + 0x1af22fa]  ; @0x1426908b0
+  0x140b9e5b6: cmp      rcx, rbx
+  0x140b9e5b9: jae      0x140b9e5f6
+  0x140b9e5bb: mov      edi, 1
+  0x140b9e5c0: lea      rsi, [rip + 0x1285cb1]  ; @0x141e24278
+  0x140b9e5c7: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9e5cc: mov      qword ptr [rip + 0x1af22ed], rcx  ; @0x1426908c0
+  0x140b9e5d3: cmp      dword ptr [rip + 0x1b3d0b6], 0  ; @0x1426db690
+  0x140b9e5da: je       0x140b9e5ef
+  0x140b9e5dc: mov      rdx, qword ptr [rip + 0x1af22cd]  ; @0x1426908b0
+  0x140b9e5e3: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9e5e8: mov      qword ptr [r11], rax
+  0x140b9e5eb: mov      qword ptr [r11 + 8], rdx
+  0x140b9e5ef: mov      qword ptr [rip + 0x1af22ba], rax  ; @0x1426908b0
+  0x140b9e5f6: mov      qword ptr [rip + 0x1af22bb], rbx  ; @0x1426908b8
+  0x140b9e5fd: lea      rdx, [rbx - 1]
+  0x140b9e601: shl      rdx, 4
+  0x140b9e605: mov      r8, qword ptr [rsp + 0x50]
+  0x140b9e60a: mov      qword ptr [rax + rdx + 8], r8
+  0x140b9e60f: cmp      dword ptr [rip + 0x1b3d07a], 0  ; @0x1426db690
+  0x140b9e616: jne      0x140b9e61f
+  0x140b9e618: mov      r10, qword ptr [rsp + 0x70]
+  0x140b9e61d: jmp      0x140b9e634
+  0x140b9e61f: mov      r9, qword ptr [rax + rdx]
+  0x140b9e623: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9e628: mov      r10, qword ptr [rsp + 0x70]
+  0x140b9e62d: mov      qword ptr [r11], r10
+  0x140b9e630: mov      qword ptr [r11 + 8], r9
+  0x140b9e634: mov      qword ptr [rax + rdx], r10
+  0x140b9e638: jmp      0x140b9e710
+  0x140b9e63d: mov      rbx, qword ptr [rax + 8]
+  0x140b9e641: nop      
+  0x140b9e642: test     rbx, rbx
+  0x140b9e645: je       0x140b9e64f
+  0x140b9e647: mov      rax, qword ptr [rax]
+  0x140b9e64a: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9e64f: xor      eax, eax
+  0x140b9e651: mov      rbx, qword ptr [rsp + 0xc8]
+  0x140b9e659: xor      ecx, ecx
+  0x140b9e65b: mov      rdi, rbx
+  0x140b9e65e: lea      rsi, [rip + 0x1285c93]  ; @0x141e242f8
+  0x140b9e665: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9e66a: mov      qword ptr [rsp + 0x78], rax
+  0x140b9e66f: mov      qword ptr [rsp + 0x60], rbx
+  0x140b9e674: mov      qword ptr [rsp + 0x58], rcx
+  0x140b9e679: mov      rbx, qword ptr [rsp + 0xc0]
+  0x140b9e681: mov      rcx, qword ptr [rsp + 0xc8]
+  0x140b9e689: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9e68e: mov      rbx, qword ptr [rip + 0x1af2213]  ; @0x1426908a8
+  0x140b9e695: lea      rax, [rip + 0x11f0e54]  ; @0x141d8f4f0
+  0x140b9e69c: mov      rcx, qword ptr [rsp + 0x70]
+  0x140b9e6a1: mov      rdi, qword ptr [rsp + 0x50]
+  0x140b9e6a6: call     0x14000cc00  ; -> runtime.mapassign_faststr
+  0x140b9e6ab: mov      rdx, qword ptr [rsp + 0x60]
+  0x140b9e6b0: mov      qword ptr [rax + 8], rdx
+  0x140b9e6b4: mov      rdx, qword ptr [rsp + 0x58]
+  0x140b9e6b9: mov      qword ptr [rax + 0x10], rdx
+  0x140b9e6bd: cmp      dword ptr [rip + 0x1b3cfcc], 0  ; @0x1426db690
+  0x140b9e6c4: jne      0x140b9e6cd
+  0x140b9e6c6: mov      rbx, qword ptr [rsp + 0x78]
+  0x140b9e6cb: jmp      0x140b9e6e1
+  0x140b9e6cd: mov      rcx, qword ptr [rax]
+  0x140b9e6d0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9e6d5: mov      rbx, qword ptr [rsp + 0x78]
+  0x140b9e6da: mov      qword ptr [r11], rbx
+  0x140b9e6dd: mov      qword ptr [r11 + 8], rcx
+  0x140b9e6e1: mov      qword ptr [rax], rbx
+  0x140b9e6e4: mov      byte ptr [rsp + 0x47], 0
+  0x140b9e6e9: mov      rdx, qword ptr [rsp + 0x90]
+  0x140b9e6f1: mov      rax, qword ptr [rdx]
+  0x140b9e6f4: call     rax
+  0x140b9e6f6: add      rsp, 0x98
+  0x140b9e6fd: pop      rbp
+  0x140b9e6fe: ret      
+  0x140b9e6ff: mov      qword ptr [rip + 0x1af21aa], rdx  ; @0x1426908b0
+  0x140b9e706: mov      r8, qword ptr [rsp + 0x50]
+  0x140b9e70b: mov      r10, qword ptr [rsp + 0x70]
+  0x140b9e710: cmp      qword ptr [rip + 0x1af21a0], 8  ; @0x1426908b8
+  0x140b9e718: jle      0x140b9e64f
+  0x140b9e71e: mov      rdx, qword ptr [rip + 0x1af218b]  ; @0x1426908b0
+  0x140b9e725: mov      rdi, qword ptr [rdx + 8]
+  0x140b9e729: mov      qword ptr [rsp + 0x48], rdi
+  0x140b9e72e: mov      rcx, qword ptr [rdx]
+  0x140b9e731: mov      qword ptr [rsp + 0x68], rcx
+  0x140b9e736: mov      rbx, qword ptr [rip + 0x1af216b]  ; @0x1426908a8
+  0x140b9e73d: lea      rax, [rip + 0x11f0dac]  ; @0x141d8f4f0
+  0x140b9e744: call     0x14000c900  ; -> runtime.mapaccess1_faststr
+  0x140b9e749: mov      rbx, qword ptr [rax + 8]
+  0x140b9e74d: test     rbx, rbx
+  0x140b9e750: je       0x140b9e75a
+  0x140b9e752: mov      rax, qword ptr [rax]
+  0x140b9e755: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9e75a: mov      rbx, qword ptr [rip + 0x1af2147]  ; @0x1426908a8
+  0x140b9e761: lea      rax, [rip + 0x11f0d88]  ; @0x141d8f4f0
+  0x140b9e768: mov      rcx, qword ptr [rsp + 0x68]
+  0x140b9e76d: mov      rdi, qword ptr [rsp + 0x48]
+  0x140b9e772: call     0x14000d180  ; -> runtime.mapdelete_faststr
+  0x140b9e777: mov      rdx, qword ptr [rip + 0x1af213a]  ; @0x1426908b8
+  0x140b9e77e: nop      
+  0x140b9e780: cmp      rdx, 1
+  0x140b9e784: jb       0x140b9e7de
+  0x140b9e786: mov      r8, qword ptr [rip + 0x1af2123]  ; @0x1426908b0
+  0x140b9e78d: mov      r9, qword ptr [rip + 0x1af212c]  ; @0x1426908c0
+  0x140b9e794: dec      r9
+  0x140b9e797: dec      rdx
+  0x140b9e79a: mov      qword ptr [rip + 0x1af2117], rdx  ; @0x1426908b8
+  0x140b9e7a1: mov      qword ptr [rip + 0x1af2118], r9  ; @0x1426908c0
+  0x140b9e7a8: neg      r9
+  0x140b9e7ab: sar      r9, 0x3f
+  0x140b9e7af: and      r9d, 0x10
+  0x140b9e7b3: lea      rdx, [r8 + r9]
+  0x140b9e7b7: cmp      dword ptr [rip + 0x1b3ced2], 0  ; @0x1426db690
+  0x140b9e7be: nop      
+  0x140b9e7c0: je       0x140b9e6ff
+  0x140b9e7c6: mov      r8, qword ptr [rip + 0x1af20e3]  ; @0x1426908b0
+  0x140b9e7cd: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9e7d2: mov      qword ptr [r11], rdx
+  0x140b9e7d5: mov      qword ptr [r11 + 8], r8
+  0x140b9e7d9: jmp      0x140b9e6ff
+  0x140b9e7de: nop      
+  0x140b9e7e0: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140b9e7e5: nop      
+  0x140b9e7e6: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9e7eb: add      rsp, 0x98
+  0x140b9e7f2: pop      rbp
+  0x140b9e7f3: ret      
+  0x140b9e7f4: mov      qword ptr [rsp + 8], rax
+  0x140b9e7f9: mov      qword ptr [rsp + 0x10], rbx
+  0x140b9e7fe: mov      qword ptr [rsp + 0x18], rcx
+  0x140b9e803: mov      qword ptr [rsp + 0x20], rdi
+  0x140b9e808: mov      qword ptr [rsp + 0x28], rsi
+  0x140b9e80d: mov      qword ptr [rsp + 0x30], r8
+  0x140b9e812: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9e817: mov      rax, qword ptr [rsp + 8]
+  0x140b9e81c: mov      rbx, qword ptr [rsp + 0x10]
+  0x140b9e821: mov      rcx, qword ptr [rsp + 0x18]
+  0x140b9e826: mov      rdi, qword ptr [rsp + 0x20]
+  0x140b9e82b: mov      rsi, qword ptr [rsp + 0x28]
+  0x140b9e830: mov      r8, qword ptr [rsp + 0x30]
+  0x140b9e835: jmp      0x140b9e460  ; -> sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e83a: int3     
+  0x140b9e83b: int3     
+  0x140b9e83c: int3     
+  0x140b9e83d: int3     
+  0x140b9e83e: int3     
+  0x140b9e83f: int3     
+
+==== sBSMz1Sgq_aR.init  0x140b7cee0..0x140b7eb00 (7200 bytes)
+  0x140b7cee0: lea      r12, [rsp - 0x268]
+  0x140b7cee8: cmp      r12, qword ptr [r14 + 0x10]
+  0x140b7ceec: jbe      0x140b7eaf0
+  0x140b7cef2: push     rbp
+  0x140b7cef3: mov      rbp, rsp
+  0x140b7cef6: sub      rsp, 0x2e0
+  0x140b7cefd: mov      rbx, qword ptr [rip + 0x1a9b2bc]  ; @0x1426181c0
+  0x140b7cf04: mov      rcx, qword ptr [rip + 0x1a9b2bd]  ; @0x1426181c8
+  0x140b7cf0b: mov      rdi, qword ptr [rip + 0x1a9b2be]  ; @0x1426181d0
+  0x140b7cf12: movabs   rax, 0x703d89ab6f79207a
+  0x140b7cf1c: nop      dword ptr [rax]
+  0x140b7cf20: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7cf25: mov      qword ptr [rsp + 0x1b8], rbx
+  0x140b7cf2d: mov      qword ptr [rsp + 0x230], rax
+  0x140b7cf35: nop      
+  0x140b7cf36: mov      eax, 0x10
+  0x140b7cf3b: lea      rbx, [rip + 0x12cfa1e]  ; @0x141e4c960
+  0x140b7cf42: mov      ecx, 1
+  0x140b7cf47: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b7cf4c: mov      rdx, qword ptr [rsp + 0x1b8]
+  0x140b7cf54: mov      qword ptr [rax + 8], rdx
+  0x140b7cf58: cmp      dword ptr [rip + 0x1b5e731], 0  ; @0x1426db690
+  0x140b7cf5f: nop      
+  0x140b7cf60: jne      0x140b7cf6c
+  0x140b7cf62: mov      rsi, qword ptr [rsp + 0x230]
+  0x140b7cf6a: jmp      0x140b7cf8b
+  0x140b7cf6c: mov      rdx, qword ptr [rip + 0x1b10d85]  ; @0x14268dcf8
+  0x140b7cf73: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7cf78: mov      rsi, qword ptr [rsp + 0x230]
+  0x140b7cf80: mov      qword ptr [r11], rsi
+  0x140b7cf83: mov      qword ptr [r11 + 8], rax
+  0x140b7cf87: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7cf8b: mov      qword ptr [rax], rsi
+  0x140b7cf8e: lea      rdx, [rip + 0x13c5d93]  ; @0x141f42d28
+  0x140b7cf95: mov      qword ptr [rip + 0x1b10d54], rdx  ; @0x14268dcf0
+  0x140b7cf9c: mov      qword ptr [rip + 0x1b10d55], rax  ; @0x14268dcf8
+  0x140b7cfa3: mov      rbx, qword ptr [rip + 0x1a9b236]  ; @0x1426181e0
+  0x140b7cfaa: mov      rcx, qword ptr [rip + 0x1a9b237]  ; @0x1426181e8
+  0x140b7cfb1: mov      rdi, qword ptr [rip + 0x1a9b238]  ; @0x1426181f0
+  0x140b7cfb8: movabs   rax, 0x703d89ab6f79207a
+  0x140b7cfc2: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7cfc7: mov      qword ptr [rsp + 0x1b0], rbx
+  0x140b7cfcf: mov      qword ptr [rsp + 0x228], rax
+  0x140b7cfd7: nop      
+  0x140b7cfd8: mov      eax, 0x10
+  0x140b7cfdd: lea      rbx, [rip + 0x12cf97c]  ; @0x141e4c960
+  0x140b7cfe4: mov      ecx, 1
+  0x140b7cfe9: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b7cfee: mov      rdx, qword ptr [rsp + 0x1b0]
+  0x140b7cff6: mov      qword ptr [rax + 8], rdx
+  0x140b7cffa: cmp      dword ptr [rip + 0x1b5e68f], 0  ; @0x1426db690
+  0x140b7d001: jne      0x140b7d00d
+  0x140b7d003: mov      rsi, qword ptr [rsp + 0x228]
+  0x140b7d00b: jmp      0x140b7d02c
+  0x140b7d00d: mov      rdx, qword ptr [rip + 0x1b10cf4]  ; @0x14268dd08
+  0x140b7d014: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d019: mov      rsi, qword ptr [rsp + 0x228]
+  0x140b7d021: mov      qword ptr [r11], rsi
+  0x140b7d024: mov      qword ptr [r11 + 8], rax
+  0x140b7d028: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d02c: mov      qword ptr [rax], rsi
+  0x140b7d02f: lea      rdx, [rip + 0x13c5cf2]  ; @0x141f42d28
+  0x140b7d036: mov      qword ptr [rip + 0x1b10cc3], rdx  ; @0x14268dd00
+  0x140b7d03d: mov      qword ptr [rip + 0x1b10cc4], rax  ; @0x14268dd08
+  0x140b7d044: mov      rbx, qword ptr [rip + 0x1a9c015]  ; @0x142619060
+  0x140b7d04b: mov      rcx, qword ptr [rip + 0x1a9c016]  ; @0x142619068
+  0x140b7d052: mov      rdi, qword ptr [rip + 0x1a9c017]  ; @0x142619070
+  0x140b7d059: nop      
+  0x140b7d05a: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d064: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d069: mov      qword ptr [rsp + 0x1a8], rbx
+  0x140b7d071: mov      qword ptr [rsp + 0x220], rax
+  0x140b7d079: nop      
+  0x140b7d07a: mov      eax, 0x28
+  0x140b7d07f: lea      rbx, [rip + 0x134baea]  ; @0x141ec8b70
+  0x140b7d086: mov      ecx, 1
+  0x140b7d08b: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7d090: mov      rdx, qword ptr [rsp + 0x1a8]
+  0x140b7d098: mov      qword ptr [rax + 8], rdx
+  0x140b7d09c: cmp      dword ptr [rip + 0x1b5e5ed], 0  ; @0x1426db690
+  0x140b7d0a3: jne      0x140b7d0af
+  0x140b7d0a5: mov      rsi, qword ptr [rsp + 0x220]
+  0x140b7d0ad: jmp      0x140b7d0ce
+  0x140b7d0af: mov      rdx, qword ptr [rip + 0x1b0e162]  ; @0x14268b218
+  0x140b7d0b6: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d0bb: mov      rsi, qword ptr [rsp + 0x220]
+  0x140b7d0c3: mov      qword ptr [r11], rsi
+  0x140b7d0c6: mov      qword ptr [r11 + 8], rax
+  0x140b7d0ca: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d0ce: mov      qword ptr [rsp + 0x240], rax
+  0x140b7d0d6: mov      qword ptr [rax], rsi
+  0x140b7d0d9: mov      byte ptr [rax + 0x10], 1
+  0x140b7d0dd: mov      qword ptr [rip + 0x1b0e134], rax  ; @0x14268b218
+  0x140b7d0e4: mov      rbx, qword ptr [rip + 0x1a9c375]  ; @0x142619460
+  0x140b7d0eb: mov      rcx, qword ptr [rip + 0x1a9c376]  ; @0x142619468
+  0x140b7d0f2: mov      rdi, qword ptr [rip + 0x1a9c377]  ; @0x142619470
+  0x140b7d0f9: nop      
+  0x140b7d0fa: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d104: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d109: mov      qword ptr [rsp + 0x218], rax
+  0x140b7d111: mov      qword ptr [rsp + 0x1a0], rbx
+  0x140b7d119: nop      
+  0x140b7d11a: mov      eax, 0x28
+  0x140b7d11f: lea      rbx, [rip + 0x134b98a]  ; @0x141ec8ab0
+  0x140b7d126: mov      ecx, 1
+  0x140b7d12b: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7d130: cmp      dword ptr [rip + 0x1b5e559], 0  ; @0x1426db690
+  0x140b7d137: jne      0x140b7d14b
+  0x140b7d139: mov      rsi, qword ptr [rsp + 0x240]
+  0x140b7d141: mov      rdi, qword ptr [rsp + 0x218]
+  0x140b7d149: jmp      0x140b7d176
+  0x140b7d14b: mov      rdx, qword ptr [rip + 0x1b0e0ce]  ; @0x14268b220
+  0x140b7d152: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7d157: mov      rsi, qword ptr [rsp + 0x240]
+  0x140b7d15f: mov      qword ptr [r11], rsi
+  0x140b7d162: mov      rdi, qword ptr [rsp + 0x218]
+  0x140b7d16a: mov      qword ptr [r11 + 8], rdi
+  0x140b7d16e: mov      qword ptr [r11 + 0x10], rax
+  0x140b7d172: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7d176: mov      qword ptr [rax + 0x18], rsi
+  0x140b7d17a: mov      rdx, qword ptr [rsp + 0x1a0]
+  0x140b7d182: mov      qword ptr [rax + 8], rdx
+  0x140b7d186: mov      qword ptr [rax], rdi
+  0x140b7d189: mov      qword ptr [rip + 0x1b0e090], rax  ; @0x14268b220
+  0x140b7d190: nop      
+  0x140b7d191: lea      rax, [rip + 0x1209678]  ; @0x141d86810
+  0x140b7d198: lea      rbx, [rip + 0x13d4039]  ; @0x141f511d8
+  0x140b7d19f: mov      ecx, 1
+  0x140b7d1a4: call     0x14008acc0  ; -> syscall.compileCallback
+  0x140b7d1a9: mov      qword ptr [rip + 0x1b5d9a0], rax  ; @0x1426dab50
+  0x140b7d1b0: nop      
+  0x140b7d1b1: mov      eax, 0x30
+  0x140b7d1b6: lea      rbx, [rip + 0x121ee7b]  ; @0x141d9c038
+  0x140b7d1bd: mov      ecx, 1
+  0x140b7d1c2: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7d1c7: movups   xmmword ptr [rax], xmm15
+  0x140b7d1cb: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7d1d0: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7d1d5: cmp      dword ptr [rip + 0x1b5e4b4], 0  ; @0x1426db690
+  0x140b7d1dc: je       0x140b7d1e9
+  0x140b7d1de: mov      rdx, qword ptr [rax]
+  0x140b7d1e1: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7d1e6: mov      qword ptr [r11], rdx
+  0x140b7d1e9: mov      qword ptr [rsp + 0x2d8], rax
+  0x140b7d1f1: lea      rdx, [rip + 0x13d4030]  ; @0x141f51228
+  0x140b7d1f8: mov      qword ptr [rax], rdx
+  0x140b7d1fb: mov      eax, 0x18
+  0x140b7d200: lea      rbx, [rip + 0x1321df1]  ; @0x141e9eff8
+  0x140b7d207: mov      ecx, 1
+  0x140b7d20c: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7d211: lea      rdx, [rip - 0xa1fe38]  ; @0x14015d3e0 'I;f'
+  0x140b7d218: mov      qword ptr [rax], rdx
+  0x140b7d21b: cmp      dword ptr [rip + 0x1b5e46e], 0  ; @0x1426db690
+  0x140b7d222: jne      0x140b7d22e
+  0x140b7d224: mov      rdx, qword ptr [rsp + 0x2d8]
+  0x140b7d22c: jmp      0x140b7d24d
+  0x140b7d22e: mov      rcx, qword ptr [rip + 0x1b0dff3]  ; @0x14268b228
+  0x140b7d235: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d23a: mov      rdx, qword ptr [rsp + 0x2d8]
+  0x140b7d242: mov      qword ptr [r11], rdx
+  0x140b7d245: mov      qword ptr [r11 + 8], rax
+  0x140b7d249: mov      qword ptr [r11 + 0x10], rcx
+  0x140b7d24d: mov      qword ptr [rax + 8], rdx
+  0x140b7d251: lea      rcx, [rip + 0x6c72e8]  ; @0x141244540
+  0x140b7d258: mov      qword ptr [rax + 0x10], rcx
+  0x140b7d25c: mov      qword ptr [rip + 0x1b0dfc5], rax  ; @0x14268b228
+  0x140b7d263: nop      
+  0x140b7d264: lea      rax, [rip + 0x121f665]  ; @0x141d9c8d0
+  0x140b7d26b: call     0x140022260  ; -> runtime.newobject
+  0x140b7d270: movups   xmmword ptr [rax], xmm15
+  0x140b7d274: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7d279: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7d27e: movups   xmmword ptr [rax + 0x30], xmm15
+  0x140b7d283: movups   xmmword ptr [rax + 0x40], xmm15
+  0x140b7d288: movups   xmmword ptr [rax + 0x50], xmm15
+  0x140b7d28d: movups   xmmword ptr [rax + 0x60], xmm15
+  0x140b7d292: movups   xmmword ptr [rax + 0x68], xmm15
+  0x140b7d297: cmp      dword ptr [rip + 0x1b5e3f2], 0  ; @0x1426db690
+  0x140b7d29e: nop      
+  0x140b7d2a0: je       0x140b7d2ad
+  0x140b7d2a2: mov      rdx, qword ptr [rax]
+  0x140b7d2a5: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7d2aa: mov      qword ptr [r11], rdx
+  0x140b7d2ad: mov      qword ptr [rsp + 0x2d0], rax
+  0x140b7d2b5: lea      rdx, [rip + 0x13d3f74]  ; @0x141f51230
+  0x140b7d2bc: mov      qword ptr [rax], rdx
+  0x140b7d2bf: mov      eax, 0x18
+  0x140b7d2c4: lea      rbx, [rip + 0x13221ed]  ; @0x141e9f4b8
+  0x140b7d2cb: mov      ecx, 1
+  0x140b7d2d0: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7d2d5: lea      rdx, [rip + 0x39464]  ; @0x140bb6740 'I;f'
+  0x140b7d2dc: mov      qword ptr [rax], rdx
+  0x140b7d2df: cmp      dword ptr [rip + 0x1b5e3aa], 0  ; @0x1426db690
+  0x140b7d2e6: jne      0x140b7d2f2
+  0x140b7d2e8: mov      rdx, qword ptr [rsp + 0x2d0]
+  0x140b7d2f0: jmp      0x140b7d311
+  0x140b7d2f2: mov      rcx, qword ptr [rip + 0x1b0df37]  ; @0x14268b230
+  0x140b7d2f9: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d2fe: mov      rdx, qword ptr [rsp + 0x2d0]
+  0x140b7d306: mov      qword ptr [r11], rdx
+  0x140b7d309: mov      qword ptr [r11 + 8], rax
+  0x140b7d30d: mov      qword ptr [r11 + 0x10], rcx
+  0x140b7d311: mov      qword ptr [rax + 8], rdx
+  0x140b7d315: lea      rcx, [rip + 0x6c7244]  ; @0x141244560
+  0x140b7d31c: mov      qword ptr [rax + 0x10], rcx
+  0x140b7d320: mov      qword ptr [rip + 0x1b0df09], rax  ; @0x14268b230
+  0x140b7d327: lea      rax, [rip + 0x11df2a2]  ; @0x141d5c5d0
+  0x140b7d32e: mov      ebx, 0x100
+  0x140b7d333: call     0x140018d60  ; -> runtime.makechan
+  0x140b7d338: cmp      dword ptr [rip + 0x1b5e351], 0  ; @0x1426db690
+  0x140b7d33f: nop      
+  0x140b7d340: je       0x140b7d355
+  0x140b7d342: mov      rcx, qword ptr [rip + 0x1b0deef]  ; @0x14268b238
+  0x140b7d349: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d34e: mov      qword ptr [r11], rax
+  0x140b7d351: mov      qword ptr [r11 + 8], rcx
+  0x140b7d355: mov      qword ptr [rip + 0x1b0dedc], rax  ; @0x14268b238
+  0x140b7d35c: nop      
+  0x140b7d35d: nop      
+  0x140b7d35e: nop      
+  0x140b7d360: call     0x1400aae80  ; -> syscall.getCurrentProcessId
+  0x140b7d365: mov      dword ptr [rip + 0x1b5d555], eax  ; @0x1426da8c0
+  0x140b7d36b: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7d370: cmp      dword ptr [rip + 0x1b5e319], 0  ; @0x1426db690
+  0x140b7d377: je       0x140b7d38c
+  0x140b7d379: mov      rcx, qword ptr [rip + 0x1b0dec8]  ; @0x14268b248
+  0x140b7d380: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d385: mov      qword ptr [r11], rax
+  0x140b7d388: mov      qword ptr [r11 + 8], rcx
+  0x140b7d38c: mov      qword ptr [rip + 0x1b0deb5], rax  ; @0x14268b248
+  0x140b7d393: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7d398: cmp      dword ptr [rip + 0x1b5e2f1], 0  ; @0x1426db690
+  0x140b7d39f: nop      
+  0x140b7d3a0: je       0x140b7d3b5
+  0x140b7d3a2: mov      rdx, qword ptr [rip + 0x1b0deaf]  ; @0x14268b258
+  0x140b7d3a9: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d3ae: mov      qword ptr [r11], rax
+  0x140b7d3b1: mov      qword ptr [r11 + 8], rdx
+  0x140b7d3b5: mov      qword ptr [rip + 0x1b0de9c], rax  ; @0x14268b258
+  0x140b7d3bc: nop      
+  0x140b7d3bd: mov      eax, 0x30
+  0x140b7d3c2: lea      rbx, [rip + 0x121f5cf]  ; @0x141d9c998
+  0x140b7d3c9: mov      ecx, 1
+  0x140b7d3ce: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7d3d3: movups   xmmword ptr [rax], xmm15
+  0x140b7d3d7: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7d3dc: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7d3e1: cmp      dword ptr [rip + 0x1b5e2a8], 0  ; @0x1426db690
+  0x140b7d3e8: je       0x140b7d3f5
+  0x140b7d3ea: mov      rdx, qword ptr [rax]
+  0x140b7d3ed: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7d3f2: mov      qword ptr [r11], rdx
+  0x140b7d3f5: mov      qword ptr [rsp + 0x2c8], rax
+  0x140b7d3fd: lea      rdx, [rip + 0x13d3e34]  ; @0x141f51238
+  0x140b7d404: mov      qword ptr [rax], rdx
+  0x140b7d407: mov      eax, 0x18
+  0x140b7d40c: lea      rbx, [rip + 0x132213d]  ; @0x141e9f550
+  0x140b7d413: mov      ecx, 1
+  0x140b7d418: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7d41d: lea      rdx, [rip - 0x6a464]  ; @0x140b12fc0 'I;f'
+  0x140b7d424: mov      qword ptr [rax], rdx
+  0x140b7d427: cmp      dword ptr [rip + 0x1b5e262], 0  ; @0x1426db690
+  0x140b7d42e: jne      0x140b7d43a
+  0x140b7d430: mov      rsi, qword ptr [rsp + 0x2c8]
+  0x140b7d438: jmp      0x140b7d459
+  0x140b7d43a: mov      rdx, qword ptr [rip + 0x1b0ddff]  ; @0x14268b240
+  0x140b7d441: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d446: mov      rsi, qword ptr [rsp + 0x2c8]
+  0x140b7d44e: mov      qword ptr [r11], rsi
+  0x140b7d451: mov      qword ptr [r11 + 8], rax
+  0x140b7d455: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d459: mov      qword ptr [rax + 8], rsi
+  0x140b7d45d: lea      rdx, [rip + 0x6c711c]  ; @0x141244580
+  0x140b7d464: mov      qword ptr [rax + 0x10], rdx
+  0x140b7d468: mov      qword ptr [rip + 0x1b0ddd1], rax  ; @0x14268b240
+  0x140b7d46f: nop      
+  0x140b7d470: mov      eax, 0x30
+  0x140b7d475: lea      rbx, [rip + 0x121f51c]  ; @0x141d9c998
+  0x140b7d47c: mov      ecx, 1
+  0x140b7d481: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7d486: movups   xmmword ptr [rax], xmm15
+  0x140b7d48a: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7d48f: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7d494: cmp      dword ptr [rip + 0x1b5e1f5], 0  ; @0x1426db690
+  0x140b7d49b: je       0x140b7d4a8
+  0x140b7d49d: mov      rdx, qword ptr [rax]
+  0x140b7d4a0: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7d4a5: mov      qword ptr [r11], rdx
+  0x140b7d4a8: mov      qword ptr [rsp + 0x2c0], rax
+  0x140b7d4b0: lea      rdx, [rip + 0x13d3d89]  ; @0x141f51240
+  0x140b7d4b7: mov      qword ptr [rax], rdx
+  0x140b7d4ba: mov      eax, 0x18
+  0x140b7d4bf: lea      rbx, [rip + 0x132208a]  ; @0x141e9f550
+  0x140b7d4c6: mov      ecx, 1
+  0x140b7d4cb: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7d4d0: lea      rdx, [rip - 0x6a517]  ; @0x140b12fc0 'I;f'
+  0x140b7d4d7: mov      qword ptr [rax], rdx
+  0x140b7d4da: cmp      dword ptr [rip + 0x1b5e1af], 0  ; @0x1426db690
+  0x140b7d4e1: jne      0x140b7d4ed
+  0x140b7d4e3: mov      rsi, qword ptr [rsp + 0x2c0]
+  0x140b7d4eb: jmp      0x140b7d50c
+  0x140b7d4ed: mov      rdx, qword ptr [rip + 0x1b0dd6c]  ; @0x14268b260
+  0x140b7d4f4: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d4f9: mov      rsi, qword ptr [rsp + 0x2c0]
+  0x140b7d501: mov      qword ptr [r11], rsi
+  0x140b7d504: mov      qword ptr [r11 + 8], rax
+  0x140b7d508: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d50c: mov      qword ptr [rax + 8], rsi
+  0x140b7d510: lea      rdx, [rip + 0x6c7069]  ; @0x141244580
+  0x140b7d517: mov      qword ptr [rax + 0x10], rdx
+  0x140b7d51b: mov      qword ptr [rip + 0x1b0dd3e], rax  ; @0x14268b260
+  0x140b7d522: nop      
+  0x140b7d523: mov      eax, 0x40
+  0x140b7d528: lea      rbx, [rip + 0x121ed61]  ; @0x141d9c290
+  0x140b7d52f: mov      ecx, 1
+  0x140b7d534: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140b7d539: movups   xmmword ptr [rax], xmm15
+  0x140b7d53d: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7d542: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7d547: movups   xmmword ptr [rax + 0x30], xmm15
+  0x140b7d54c: cmp      dword ptr [rip + 0x1b5e13d], 0  ; @0x1426db690
+  0x140b7d553: je       0x140b7d560
+  0x140b7d555: mov      rdx, qword ptr [rax]
+  0x140b7d558: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7d55d: mov      qword ptr [r11], rdx
+  0x140b7d560: mov      qword ptr [rsp + 0x2b8], rax
+  0x140b7d568: lea      rdx, [rip + 0x13d3cd9]  ; @0x141f51248
+  0x140b7d56f: mov      qword ptr [rax], rdx
+  0x140b7d572: mov      eax, 0x18
+  0x140b7d577: lea      rbx, [rip + 0x1321d72]  ; @0x141e9f2f0
+  0x140b7d57e: mov      ecx, 1
+  0x140b7d583: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7d588: lea      rdx, [rip + 0x38ff1]  ; @0x140bb6580 'I;f'
+  0x140b7d58f: mov      qword ptr [rax], rdx
+  0x140b7d592: cmp      dword ptr [rip + 0x1b5e0f7], 0  ; @0x1426db690
+  0x140b7d599: jne      0x140b7d5a5
+  0x140b7d59b: mov      rsi, qword ptr [rsp + 0x2b8]
+  0x140b7d5a3: jmp      0x140b7d5c4
+  0x140b7d5a5: mov      rdx, qword ptr [rip + 0x1b0dcbc]  ; @0x14268b268
+  0x140b7d5ac: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d5b1: mov      rsi, qword ptr [rsp + 0x2b8]
+  0x140b7d5b9: mov      qword ptr [r11], rsi
+  0x140b7d5bc: mov      qword ptr [r11 + 8], rax
+  0x140b7d5c0: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d5c4: mov      qword ptr [rax + 8], rsi
+  0x140b7d5c8: lea      rdx, [rip + 0x6c6fd1]  ; @0x1412445a0
+  0x140b7d5cf: mov      qword ptr [rax + 0x10], rdx
+  0x140b7d5d3: mov      qword ptr [rip + 0x1b0dc8e], rax  ; @0x14268b268
+  0x140b7d5da: mov      rbx, qword ptr [rip + 0x1a99a9f]  ; @0x142617080
+  0x140b7d5e1: mov      rcx, qword ptr [rip + 0x1a99aa0]  ; @0x142617088
+  0x140b7d5e8: mov      rdi, qword ptr [rip + 0x1a99aa1]  ; @0x142617090
+  0x140b7d5ef: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d5f9: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d5fe: mov      qword ptr [rip + 0x1b10713], rbx  ; @0x14268dd18
+  0x140b7d605: cmp      dword ptr [rip + 0x1b5e084], 0  ; @0x1426db690
+  0x140b7d60c: je       0x140b7d621
+  0x140b7d60e: mov      rcx, qword ptr [rip + 0x1b106fb]  ; @0x14268dd10
+  0x140b7d615: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d61a: mov      qword ptr [r11], rax
+  0x140b7d61d: mov      qword ptr [r11 + 8], rcx
+  0x140b7d621: mov      qword ptr [rip + 0x1b106e8], rax  ; @0x14268dd10
+  0x140b7d628: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7d62d: cmp      dword ptr [rip + 0x1b5e05c], 0  ; @0x1426db690
+  0x140b7d634: je       0x140b7d64c
+  0x140b7d636: mov      rcx, qword ptr [rip + 0x1b0dc33]  ; @0x14268b270
+  0x140b7d63d: nop      dword ptr [rax]
+  0x140b7d640: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d645: mov      qword ptr [r11], rax
+  0x140b7d648: mov      qword ptr [r11 + 8], rcx
+  0x140b7d64c: mov      qword ptr [rip + 0x1b0dc1d], rax  ; @0x14268b270
+  0x140b7d653: lea      rax, [rip + 0x11de636]  ; @0x141d5bc90
+  0x140b7d65a: mov      ebx, 0x80
+  0x140b7d65f: nop      
+  0x140b7d660: call     0x140018d60  ; -> runtime.makechan
+  0x140b7d665: cmp      dword ptr [rip + 0x1b5e024], 0  ; @0x1426db690
+  0x140b7d66c: je       0x140b7d681
+  0x140b7d66e: mov      rdx, qword ptr [rip + 0x1b0dc03]  ; @0x14268b278
+  0x140b7d675: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d67a: mov      qword ptr [r11], rax
+  0x140b7d67d: mov      qword ptr [r11 + 8], rdx
+  0x140b7d681: mov      qword ptr [rip + 0x1b0dbf0], rax  ; @0x14268b278
+  0x140b7d688: mov      rbx, qword ptr [rip + 0x1a99a31]  ; @0x1426170c0
+  0x140b7d68f: mov      rcx, qword ptr [rip + 0x1a99a32]  ; @0x1426170c8
+  0x140b7d696: mov      rdi, qword ptr [rip + 0x1a99a33]  ; @0x1426170d0
+  0x140b7d69d: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d6a7: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d6ac: mov      qword ptr [rip + 0x1b10675], rbx  ; @0x14268dd28
+  0x140b7d6b3: cmp      dword ptr [rip + 0x1b5dfd6], 0  ; @0x1426db690
+  0x140b7d6ba: je       0x140b7d6cf
+  0x140b7d6bc: mov      rdx, qword ptr [rip + 0x1b1065d]  ; @0x14268dd20
+  0x140b7d6c3: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d6c8: mov      qword ptr [r11], rax
+  0x140b7d6cb: mov      qword ptr [r11 + 8], rdx
+  0x140b7d6cf: mov      qword ptr [rip + 0x1b1064a], rax  ; @0x14268dd20
+  0x140b7d6d6: mov      rbx, qword ptr [rip + 0x1a99a03]  ; @0x1426170e0
+  0x140b7d6dd: mov      rcx, qword ptr [rip + 0x1a99a04]  ; @0x1426170e8
+  0x140b7d6e4: mov      rdi, qword ptr [rip + 0x1a99a05]  ; @0x1426170f0
+  0x140b7d6eb: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d6f5: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d6fa: mov      qword ptr [rip + 0x1b10637], rbx  ; @0x14268dd38
+  0x140b7d701: cmp      dword ptr [rip + 0x1b5df88], 0  ; @0x1426db690
+  0x140b7d708: je       0x140b7d71d
+  0x140b7d70a: mov      rdx, qword ptr [rip + 0x1b1061f]  ; @0x14268dd30
+  0x140b7d711: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d716: mov      qword ptr [r11], rax
+  0x140b7d719: mov      qword ptr [r11 + 8], rdx
+  0x140b7d71d: mov      qword ptr [rip + 0x1b1060c], rax  ; @0x14268dd30
+  0x140b7d724: mov      rbx, qword ptr [rip + 0x1a999d5]  ; @0x142617100
+  0x140b7d72b: mov      rcx, qword ptr [rip + 0x1a999d6]  ; @0x142617108
+  0x140b7d732: mov      rdi, qword ptr [rip + 0x1a999d7]  ; @0x142617110
+  0x140b7d739: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d743: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d748: mov      qword ptr [rip + 0x1b105f9], rbx  ; @0x14268dd48
+  0x140b7d74f: cmp      dword ptr [rip + 0x1b5df3a], 0  ; @0x1426db690
+  0x140b7d756: je       0x140b7d76c
+  0x140b7d758: mov      rdx, qword ptr [rip + 0x1b105e1]  ; @0x14268dd40
+  0x140b7d75f: nop      
+  0x140b7d760: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d765: mov      qword ptr [r11], rax
+  0x140b7d768: mov      qword ptr [r11 + 8], rdx
+  0x140b7d76c: mov      qword ptr [rip + 0x1b105cd], rax  ; @0x14268dd40
+  0x140b7d773: mov      rbx, qword ptr [rip + 0x1a999a6]  ; @0x142617120
+  0x140b7d77a: mov      rcx, qword ptr [rip + 0x1a999a7]  ; @0x142617128
+  0x140b7d781: mov      rdi, qword ptr [rip + 0x1a999a8]  ; @0x142617130
+  0x140b7d788: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d792: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d797: mov      qword ptr [rip + 0x1b105ba], rbx  ; @0x14268dd58
+  0x140b7d79e: cmp      dword ptr [rip + 0x1b5deeb], 0  ; @0x1426db690
+  0x140b7d7a5: je       0x140b7d7ba
+  0x140b7d7a7: mov      rdx, qword ptr [rip + 0x1b105a2]  ; @0x14268dd50
+  0x140b7d7ae: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d7b3: mov      qword ptr [r11], rax
+  0x140b7d7b6: mov      qword ptr [r11 + 8], rdx
+  0x140b7d7ba: mov      qword ptr [rip + 0x1b1058f], rax  ; @0x14268dd50
+  0x140b7d7c1: mov      rbx, qword ptr [rip + 0x1a9a9b8]  ; @0x142618180
+  0x140b7d7c8: mov      rcx, qword ptr [rip + 0x1a9a9b9]  ; @0x142618188
+  0x140b7d7cf: mov      rdi, qword ptr [rip + 0x1a9a9ba]  ; @0x142618190
+  0x140b7d7d6: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d7e0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d7e5: mov      qword ptr [rsp + 0x198], rbx
+  0x140b7d7ed: mov      qword ptr [rsp + 0x210], rax
+  0x140b7d7f5: nop      
+  0x140b7d7f6: mov      eax, 0x10
+  0x140b7d7fb: lea      rbx, [rip + 0x12cf15e]  ; @0x141e4c960
+  0x140b7d802: mov      ecx, 1
+  0x140b7d807: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b7d80c: mov      rdx, qword ptr [rsp + 0x198]
+  0x140b7d814: mov      qword ptr [rax + 8], rdx
+  0x140b7d818: cmp      dword ptr [rip + 0x1b5de71], 0  ; @0x1426db690
+  0x140b7d81f: nop      
+  0x140b7d820: jne      0x140b7d82c
+  0x140b7d822: mov      rsi, qword ptr [rsp + 0x210]
+  0x140b7d82a: jmp      0x140b7d84b
+  0x140b7d82c: mov      rdx, qword ptr [rip + 0x1b10535]  ; @0x14268dd68
+  0x140b7d833: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7d838: mov      rsi, qword ptr [rsp + 0x210]
+  0x140b7d840: mov      qword ptr [r11], rsi
+  0x140b7d843: mov      qword ptr [r11 + 8], rax
+  0x140b7d847: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7d84b: mov      qword ptr [rax], rsi
+  0x140b7d84e: lea      rdx, [rip + 0x13c54d3]  ; @0x141f42d28
+  0x140b7d855: mov      qword ptr [rip + 0x1b10504], rdx  ; @0x14268dd60
+  0x140b7d85c: mov      qword ptr [rip + 0x1b10505], rax  ; @0x14268dd68
+  0x140b7d863: mov      rbx, qword ptr [rip + 0x1a9b796]  ; @0x142619000
+  0x140b7d86a: mov      rcx, qword ptr [rip + 0x1a9b797]  ; @0x142619008
+  0x140b7d871: mov      rdi, qword ptr [rip + 0x1a9b798]  ; @0x142619010
+  0x140b7d878: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d882: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d887: mov      qword ptr [rip + 0x1b104ea], rbx  ; @0x14268dd78
+  0x140b7d88e: cmp      dword ptr [rip + 0x1b5ddfb], 0  ; @0x1426db690
+  0x140b7d895: je       0x140b7d8ac
+  0x140b7d897: mov      rdx, qword ptr [rip + 0x1b104d2]  ; @0x14268dd70
+  0x140b7d89e: nop      
+  0x140b7d8a0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d8a5: mov      qword ptr [r11], rax
+  0x140b7d8a8: mov      qword ptr [r11 + 8], rdx
+  0x140b7d8ac: mov      qword ptr [rip + 0x1b104bd], rax  ; @0x14268dd70
+  0x140b7d8b3: mov      rbx, qword ptr [rip + 0x1a9b766]  ; @0x142619020
+  0x140b7d8ba: mov      rcx, qword ptr [rip + 0x1a9b767]  ; @0x142619028
+  0x140b7d8c1: mov      rdi, qword ptr [rip + 0x1a9b768]  ; @0x142619030
+  0x140b7d8c8: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d8d2: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d8d7: mov      qword ptr [rip + 0x1b104aa], rbx  ; @0x14268dd88
+  0x140b7d8de: cmp      dword ptr [rip + 0x1b5ddab], 0  ; @0x1426db690
+  0x140b7d8e5: je       0x140b7d8fa
+  0x140b7d8e7: mov      rdx, qword ptr [rip + 0x1b10492]  ; @0x14268dd80
+  0x140b7d8ee: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d8f3: mov      qword ptr [r11], rax
+  0x140b7d8f6: mov      qword ptr [r11 + 8], rdx
+  0x140b7d8fa: mov      qword ptr [rip + 0x1b1047f], rax  ; @0x14268dd80
+  0x140b7d901: mov      rbx, qword ptr [rip + 0x1a9b738]  ; @0x142619040
+  0x140b7d908: mov      rcx, qword ptr [rip + 0x1a9b739]  ; @0x142619048
+  0x140b7d90f: mov      rdi, qword ptr [rip + 0x1a9b73a]  ; @0x142619050
+  0x140b7d916: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d920: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d925: mov      qword ptr [rip + 0x1b1046c], rbx  ; @0x14268dd98
+  0x140b7d92c: cmp      dword ptr [rip + 0x1b5dd5d], 0  ; @0x1426db690
+  0x140b7d933: je       0x140b7d94c
+  0x140b7d935: mov      rdx, qword ptr [rip + 0x1b10454]  ; @0x14268dd90
+  0x140b7d93c: nop      dword ptr [rax]
+  0x140b7d940: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d945: mov      qword ptr [r11], rax
+  0x140b7d948: mov      qword ptr [r11 + 8], rdx
+  0x140b7d94c: mov      qword ptr [rip + 0x1b1043d], rax  ; @0x14268dd90
+  0x140b7d953: mov      rbx, qword ptr [rip + 0x1a9b7a6]  ; @0x142619100
+  0x140b7d95a: mov      rcx, qword ptr [rip + 0x1a9b7a7]  ; @0x142619108
+  0x140b7d961: mov      rdi, qword ptr [rip + 0x1a9b7a8]  ; @0x142619110
+  0x140b7d968: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d972: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d977: mov      qword ptr [rip + 0x1b1042a], rbx  ; @0x14268dda8
+  0x140b7d97e: cmp      dword ptr [rip + 0x1b5dd0b], 0  ; @0x1426db690
+  0x140b7d985: je       0x140b7d99a
+  0x140b7d987: mov      rdx, qword ptr [rip + 0x1b10412]  ; @0x14268dda0
+  0x140b7d98e: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d993: mov      qword ptr [r11], rax
+  0x140b7d996: mov      qword ptr [r11 + 8], rdx
+  0x140b7d99a: mov      qword ptr [rip + 0x1b103ff], rax  ; @0x14268dda0
+  0x140b7d9a1: mov      rbx, qword ptr [rip + 0x1a9b718]  ; @0x1426190c0
+  0x140b7d9a8: mov      rcx, qword ptr [rip + 0x1a9b719]  ; @0x1426190c8
+  0x140b7d9af: mov      rdi, qword ptr [rip + 0x1a9b71a]  ; @0x1426190d0
+  0x140b7d9b6: movabs   rax, 0x703d89ab6f79207a
+  0x140b7d9c0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7d9c5: mov      qword ptr [rip + 0x1b103ec], rbx  ; @0x14268ddb8
+  0x140b7d9cc: cmp      dword ptr [rip + 0x1b5dcbd], 0  ; @0x1426db690
+  0x140b7d9d3: je       0x140b7d9ec
+  0x140b7d9d5: mov      rdx, qword ptr [rip + 0x1b103d4]  ; @0x14268ddb0
+  0x140b7d9dc: nop      dword ptr [rax]
+  0x140b7d9e0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7d9e5: mov      qword ptr [r11], rax
+  0x140b7d9e8: mov      qword ptr [r11 + 8], rdx
+  0x140b7d9ec: mov      qword ptr [rip + 0x1b103bd], rax  ; @0x14268ddb0
+  0x140b7d9f3: mov      rbx, qword ptr [rip + 0x1a9b6e6]  ; @0x1426190e0
+  0x140b7d9fa: mov      rcx, qword ptr [rip + 0x1a9b6e7]  ; @0x1426190e8
+  0x140b7da01: mov      rdi, qword ptr [rip + 0x1a9b6e8]  ; @0x1426190f0
+  0x140b7da08: movabs   rax, 0x703d89ab6f79207a
+  0x140b7da12: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7da17: mov      qword ptr [rip + 0x1b103aa], rbx  ; @0x14268ddc8
+  0x140b7da1e: cmp      dword ptr [rip + 0x1b5dc6b], 0  ; @0x1426db690
+  0x140b7da25: je       0x140b7da3a
+  0x140b7da27: mov      rdx, qword ptr [rip + 0x1b10392]  ; @0x14268ddc0
+  0x140b7da2e: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7da33: mov      qword ptr [r11], rax
+  0x140b7da36: mov      qword ptr [r11 + 8], rdx
+  0x140b7da3a: mov      qword ptr [rip + 0x1b1037f], rax  ; @0x14268ddc0
+  0x140b7da41: mov      rdx, qword ptr [rip + 0x1b10328]  ; @0x14268dd70
+  0x140b7da48: mov      rdi, qword ptr [rip + 0x1b10329]  ; @0x14268dd78
+  0x140b7da4f: test     rdx, rdx
+  0x140b7da52: lea      rax, [rip + 0x1b5cd67]  ; @0x1426da7c0
+  0x140b7da59: cmovne   rax, rdx
+  0x140b7da5d: mov      rbx, rdi
+  0x140b7da60: mov      rcx, rbx
+  0x140b7da63: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b7da68: mov      dword ptr [rip + 0x1b5ce72], eax  ; @0x1426da8e0
+  0x140b7da6e: mov      rdx, qword ptr [rip + 0x1b1030b]  ; @0x14268dd80
+  0x140b7da75: mov      rdi, qword ptr [rip + 0x1b1030c]  ; @0x14268dd88
+  0x140b7da7c: test     rdx, rdx
+  0x140b7da7f: lea      rax, [rip + 0x1b5cd3a]  ; @0x1426da7c0
+  0x140b7da86: cmovne   rax, rdx
+  0x140b7da8a: mov      rbx, rdi
+  0x140b7da8d: mov      rcx, rbx
+  0x140b7da90: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b7da95: mov      dword ptr [rip + 0x1b5ce49], eax  ; @0x1426da8e4
+  0x140b7da9b: mov      rdx, qword ptr [rip + 0x1b102ee]  ; @0x14268dd90
+  0x140b7daa2: mov      rdi, qword ptr [rip + 0x1b102ef]  ; @0x14268dd98
+  0x140b7daa9: test     rdx, rdx
+  0x140b7daac: lea      rax, [rip + 0x1b5cd0d]  ; @0x1426da7c0
+  0x140b7dab3: cmovne   rax, rdx
+  0x140b7dab7: mov      rbx, rdi
+  0x140b7daba: mov      rcx, rbx
+  0x140b7dabd: nop      dword ptr [rax]
+  0x140b7dac0: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b7dac5: mov      dword ptr [rip + 0x1b5ce1d], eax  ; @0x1426da8e8
+  0x140b7dacb: mov      rdx, qword ptr [rip + 0x1b102ce]  ; @0x14268dda0
+  0x140b7dad2: mov      rdi, qword ptr [rip + 0x1b102cf]  ; @0x14268dda8
+  0x140b7dad9: test     rdx, rdx
+  0x140b7dadc: lea      rax, [rip + 0x1b5ccdd]  ; @0x1426da7c0
+  0x140b7dae3: cmovne   rax, rdx
+  0x140b7dae7: mov      rbx, rdi
+  0x140b7daea: mov      rcx, rbx
+  0x140b7daed: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b7daf2: mov      dword ptr [rip + 0x1b5cdf4], eax  ; @0x1426da8ec
+  0x140b7daf8: call     0x1403a8220  ; -> golang.org/x/sys/windows.GetSystemDirectory
+  0x140b7dafd: mov      qword ptr [rip + 0x1b102d4], rbx  ; @0x14268ddd8
+  0x140b7db04: cmp      dword ptr [rip + 0x1b5db85], 0  ; @0x1426db690
+  0x140b7db0b: je       0x140b7db20
+  0x140b7db0d: mov      rdx, qword ptr [rip + 0x1b102bc]  ; @0x14268ddd0
+  0x140b7db14: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7db19: mov      qword ptr [r11], rax
+  0x140b7db1c: mov      qword ptr [r11 + 8], rdx
+  0x140b7db20: mov      qword ptr [rip + 0x1b102a9], rax  ; @0x14268ddd0
+  0x140b7db27: nop      
+  0x140b7db28: mov      eax, 0x30
+  0x140b7db2d: lea      rbx, [rip + 0x121eb44]  ; @0x141d9c678
+  0x140b7db34: mov      ecx, 1
+  0x140b7db39: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7db3e: movups   xmmword ptr [rax], xmm15
+  0x140b7db42: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7db47: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7db4c: cmp      dword ptr [rip + 0x1b5db3d], 0  ; @0x1426db690
+  0x140b7db53: je       0x140b7db60
+  0x140b7db55: mov      rdx, qword ptr [rax]
+  0x140b7db58: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7db5d: mov      qword ptr [r11], rdx
+  0x140b7db60: mov      qword ptr [rsp + 0x2b0], rax
+  0x140b7db68: lea      rdx, [rip + 0x13d36f1]  ; @0x141f51260
+  0x140b7db6f: mov      qword ptr [rax], rdx
+  0x140b7db72: mov      eax, 0x18
+  0x140b7db77: lea      rbx, [rip + 0x13218a2]  ; @0x141e9f420
+  0x140b7db7e: mov      ecx, 1
+  0x140b7db83: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7db88: lea      rdx, [rip + 0x38831]  ; @0x140bb63c0 'I;f'
+  0x140b7db8f: mov      qword ptr [rax], rdx
+  0x140b7db92: cmp      dword ptr [rip + 0x1b5daf7], 0  ; @0x1426db690
+  0x140b7db99: jne      0x140b7dba5
+  0x140b7db9b: mov      rdx, qword ptr [rsp + 0x2b0]
+  0x140b7dba3: jmp      0x140b7dbc4
+  0x140b7dba5: mov      rcx, qword ptr [rip + 0x1b0d6e4]  ; @0x14268b290
+  0x140b7dbac: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7dbb1: mov      rdx, qword ptr [rsp + 0x2b0]
+  0x140b7dbb9: mov      qword ptr [r11], rdx
+  0x140b7dbbc: mov      qword ptr [r11 + 8], rax
+  0x140b7dbc0: mov      qword ptr [r11 + 0x10], rcx
+  0x140b7dbc4: mov      qword ptr [rax + 8], rdx
+  0x140b7dbc8: lea      rcx, [rip + 0x6c69f1]  ; @0x1412445c0
+  0x140b7dbcf: mov      qword ptr [rax + 0x10], rcx
+  0x140b7dbd3: mov      qword ptr [rip + 0x1b0d6b6], rax  ; @0x14268b290
+  0x140b7dbda: call     0x1403a8300  ; -> golang.org/x/sys/windows.GetWindowsDirectory
+  0x140b7dbdf: nop      
+  0x140b7dbe0: test     rcx, rcx
+  0x140b7dbe3: je       0x140b7dbeb
+  0x140b7dbe5: xor      ebx, ebx
+  0x140b7dbe7: xor      eax, eax
+  0x140b7dbe9: jmp      0x140b7dc2a
+  0x140b7dbeb: mov      qword ptr [rsp + 0x280], rbx
+  0x140b7dbf3: mov      qword ptr [rsp + 0x278], rax
+  0x140b7dbfb: mov      qword ptr [rsp + 0x290], 8
+  0x140b7dc07: lea      rdx, [rip + 0x1939fd]  ; @0x140d1160b 'SysWOW64error %d%d bytes15:04:05ThursdaySaturdayFebruaryNovemberDecemb'
+  0x140b7dc0e: mov      qword ptr [rsp + 0x288], rdx
+  0x140b7dc16: lea      rax, [rsp + 0x278]
+  0x140b7dc1e: mov      ebx, 2
+  0x140b7dc23: mov      ecx, ebx
+  0x140b7dc25: call     0x140213fc0  ; -> path/filepath.join
+  0x140b7dc2a: mov      qword ptr [rip + 0x1b101b7], rbx  ; @0x14268dde8
+  0x140b7dc31: cmp      dword ptr [rip + 0x1b5da58], 0  ; @0x1426db690
+  0x140b7dc38: je       0x140b7dc4d
+  0x140b7dc3a: mov      rdx, qword ptr [rip + 0x1b1019f]  ; @0x14268dde0
+  0x140b7dc41: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7dc46: mov      qword ptr [r11], rax
+  0x140b7dc49: mov      qword ptr [r11 + 8], rdx
+  0x140b7dc4d: mov      qword ptr [rip + 0x1b1018c], rax  ; @0x14268dde0
+  0x140b7dc54: nop      
+  0x140b7dc55: mov      eax, 0x30
+  0x140b7dc5a: lea      rbx, [rip + 0x121ea17]  ; @0x141d9c678
+  0x140b7dc61: mov      ecx, 1
+  0x140b7dc66: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7dc6b: movups   xmmword ptr [rax], xmm15
+  0x140b7dc6f: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7dc74: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7dc79: cmp      dword ptr [rip + 0x1b5da10], 0  ; @0x1426db690
+  0x140b7dc80: je       0x140b7dc8d
+  0x140b7dc82: mov      rdx, qword ptr [rax]
+  0x140b7dc85: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7dc8a: mov      qword ptr [r11], rdx
+  0x140b7dc8d: mov      qword ptr [rsp + 0x2a8], rax
+  0x140b7dc95: lea      rdx, [rip + 0x13d3544]  ; @0x141f511e0
+  0x140b7dc9c: mov      qword ptr [rax], rdx
+  0x140b7dc9f: mov      eax, 0x18
+  0x140b7dca4: lea      rbx, [rip + 0x1321775]  ; @0x141e9f420
+  0x140b7dcab: mov      ecx, 1
+  0x140b7dcb0: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7dcb5: lea      rdx, [rip + 0x38704]  ; @0x140bb63c0 'I;f'
+  0x140b7dcbc: mov      qword ptr [rax], rdx
+  0x140b7dcbf: cmp      dword ptr [rip + 0x1b5d9ca], 0  ; @0x1426db690
+  0x140b7dcc6: jne      0x140b7dcd2
+  0x140b7dcc8: mov      rdx, qword ptr [rsp + 0x2a8]
+  0x140b7dcd0: jmp      0x140b7dcf1
+  0x140b7dcd2: mov      rcx, qword ptr [rip + 0x1b0d5bf]  ; @0x14268b298
+  0x140b7dcd9: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7dcde: mov      rdx, qword ptr [rsp + 0x2a8]
+  0x140b7dce6: mov      qword ptr [r11], rdx
+  0x140b7dce9: mov      qword ptr [r11 + 8], rax
+  0x140b7dced: mov      qword ptr [r11 + 0x10], rcx
+  0x140b7dcf1: mov      qword ptr [rax + 8], rdx
+  0x140b7dcf5: lea      rcx, [rip + 0x6c68c4]  ; @0x1412445c0
+  0x140b7dcfc: mov      qword ptr [rax + 0x10], rcx
+  0x140b7dd00: mov      qword ptr [rip + 0x1b0d591], rax  ; @0x14268b298
+  0x140b7dd07: call     0x140b6b260  ; -> www.velocidex.com/golang/go-pe.NewPeProfile
+  0x140b7dd0c: cmp      dword ptr [rip + 0x1b5d97d], 0  ; @0x1426db690
+  0x140b7dd13: je       0x140b7dd2c
+  0x140b7dd15: mov      rdx, qword ptr [rip + 0x1b0d584]  ; @0x14268b2a0
+  0x140b7dd1c: nop      dword ptr [rax]
+  0x140b7dd20: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7dd25: mov      qword ptr [r11], rax
+  0x140b7dd28: mov      qword ptr [r11 + 8], rdx
+  0x140b7dd2c: mov      qword ptr [rip + 0x1b0d56d], rax  ; @0x14268b2a0
+  0x140b7dd33: mov      rbx, qword ptr [rip + 0x1a9b346]  ; @0x142619080
+  0x140b7dd3a: mov      rcx, qword ptr [rip + 0x1a9b347]  ; @0x142619088
+  0x140b7dd41: mov      rdi, qword ptr [rip + 0x1a9b348]  ; @0x142619090
+  0x140b7dd48: nop      
+  0x140b7dd49: movabs   rax, 0x703d89ab6f79207a
+  0x140b7dd53: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7dd58: mov      qword ptr [rsp + 0x190], rbx
+  0x140b7dd60: mov      qword ptr [rsp + 0x208], rax
+  0x140b7dd68: nop      
+  0x140b7dd69: mov      eax, 0x28
+  0x140b7dd6e: lea      rbx, [rip + 0x134adfb]  ; @0x141ec8b70
+  0x140b7dd75: mov      ecx, 1
+  0x140b7dd7a: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7dd7f: mov      rdx, qword ptr [rsp + 0x190]
+  0x140b7dd87: mov      qword ptr [rax + 8], rdx
+  0x140b7dd8b: cmp      dword ptr [rip + 0x1b5d8fe], 0  ; @0x1426db690
+  0x140b7dd92: jne      0x140b7dd9e
+  0x140b7dd94: mov      rsi, qword ptr [rsp + 0x208]
+  0x140b7dd9c: jmp      0x140b7ddbd
+  0x140b7dd9e: mov      rdx, qword ptr [rip + 0x1b0d503]  ; @0x14268b2a8
+  0x140b7dda5: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7ddaa: mov      rsi, qword ptr [rsp + 0x208]
+  0x140b7ddb2: mov      qword ptr [r11], rsi
+  0x140b7ddb5: mov      qword ptr [r11 + 8], rax
+  0x140b7ddb9: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7ddbd: mov      qword ptr [rsp + 0x238], rax
+  0x140b7ddc5: mov      qword ptr [rax], rsi
+  0x140b7ddc8: mov      byte ptr [rax + 0x10], 1
+  0x140b7ddcc: mov      qword ptr [rip + 0x1b0d4d5], rax  ; @0x14268b2a8
+  0x140b7ddd3: mov      rbx, qword ptr [rip + 0x1a9b426]  ; @0x142619200
+  0x140b7ddda: mov      rcx, qword ptr [rip + 0x1a9b427]  ; @0x142619208
+  0x140b7dde1: mov      rdi, qword ptr [rip + 0x1a9b428]  ; @0x142619210
+  0x140b7dde8: nop      
+  0x140b7dde9: movabs   rax, 0x703d89ab6f79207a
+  0x140b7ddf3: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7ddf8: mov      qword ptr [rsp + 0x200], rax
+  0x140b7de00: mov      qword ptr [rsp + 0x188], rbx
+  0x140b7de08: nop      
+  0x140b7de09: mov      eax, 0x28
+  0x140b7de0e: lea      rbx, [rip + 0x134ac9b]  ; @0x141ec8ab0
+  0x140b7de15: mov      ecx, 1
+  0x140b7de1a: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7de1f: cmp      dword ptr [rip + 0x1b5d86a], 0  ; @0x1426db690
+  0x140b7de26: jne      0x140b7de3a
+  0x140b7de28: mov      rsi, qword ptr [rsp + 0x238]
+  0x140b7de30: mov      r8, qword ptr [rsp + 0x200]
+  0x140b7de38: jmp      0x140b7de65
+  0x140b7de3a: mov      rdx, qword ptr [rip + 0x1b0d46f]  ; @0x14268b2b0
+  0x140b7de41: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7de46: mov      rsi, qword ptr [rsp + 0x238]
+  0x140b7de4e: mov      qword ptr [r11], rsi
+  0x140b7de51: mov      r8, qword ptr [rsp + 0x200]
+  0x140b7de59: mov      qword ptr [r11 + 8], r8
+  0x140b7de5d: mov      qword ptr [r11 + 0x10], rax
+  0x140b7de61: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7de65: mov      qword ptr [rax + 0x18], rsi
+  0x140b7de69: mov      rdx, qword ptr [rsp + 0x188]
+  0x140b7de71: mov      qword ptr [rax + 8], rdx
+  0x140b7de75: mov      qword ptr [rax], r8
+  0x140b7de78: mov      qword ptr [rip + 0x1b0d431], rax  ; @0x14268b2b0
+  0x140b7de7f: mov      rbx, qword ptr [rip + 0x1a9b39a]  ; @0x142619220
+  0x140b7de86: mov      rcx, qword ptr [rip + 0x1a9b39b]  ; @0x142619228
+  0x140b7de8d: mov      rdi, qword ptr [rip + 0x1a9b39c]  ; @0x142619230
+  0x140b7de94: mov      rdx, qword ptr [rip + 0x1b0d40d]  ; @0x14268b2a8
+  0x140b7de9b: mov      qword ptr [rsp + 0x268], rdx
+  0x140b7dea3: nop      
+  0x140b7dea4: movabs   rax, 0x703d89ab6f79207a
+  0x140b7deae: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7deb3: mov      qword ptr [rsp + 0x1f8], rax
+  0x140b7debb: mov      qword ptr [rsp + 0x180], rbx
+  0x140b7dec3: nop      
+  0x140b7dec4: mov      eax, 0x28
+  0x140b7dec9: lea      rbx, [rip + 0x134abe0]  ; @0x141ec8ab0
+  0x140b7ded0: mov      ecx, 1
+  0x140b7ded5: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7deda: cmp      dword ptr [rip + 0x1b5d7af], 0  ; @0x1426db690
+  0x140b7dee1: jne      0x140b7def5
+  0x140b7dee3: mov      rsi, qword ptr [rsp + 0x268]
+  0x140b7deeb: mov      r8, qword ptr [rsp + 0x1f8]
+  0x140b7def3: jmp      0x140b7df24
+  0x140b7def5: mov      rdx, qword ptr [rip + 0x1b0d3bc]  ; @0x14268b2b8
+  0x140b7defc: nop      dword ptr [rax]
+  0x140b7df00: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7df05: mov      rsi, qword ptr [rsp + 0x268]
+  0x140b7df0d: mov      qword ptr [r11], rsi
+  0x140b7df10: mov      r8, qword ptr [rsp + 0x1f8]
+  0x140b7df18: mov      qword ptr [r11 + 8], r8
+  0x140b7df1c: mov      qword ptr [r11 + 0x10], rax
+  0x140b7df20: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7df24: mov      qword ptr [rax + 0x18], rsi
+  0x140b7df28: mov      rdx, qword ptr [rsp + 0x180]
+  0x140b7df30: mov      qword ptr [rax + 8], rdx
+  0x140b7df34: mov      qword ptr [rax], r8
+  0x140b7df37: mov      qword ptr [rip + 0x1b0d37a], rax  ; @0x14268b2b8
+  0x140b7df3e: mov      rbx, qword ptr [rip + 0x1a9b33b]  ; @0x142619280
+  0x140b7df45: mov      rcx, qword ptr [rip + 0x1a9b33c]  ; @0x142619288
+  0x140b7df4c: mov      rdi, qword ptr [rip + 0x1a9b33d]  ; @0x142619290
+  0x140b7df53: mov      rdx, qword ptr [rip + 0x1b0d34e]  ; @0x14268b2a8
+  0x140b7df5a: mov      qword ptr [rsp + 0x260], rdx
+  0x140b7df62: nop      
+  0x140b7df63: movabs   rax, 0x703d89ab6f79207a
+  0x140b7df6d: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7df72: mov      qword ptr [rsp + 0x1f0], rax
+  0x140b7df7a: mov      qword ptr [rsp + 0x178], rbx
+  0x140b7df82: nop      
+  0x140b7df83: mov      eax, 0x28
+  0x140b7df88: lea      rbx, [rip + 0x134ab21]  ; @0x141ec8ab0
+  0x140b7df8f: mov      ecx, 1
+  0x140b7df94: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7df99: cmp      dword ptr [rip + 0x1b5d6f0], 0  ; @0x1426db690
+  0x140b7dfa0: jne      0x140b7dfb4
+  0x140b7dfa2: mov      rsi, qword ptr [rsp + 0x260]
+  0x140b7dfaa: mov      r8, qword ptr [rsp + 0x1f0]
+  0x140b7dfb2: jmp      0x140b7dfe4
+  0x140b7dfb4: mov      rdx, qword ptr [rip + 0x1b0d305]  ; @0x14268b2c0
+  0x140b7dfbb: nop      dword ptr [rax + rax]
+  0x140b7dfc0: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7dfc5: mov      rsi, qword ptr [rsp + 0x260]
+  0x140b7dfcd: mov      qword ptr [r11], rsi
+  0x140b7dfd0: mov      r8, qword ptr [rsp + 0x1f0]
+  0x140b7dfd8: mov      qword ptr [r11 + 8], r8
+  0x140b7dfdc: mov      qword ptr [r11 + 0x10], rax
+  0x140b7dfe0: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7dfe4: mov      qword ptr [rax + 0x18], rsi
+  0x140b7dfe8: mov      rdx, qword ptr [rsp + 0x178]
+  0x140b7dff0: mov      qword ptr [rax + 8], rdx
+  0x140b7dff4: mov      qword ptr [rax], r8
+  0x140b7dff7: mov      qword ptr [rip + 0x1b0d2c2], rax  ; @0x14268b2c0
+  0x140b7dffe: mov      rbx, qword ptr [rip + 0x1a9b1db]  ; @0x1426191e0
+  0x140b7e005: mov      rcx, qword ptr [rip + 0x1a9b1dc]  ; @0x1426191e8
+  0x140b7e00c: mov      rdi, qword ptr [rip + 0x1a9b1dd]  ; @0x1426191f0
+  0x140b7e013: mov      rdx, qword ptr [rip + 0x1b0d28e]  ; @0x14268b2a8
+  0x140b7e01a: mov      qword ptr [rsp + 0x258], rdx
+  0x140b7e022: nop      
+  0x140b7e023: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e02d: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e032: mov      qword ptr [rsp + 0x1e8], rax
+  0x140b7e03a: mov      qword ptr [rsp + 0x170], rbx
+  0x140b7e042: nop      
+  0x140b7e043: mov      eax, 0x28
+  0x140b7e048: lea      rbx, [rip + 0x134aa61]  ; @0x141ec8ab0
+  0x140b7e04f: mov      ecx, 1
+  0x140b7e054: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e059: cmp      dword ptr [rip + 0x1b5d630], 0  ; @0x1426db690
+  0x140b7e060: jne      0x140b7e074
+  0x140b7e062: mov      rdx, qword ptr [rsp + 0x258]
+  0x140b7e06a: mov      rbx, qword ptr [rsp + 0x1e8]
+  0x140b7e072: jmp      0x140b7e0a4
+  0x140b7e074: mov      rcx, qword ptr [rip + 0x1b0d24d]  ; @0x14268b2c8
+  0x140b7e07b: nop      dword ptr [rax + rax]
+  0x140b7e080: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7e085: mov      rdx, qword ptr [rsp + 0x258]
+  0x140b7e08d: mov      qword ptr [r11], rdx
+  0x140b7e090: mov      rbx, qword ptr [rsp + 0x1e8]
+  0x140b7e098: mov      qword ptr [r11 + 8], rbx
+  0x140b7e09c: mov      qword ptr [r11 + 0x10], rax
+  0x140b7e0a0: mov      qword ptr [r11 + 0x18], rcx
+  0x140b7e0a4: mov      qword ptr [rax + 0x18], rdx
+  0x140b7e0a8: mov      rcx, qword ptr [rsp + 0x170]
+  0x140b7e0b0: mov      qword ptr [rax + 8], rcx
+  0x140b7e0b4: mov      qword ptr [rax], rbx
+  0x140b7e0b7: mov      qword ptr [rip + 0x1b0d20a], rax  ; @0x14268b2c8
+  0x140b7e0be: nop      
+  0x140b7e0c0: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e0c5: cmp      dword ptr [rip + 0x1b5d5c4], 0  ; @0x1426db690
+  0x140b7e0cc: je       0x140b7e0e1
+  0x140b7e0ce: mov      rcx, qword ptr [rip + 0x1b0d1fb]  ; @0x14268b2d0
+  0x140b7e0d5: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e0da: mov      qword ptr [r11], rax
+  0x140b7e0dd: mov      qword ptr [r11 + 8], rcx
+  0x140b7e0e1: mov      qword ptr [rip + 0x1b0d1e8], rax  ; @0x14268b2d0
+  0x140b7e0e8: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e0ed: cmp      dword ptr [rip + 0x1b5d59c], 0  ; @0x1426db690
+  0x140b7e0f4: je       0x140b7e10c
+  0x140b7e0f6: mov      rcx, qword ptr [rip + 0x1b0d1db]  ; @0x14268b2d8
+  0x140b7e0fd: nop      dword ptr [rax]
+  0x140b7e100: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e105: mov      qword ptr [r11], rax
+  0x140b7e108: mov      qword ptr [r11 + 8], rcx
+  0x140b7e10c: mov      qword ptr [rip + 0x1b0d1c5], rax  ; @0x14268b2d8
+  0x140b7e113: nop      
+  0x140b7e114: lea      rax, [rip + 0x121dfe5]  ; @0x141d9c100
+  0x140b7e11b: nop      dword ptr [rax + rax]
+  0x140b7e120: call     0x140022260  ; -> runtime.newobject
+  0x140b7e125: movups   xmmword ptr [rax], xmm15
+  0x140b7e129: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7e12e: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7e133: movups   xmmword ptr [rax + 0x30], xmm15
+  0x140b7e138: movups   xmmword ptr [rax + 0x40], xmm15
+  0x140b7e13d: movups   xmmword ptr [rax + 0x48], xmm15
+  0x140b7e142: cmp      dword ptr [rip + 0x1b5d547], 0  ; @0x1426db690
+  0x140b7e149: je       0x140b7e156
+  0x140b7e14b: mov      rdx, qword ptr [rax]
+  0x140b7e14e: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7e153: mov      qword ptr [r11], rdx
+  0x140b7e156: mov      qword ptr [rsp + 0x2a0], rax
+  0x140b7e15e: lea      rdx, [rip + 0x13d3083]  ; @0x141f511e8
+  0x140b7e165: mov      qword ptr [rax], rdx
+  0x140b7e168: mov      eax, 0x18
+  0x140b7e16d: lea      rbx, [rip + 0x132104c]  ; @0x141e9f1c0
+  0x140b7e174: mov      ecx, 1
+  0x140b7e179: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7e17e: lea      rdx, [rip + 0x37fdb]  ; @0x140bb6160 'I;f'
+  0x140b7e185: mov      qword ptr [rax], rdx
+  0x140b7e188: cmp      dword ptr [rip + 0x1b5d501], 0  ; @0x1426db690
+  0x140b7e18f: jne      0x140b7e19b
+  0x140b7e191: mov      rsi, qword ptr [rsp + 0x2a0]
+  0x140b7e199: jmp      0x140b7e1ba
+  0x140b7e19b: mov      rdx, qword ptr [rip + 0x1b0d13e]  ; @0x14268b2e0
+  0x140b7e1a2: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7e1a7: mov      rsi, qword ptr [rsp + 0x2a0]
+  0x140b7e1af: mov      qword ptr [r11], rsi
+  0x140b7e1b2: mov      qword ptr [r11 + 8], rax
+  0x140b7e1b6: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7e1ba: mov      qword ptr [rax + 8], rsi
+  0x140b7e1be: lea      rdx, [rip + 0x6c641b]  ; @0x1412445e0
+  0x140b7e1c5: mov      qword ptr [rax + 0x10], rdx
+  0x140b7e1c9: mov      qword ptr [rip + 0x1b0d110], rax  ; @0x14268b2e0
+  0x140b7e1d0: nop      
+  0x140b7e1d1: mov      eax, 0x40
+  0x140b7e1d6: lea      rbx, [rip + 0x121dfeb]  ; @0x141d9c1c8
+  0x140b7e1dd: mov      ecx, 1
+  0x140b7e1e2: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140b7e1e7: movups   xmmword ptr [rax], xmm15
+  0x140b7e1eb: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7e1f0: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7e1f5: movups   xmmword ptr [rax + 0x30], xmm15
+  0x140b7e1fa: cmp      dword ptr [rip + 0x1b5d48f], 0  ; @0x1426db690
+  0x140b7e201: je       0x140b7e20e
+  0x140b7e203: mov      rdx, qword ptr [rax]
+  0x140b7e206: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b7e20b: mov      qword ptr [r11], rdx
+  0x140b7e20e: mov      qword ptr [rsp + 0x298], rax
+  0x140b7e216: lea      rdx, [rip + 0x13d2feb]  ; @0x141f51208
+  0x140b7e21d: mov      qword ptr [rax], rdx
+  0x140b7e220: mov      eax, 0x18
+  0x140b7e225: lea      rbx, [rip + 0x132102c]  ; @0x141e9f258
+  0x140b7e22c: mov      ecx, 1
+  0x140b7e231: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b7e236: lea      rdx, [rip + 0x37d63]  ; @0x140bb5fa0 'I;f'
+  0x140b7e23d: mov      qword ptr [rax], rdx
+  0x140b7e240: cmp      dword ptr [rip + 0x1b5d449], 0  ; @0x1426db690
+  0x140b7e247: jne      0x140b7e253
+  0x140b7e249: mov      rdx, qword ptr [rsp + 0x298]
+  0x140b7e251: jmp      0x140b7e272
+  0x140b7e253: mov      rcx, qword ptr [rip + 0x1b0d08e]  ; @0x14268b2e8
+  0x140b7e25a: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7e25f: mov      rdx, qword ptr [rsp + 0x298]
+  0x140b7e267: mov      qword ptr [r11], rdx
+  0x140b7e26a: mov      qword ptr [r11 + 8], rax
+  0x140b7e26e: mov      qword ptr [r11 + 0x10], rcx
+  0x140b7e272: mov      qword ptr [rax + 8], rdx
+  0x140b7e276: lea      rcx, [rip + 0x6c6383]  ; @0x141244600
+  0x140b7e27d: mov      qword ptr [rax + 0x10], rcx
+  0x140b7e281: mov      qword ptr [rip + 0x1b0d060], rax  ; @0x14268b2e8
+  0x140b7e288: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e28d: cmp      dword ptr [rip + 0x1b5d3fc], 0  ; @0x1426db690
+  0x140b7e294: je       0x140b7e2ac
+  0x140b7e296: mov      rcx, qword ptr [rip + 0x1b0d063]  ; @0x14268b300
+  0x140b7e29d: nop      dword ptr [rax]
+  0x140b7e2a0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e2a5: mov      qword ptr [r11], rax
+  0x140b7e2a8: mov      qword ptr [r11 + 8], rcx
+  0x140b7e2ac: mov      qword ptr [rip + 0x1b0d04d], rax  ; @0x14268b300
+  0x140b7e2b3: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e2b8: cmp      dword ptr [rip + 0x1b5d3d1], 0  ; @0x1426db690
+  0x140b7e2bf: nop      
+  0x140b7e2c0: je       0x140b7e2d5
+  0x140b7e2c2: mov      rcx, qword ptr [rip + 0x1b0d03f]  ; @0x14268b308
+  0x140b7e2c9: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e2ce: mov      qword ptr [r11], rax
+  0x140b7e2d1: mov      qword ptr [r11 + 8], rcx
+  0x140b7e2d5: mov      qword ptr [rip + 0x1b0d02c], rax  ; @0x14268b308
+  0x140b7e2dc: nop      dword ptr [rax]
+  0x140b7e2e0: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e2e5: cmp      dword ptr [rip + 0x1b5d3a4], 0  ; @0x1426db690
+  0x140b7e2ec: je       0x140b7e301
+  0x140b7e2ee: mov      rcx, qword ptr [rip + 0x1b0d02b]  ; @0x14268b320
+  0x140b7e2f5: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e2fa: mov      qword ptr [r11], rax
+  0x140b7e2fd: mov      qword ptr [r11 + 8], rcx
+  0x140b7e301: mov      qword ptr [rip + 0x1b0d018], rax  ; @0x14268b320
+  0x140b7e308: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e30d: cmp      dword ptr [rip + 0x1b5d37c], 0  ; @0x1426db690
+  0x140b7e314: je       0x140b7e32c
+  0x140b7e316: mov      rcx, qword ptr [rip + 0x1b0d00b]  ; @0x14268b328
+  0x140b7e31d: nop      dword ptr [rax]
+  0x140b7e320: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e325: mov      qword ptr [r11], rax
+  0x140b7e328: mov      qword ptr [r11 + 8], rcx
+  0x140b7e32c: mov      qword ptr [rip + 0x1b0cff5], rax  ; @0x14268b328
+  0x140b7e333: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e338: cmp      dword ptr [rip + 0x1b5d351], 0  ; @0x1426db690
+  0x140b7e33f: nop      
+  0x140b7e340: je       0x140b7e355
+  0x140b7e342: mov      rcx, qword ptr [rip + 0x1b0cfe7]  ; @0x14268b330
+  0x140b7e349: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e34e: mov      qword ptr [r11], rax
+  0x140b7e351: mov      qword ptr [r11 + 8], rcx
+  0x140b7e355: mov      qword ptr [rip + 0x1b0cfd4], rax  ; @0x14268b330
+  0x140b7e35c: nop      dword ptr [rax]
+  0x140b7e360: call     0x140085500  ; -> runtime.makemap_small
+  0x140b7e365: cmp      dword ptr [rip + 0x1b5d324], 0  ; @0x1426db690
+  0x140b7e36c: je       0x140b7e381
+  0x140b7e36e: mov      rdx, qword ptr [rip + 0x1b0cfc3]  ; @0x14268b338
+  0x140b7e375: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e37a: mov      qword ptr [r11], rax
+  0x140b7e37d: mov      qword ptr [r11 + 8], rdx
+  0x140b7e381: mov      qword ptr [rip + 0x1b0cfb0], rax  ; @0x14268b338
+  0x140b7e388: mov      rbx, qword ptr [rip + 0x1a98cd1]  ; @0x142617060
+  0x140b7e38f: mov      rcx, qword ptr [rip + 0x1a98cd2]  ; @0x142617068
+  0x140b7e396: mov      rdi, qword ptr [rip + 0x1a98cd3]  ; @0x142617070
+  0x140b7e39d: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e3a7: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e3ac: mov      qword ptr [rip + 0x1b0fa45], rbx  ; @0x14268ddf8
+  0x140b7e3b3: cmp      dword ptr [rip + 0x1b5d2d6], 0  ; @0x1426db690
+  0x140b7e3ba: je       0x140b7e3cf
+  0x140b7e3bc: mov      rdx, qword ptr [rip + 0x1b0fa2d]  ; @0x14268ddf0
+  0x140b7e3c3: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e3c8: mov      qword ptr [r11], rax
+  0x140b7e3cb: mov      qword ptr [r11 + 8], rdx
+  0x140b7e3cf: mov      qword ptr [rip + 0x1b0fa1a], rax  ; @0x14268ddf0
+  0x140b7e3d6: mov      rbx, qword ptr [rip + 0x1a98cc3]  ; @0x1426170a0
+  0x140b7e3dd: mov      rcx, qword ptr [rip + 0x1a98cc4]  ; @0x1426170a8
+  0x140b7e3e4: mov      rdi, qword ptr [rip + 0x1a98cc5]  ; @0x1426170b0
+  0x140b7e3eb: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e3f5: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e3fa: mov      qword ptr [rip + 0x1b0fa07], rbx  ; @0x14268de08
+  0x140b7e401: cmp      dword ptr [rip + 0x1b5d288], 0  ; @0x1426db690
+  0x140b7e408: je       0x140b7e41d
+  0x140b7e40a: mov      rdx, qword ptr [rip + 0x1b0f9ef]  ; @0x14268de00
+  0x140b7e411: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e416: mov      qword ptr [r11], rax
+  0x140b7e419: mov      qword ptr [r11 + 8], rdx
+  0x140b7e41d: mov      qword ptr [rip + 0x1b0f9dc], rax  ; @0x14268de00
+  0x140b7e424: mov      rbx, qword ptr [rip + 0x1a9aef5]  ; @0x142619320
+  0x140b7e42b: mov      rcx, qword ptr [rip + 0x1a9aef6]  ; @0x142619328
+  0x140b7e432: mov      rdi, qword ptr [rip + 0x1a9aef7]  ; @0x142619330
+  0x140b7e439: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e443: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e448: mov      qword ptr [rip + 0x1b0f9c9], rbx  ; @0x14268de18
+  0x140b7e44f: cmp      dword ptr [rip + 0x1b5d23a], 0  ; @0x1426db690
+  0x140b7e456: je       0x140b7e46c
+  0x140b7e458: mov      rdx, qword ptr [rip + 0x1b0f9b1]  ; @0x14268de10
+  0x140b7e45f: nop      
+  0x140b7e460: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e465: mov      qword ptr [r11], rax
+  0x140b7e468: mov      qword ptr [r11 + 8], rdx
+  0x140b7e46c: mov      qword ptr [rip + 0x1b0f99d], rax  ; @0x14268de10
+  0x140b7e473: mov      rbx, qword ptr [rip + 0x1a9aec6]  ; @0x142619340
+  0x140b7e47a: mov      rcx, qword ptr [rip + 0x1a9aec7]  ; @0x142619348
+  0x140b7e481: mov      rdi, qword ptr [rip + 0x1a9aec8]  ; @0x142619350
+  0x140b7e488: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e492: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e497: mov      qword ptr [rip + 0x1b0f98a], rbx  ; @0x14268de28
+  0x140b7e49e: cmp      dword ptr [rip + 0x1b5d1eb], 0  ; @0x1426db690
+  0x140b7e4a5: je       0x140b7e4ba
+  0x140b7e4a7: mov      rdx, qword ptr [rip + 0x1b0f972]  ; @0x14268de20
+  0x140b7e4ae: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e4b3: mov      qword ptr [r11], rax
+  0x140b7e4b6: mov      qword ptr [r11 + 8], rdx
+  0x140b7e4ba: mov      qword ptr [rip + 0x1b0f95f], rax  ; @0x14268de20
+  0x140b7e4c1: mov      rbx, qword ptr [rip + 0x1a9ae98]  ; @0x142619360
+  0x140b7e4c8: mov      rcx, qword ptr [rip + 0x1a9ae99]  ; @0x142619368
+  0x140b7e4cf: mov      rdi, qword ptr [rip + 0x1a9ae9a]  ; @0x142619370
+  0x140b7e4d6: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e4e0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e4e5: mov      qword ptr [rip + 0x1b0f94c], rbx  ; @0x14268de38
+  0x140b7e4ec: cmp      dword ptr [rip + 0x1b5d19d], 0  ; @0x1426db690
+  0x140b7e4f3: je       0x140b7e50c
+  0x140b7e4f5: mov      rdx, qword ptr [rip + 0x1b0f934]  ; @0x14268de30
+  0x140b7e4fc: nop      dword ptr [rax]
+  0x140b7e500: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e505: mov      qword ptr [r11], rax
+  0x140b7e508: mov      qword ptr [r11 + 8], rdx
+  0x140b7e50c: mov      qword ptr [rip + 0x1b0f91d], rax  ; @0x14268de30
+  0x140b7e513: mov      rbx, qword ptr [rip + 0x1a9ae66]  ; @0x142619380
+  0x140b7e51a: mov      rcx, qword ptr [rip + 0x1a9ae67]  ; @0x142619388
+  0x140b7e521: mov      rdi, qword ptr [rip + 0x1a9ae68]  ; @0x142619390
+  0x140b7e528: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e532: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e537: mov      qword ptr [rip + 0x1b0f90a], rbx  ; @0x14268de48
+  0x140b7e53e: cmp      dword ptr [rip + 0x1b5d14b], 0  ; @0x1426db690
+  0x140b7e545: je       0x140b7e55a
+  0x140b7e547: mov      rdx, qword ptr [rip + 0x1b0f8f2]  ; @0x14268de40
+  0x140b7e54e: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e553: mov      qword ptr [r11], rax
+  0x140b7e556: mov      qword ptr [r11 + 8], rdx
+  0x140b7e55a: mov      qword ptr [rip + 0x1b0f8df], rax  ; @0x14268de40
+  0x140b7e561: mov      rbx, qword ptr [rip + 0x1a9ae38]  ; @0x1426193a0
+  0x140b7e568: mov      rcx, qword ptr [rip + 0x1a9ae39]  ; @0x1426193a8
+  0x140b7e56f: mov      rdi, qword ptr [rip + 0x1a9ae3a]  ; @0x1426193b0
+  0x140b7e576: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e580: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e585: mov      qword ptr [rip + 0x1b0f8cc], rbx  ; @0x14268de58
+  0x140b7e58c: cmp      dword ptr [rip + 0x1b5d0fd], 0  ; @0x1426db690
+  0x140b7e593: je       0x140b7e5ac
+  0x140b7e595: mov      rdx, qword ptr [rip + 0x1b0f8b4]  ; @0x14268de50
+  0x140b7e59c: nop      dword ptr [rax]
+  0x140b7e5a0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e5a5: mov      qword ptr [r11], rax
+  0x140b7e5a8: mov      qword ptr [r11 + 8], rdx
+  0x140b7e5ac: mov      qword ptr [rip + 0x1b0f89d], rax  ; @0x14268de50
+  0x140b7e5b3: mov      rbx, qword ptr [rip + 0x1a9ae06]  ; @0x1426193c0
+  0x140b7e5ba: mov      rcx, qword ptr [rip + 0x1a9ae07]  ; @0x1426193c8
+  0x140b7e5c1: mov      rdi, qword ptr [rip + 0x1a9ae08]  ; @0x1426193d0
+  0x140b7e5c8: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e5d2: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e5d7: mov      qword ptr [rip + 0x1b0f88a], rbx  ; @0x14268de68
+  0x140b7e5de: cmp      dword ptr [rip + 0x1b5d0ab], 0  ; @0x1426db690
+  0x140b7e5e5: je       0x140b7e5fa
+  0x140b7e5e7: mov      rdx, qword ptr [rip + 0x1b0f872]  ; @0x14268de60
+  0x140b7e5ee: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e5f3: mov      qword ptr [r11], rax
+  0x140b7e5f6: mov      qword ptr [r11 + 8], rdx
+  0x140b7e5fa: mov      qword ptr [rip + 0x1b0f85f], rax  ; @0x14268de60
+  0x140b7e601: mov      rbx, qword ptr [rip + 0x1a9add8]  ; @0x1426193e0
+  0x140b7e608: mov      rcx, qword ptr [rip + 0x1a9add9]  ; @0x1426193e8
+  0x140b7e60f: mov      rdi, qword ptr [rip + 0x1a9adda]  ; @0x1426193f0
+  0x140b7e616: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e620: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e625: mov      qword ptr [rip + 0x1b0f84c], rbx  ; @0x14268de78
+  0x140b7e62c: cmp      dword ptr [rip + 0x1b5d05d], 0  ; @0x1426db690
+  0x140b7e633: je       0x140b7e64c
+  0x140b7e635: mov      rdx, qword ptr [rip + 0x1b0f834]  ; @0x14268de70
+  0x140b7e63c: nop      dword ptr [rax]
+  0x140b7e640: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e645: mov      qword ptr [r11], rax
+  0x140b7e648: mov      qword ptr [r11 + 8], rdx
+  0x140b7e64c: mov      qword ptr [rip + 0x1b0f81d], rax  ; @0x14268de70
+  0x140b7e653: mov      rbx, qword ptr [rip + 0x1a9ada6]  ; @0x142619400
+  0x140b7e65a: mov      rcx, qword ptr [rip + 0x1a9ada7]  ; @0x142619408
+  0x140b7e661: mov      rdi, qword ptr [rip + 0x1a9ada8]  ; @0x142619410
+  0x140b7e668: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e672: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e677: mov      qword ptr [rip + 0x1b0f80a], rbx  ; @0x14268de88
+  0x140b7e67e: cmp      dword ptr [rip + 0x1b5d00b], 0  ; @0x1426db690
+  0x140b7e685: je       0x140b7e69a
+  0x140b7e687: mov      rdx, qword ptr [rip + 0x1b0f7f2]  ; @0x14268de80
+  0x140b7e68e: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b7e693: mov      qword ptr [r11], rax
+  0x140b7e696: mov      qword ptr [r11 + 8], rdx
+  0x140b7e69a: mov      qword ptr [rip + 0x1b0f7df], rax  ; @0x14268de80
+  0x140b7e6a1: mov      rbx, qword ptr [rip + 0x1a9a938]  ; @0x142618fe0
+  0x140b7e6a8: mov      rcx, qword ptr [rip + 0x1a9a939]  ; @0x142618fe8
+  0x140b7e6af: mov      rdi, qword ptr [rip + 0x1a9a93a]  ; @0x142618ff0
+  0x140b7e6b6: nop      
+  0x140b7e6b7: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e6c1: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e6c6: mov      qword ptr [rsp + 0x168], rbx
+  0x140b7e6ce: mov      qword ptr [rsp + 0x1e0], rax
+  0x140b7e6d6: nop      
+  0x140b7e6d7: mov      eax, 0x28
+  0x140b7e6dc: lea      rbx, [rip + 0x134a48d]  ; @0x141ec8b70
+  0x140b7e6e3: mov      ecx, 1
+  0x140b7e6e8: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e6ed: mov      rdx, qword ptr [rsp + 0x168]
+  0x140b7e6f5: mov      qword ptr [rax + 8], rdx
+  0x140b7e6f9: cmp      dword ptr [rip + 0x1b5cf90], 0  ; @0x1426db690
+  0x140b7e700: jne      0x140b7e70c
+  0x140b7e702: mov      rsi, qword ptr [rsp + 0x1e0]
+  0x140b7e70a: jmp      0x140b7e72b
+  0x140b7e70c: mov      rdx, qword ptr [rip + 0x1b0cc2d]  ; @0x14268b340
+  0x140b7e713: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7e718: mov      rsi, qword ptr [rsp + 0x1e0]
+  0x140b7e720: mov      qword ptr [r11], rsi
+  0x140b7e723: mov      qword ptr [r11 + 8], rax
+  0x140b7e727: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7e72b: mov      qword ptr [rax], rsi
+  0x140b7e72e: mov      byte ptr [rax + 0x10], 1
+  0x140b7e732: mov      qword ptr [rip + 0x1b0cc07], rax  ; @0x14268b340
+  0x140b7e739: mov      rbx, qword ptr [rip + 0x1a9a8e0]  ; @0x142619020
+  0x140b7e740: mov      rcx, qword ptr [rip + 0x1a9a8e1]  ; @0x142619028
+  0x140b7e747: mov      rdi, qword ptr [rip + 0x1a9a8e2]  ; @0x142619030
+  0x140b7e74e: nop      
+  0x140b7e74f: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e759: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e75e: mov      qword ptr [rsp + 0x160], rbx
+  0x140b7e766: mov      qword ptr [rsp + 0x1d8], rax
+  0x140b7e76e: nop      
+  0x140b7e76f: mov      eax, 0x28
+  0x140b7e774: lea      rbx, [rip + 0x134a3f5]  ; @0x141ec8b70
+  0x140b7e77b: mov      ecx, 1
+  0x140b7e780: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e785: mov      rdx, qword ptr [rsp + 0x160]
+  0x140b7e78d: mov      qword ptr [rax + 8], rdx
+  0x140b7e791: cmp      dword ptr [rip + 0x1b5cef8], 0  ; @0x1426db690
+  0x140b7e798: jne      0x140b7e7a4
+  0x140b7e79a: mov      rsi, qword ptr [rsp + 0x1d8]
+  0x140b7e7a2: jmp      0x140b7e7c3
+  0x140b7e7a4: mov      rdx, qword ptr [rip + 0x1b0cb9d]  ; @0x14268b348
+  0x140b7e7ab: call     0x14008e6c0  ; -> runtime.gcWriteBarrier3
+  0x140b7e7b0: mov      rsi, qword ptr [rsp + 0x1d8]
+  0x140b7e7b8: mov      qword ptr [r11], rsi
+  0x140b7e7bb: mov      qword ptr [r11 + 8], rax
+  0x140b7e7bf: mov      qword ptr [r11 + 0x10], rdx
+  0x140b7e7c3: mov      qword ptr [rax], rsi
+  0x140b7e7c6: mov      byte ptr [rax + 0x10], 1
+  0x140b7e7ca: mov      qword ptr [rip + 0x1b0cb77], rax  ; @0x14268b348
+  0x140b7e7d1: mov      rbx, qword ptr [rip + 0x1a9a9e8]  ; @0x1426191c0
+  0x140b7e7d8: mov      rcx, qword ptr [rip + 0x1a9a9e9]  ; @0x1426191c8
+  0x140b7e7df: mov      rdi, qword ptr [rip + 0x1a9a9ea]  ; @0x1426191d0
+  0x140b7e7e6: mov      rdx, qword ptr [rip + 0x1b0cb53]  ; @0x14268b340
+  0x140b7e7ed: mov      qword ptr [rsp + 0x250], rdx
+  0x140b7e7f5: nop      
+  0x140b7e7f6: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e800: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e805: mov      qword ptr [rsp + 0x1d0], rax
+  0x140b7e80d: mov      qword ptr [rsp + 0x158], rbx
+  0x140b7e815: nop      
+  0x140b7e816: mov      eax, 0x28
+  0x140b7e81b: lea      rbx, [rip + 0x134a28e]  ; @0x141ec8ab0
+  0x140b7e822: mov      ecx, 1
+  0x140b7e827: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e82c: cmp      dword ptr [rip + 0x1b5ce5d], 0  ; @0x1426db690
+  0x140b7e833: jne      0x140b7e847
+  0x140b7e835: mov      rsi, qword ptr [rsp + 0x250]
+  0x140b7e83d: mov      r8, qword ptr [rsp + 0x1d0]
+  0x140b7e845: jmp      0x140b7e872
+  0x140b7e847: mov      rdx, qword ptr [rip + 0x1b0cb02]  ; @0x14268b350
+  0x140b7e84e: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7e853: mov      rsi, qword ptr [rsp + 0x250]
+  0x140b7e85b: mov      qword ptr [r11], rsi
+  0x140b7e85e: mov      r8, qword ptr [rsp + 0x1d0]
+  0x140b7e866: mov      qword ptr [r11 + 8], r8
+  0x140b7e86a: mov      qword ptr [r11 + 0x10], rax
+  0x140b7e86e: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7e872: mov      qword ptr [rax + 0x18], rsi
+  0x140b7e876: mov      rdx, qword ptr [rsp + 0x158]
+  0x140b7e87e: mov      qword ptr [rax + 8], rdx
+  0x140b7e882: mov      qword ptr [rax], r8
+  0x140b7e885: mov      qword ptr [rip + 0x1b0cac4], rax  ; @0x14268b350
+  0x140b7e88c: mov      rbx, qword ptr [rip + 0x1a9ab8d]  ; @0x142619420
+  0x140b7e893: mov      rcx, qword ptr [rip + 0x1a9ab8e]  ; @0x142619428
+  0x140b7e89a: mov      rdi, qword ptr [rip + 0x1a9ab8f]  ; @0x142619430
+  0x140b7e8a1: mov      rdx, qword ptr [rip + 0x1b0caa0]  ; @0x14268b348
+  0x140b7e8a8: mov      qword ptr [rsp + 0x270], rdx
+  0x140b7e8b0: nop      
+  0x140b7e8b1: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e8bb: nop      dword ptr [rax + rax]
+  0x140b7e8c0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e8c5: mov      qword ptr [rsp + 0x1c8], rax
+  0x140b7e8cd: mov      qword ptr [rsp + 0x150], rbx
+  0x140b7e8d5: nop      
+  0x140b7e8d6: mov      eax, 0x28
+  0x140b7e8db: lea      rbx, [rip + 0x134a1ce]  ; @0x141ec8ab0
+  0x140b7e8e2: mov      ecx, 1
+  0x140b7e8e7: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e8ec: cmp      dword ptr [rip + 0x1b5cd9d], 0  ; @0x1426db690
+  0x140b7e8f3: jne      0x140b7e907
+  0x140b7e8f5: mov      rsi, qword ptr [rsp + 0x270]
+  0x140b7e8fd: mov      r8, qword ptr [rsp + 0x1c8]
+  0x140b7e905: jmp      0x140b7e932
+  0x140b7e907: mov      rdx, qword ptr [rip + 0x1b0ca4a]  ; @0x14268b358
+  0x140b7e90e: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7e913: mov      rsi, qword ptr [rsp + 0x270]
+  0x140b7e91b: mov      qword ptr [r11], rsi
+  0x140b7e91e: mov      r8, qword ptr [rsp + 0x1c8]
+  0x140b7e926: mov      qword ptr [r11 + 8], r8
+  0x140b7e92a: mov      qword ptr [r11 + 0x10], rax
+  0x140b7e92e: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7e932: mov      qword ptr [rax + 0x18], rsi
+  0x140b7e936: mov      rdx, qword ptr [rsp + 0x150]
+  0x140b7e93e: mov      qword ptr [rax + 8], rdx
+  0x140b7e942: mov      qword ptr [rax], r8
+  0x140b7e945: mov      qword ptr [rip + 0x1b0ca0c], rax  ; @0x14268b358
+  0x140b7e94c: mov      rbx, qword ptr [rip + 0x1a9aaed]  ; @0x142619440
+  0x140b7e953: mov      rcx, qword ptr [rip + 0x1a9aaee]  ; @0x142619448
+  0x140b7e95a: mov      rdi, qword ptr [rip + 0x1a9aaef]  ; @0x142619450
+  0x140b7e961: mov      rdx, qword ptr [rip + 0x1b0c9e0]  ; @0x14268b348
+  0x140b7e968: mov      qword ptr [rsp + 0x248], rdx
+  0x140b7e970: nop      
+  0x140b7e971: movabs   rax, 0x703d89ab6f79207a
+  0x140b7e97b: nop      dword ptr [rax + rax]
+  0x140b7e980: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b7e985: mov      qword ptr [rsp + 0x1c0], rax
+  0x140b7e98d: mov      qword ptr [rsp + 0x148], rbx
+  0x140b7e995: nop      
+  0x140b7e996: mov      eax, 0x28
+  0x140b7e99b: lea      rbx, [rip + 0x134a10e]  ; @0x141ec8ab0
+  0x140b7e9a2: mov      ecx, 1
+  0x140b7e9a7: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b7e9ac: cmp      dword ptr [rip + 0x1b5ccdd], 0  ; @0x1426db690
+  0x140b7e9b3: jne      0x140b7e9c7
+  0x140b7e9b5: mov      rsi, qword ptr [rsp + 0x248]
+  0x140b7e9bd: mov      rdi, qword ptr [rsp + 0x1c0]
+  0x140b7e9c5: jmp      0x140b7e9f2
+  0x140b7e9c7: mov      rdx, qword ptr [rip + 0x1b0c992]  ; @0x14268b360
+  0x140b7e9ce: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b7e9d3: mov      rsi, qword ptr [rsp + 0x248]
+  0x140b7e9db: mov      qword ptr [r11], rsi
+  0x140b7e9de: mov      rdi, qword ptr [rsp + 0x1c0]
+  0x140b7e9e6: mov      qword ptr [r11 + 8], rdi
+  0x140b7e9ea: mov      qword ptr [r11 + 0x10], rax
+  0x140b7e9ee: mov      qword ptr [r11 + 0x18], rdx
+  0x140b7e9f2: mov      qword ptr [rax + 0x18], rsi
+  0x140b7e9f6: mov      rdx, qword ptr [rsp + 0x148]
+  0x140b7e9fe: mov      qword ptr [rax + 8], rdx
+  0x140b7ea02: mov      qword ptr [rax], rdi
+  0x140b7ea05: mov      qword ptr [rip + 0x1b0c954], rax  ; @0x14268b360
+  0x140b7ea0c: mov      dword ptr [rsp + 0x24], 0
+  0x140b7ea14: mov      dword ptr [rsp + 0x20], 0
+  0x140b7ea1c: mov      dword ptr [rsp + 0x28], 0
+  0x140b7ea24: lea      rax, [rsp + 0x24]
+  0x140b7ea29: lea      rbx, [rsp + 0x20]
+  0x140b7ea2e: lea      rcx, [rsp + 0x28]
+  0x140b7ea33: call     0x1403af760  ; -> golang.org/x/sys/windows.rtlGetNtVersionNumbers
+  0x140b7ea38: movzx    edx, word ptr [rsp + 0x28]
+  0x140b7ea3d: mov      dword ptr [rsp + 0x28], edx
+  0x140b7ea41: mov      esi, dword ptr [rsp + 0x24]
+  0x140b7ea45: mov      edi, dword ptr [rsp + 0x20]
+  0x140b7ea49: mov      dword ptr [rip + 0x1b5beb1], esi  ; @0x1426da900
+  0x140b7ea4f: mov      dword ptr [rip + 0x1b5beaf], edi  ; @0x1426da904
+  0x140b7ea55: mov      dword ptr [rip + 0x1b5bead], edx  ; @0x1426da908
+  0x140b7ea5b: lea      rax, [rsp + 0x2c]
+  0x140b7ea60: mov      edx, 4
+  0x140b7ea65: movups   xmmword ptr [rax], xmm15
+  0x140b7ea69: movups   xmmword ptr [rax + 0x10], xmm15
+  0x140b7ea6e: movups   xmmword ptr [rax + 0x20], xmm15
+  0x140b7ea73: movups   xmmword ptr [rax + 0x30], xmm15
+  0x140b7ea78: add      rax, 0x40
+  0x140b7ea7c: nop      dword ptr [rax]
+  0x140b7ea80: dec      edx
+  0x140b7ea82: jne      0x140b7ea65
+  0x140b7ea84: movups   xmmword ptr [rax], xmm15
+  0x140b7ea88: movups   xmmword ptr [rax + 0xc], xmm15
+  0x140b7ea8d: mov      dword ptr [rsp + 0x2c], 0x11c
+  0x140b7ea95: lea      rax, [rsp + 0x2c]
+  0x140b7ea9a: call     0x1403af800  ; -> golang.org/x/sys/windows.rtlGetVersion
+  0x140b7ea9f: movzx    edx, word ptr [rsp + 0x140]
+  0x140b7eaa7: mov      word ptr [rip + 0x1b5bda6], dx  ; @0x1426da854
+  0x140b7eaae: call     0x140bb5e40  ; -> sBSMz1Sgq_aR.cVgu4BV2
+  0x140b7eab3: mov      dword ptr [rip + 0x1b5be53], eax  ; @0x1426da90c
+  0x140b7eab9: xor      eax, eax
+  0x140b7eabb: nop      dword ptr [rax + rax]
+  0x140b7eac0: call     0x140ba33c0  ; -> sBSMz1Sgq_aR.pkLCryCj
+  0x140b7eac5: mov      dword ptr [rip + 0x1b5c0b5], eax  ; @0x1426dab80
+  0x140b7eacb: mov      dword ptr [rip + 0x1b5c0b3], ebx  ; @0x1426dab84
+  0x140b7ead1: mov      eax, 1
+  0x140b7ead6: call     0x140ba33c0  ; -> sBSMz1Sgq_aR.pkLCryCj
+  0x140b7eadb: mov      dword ptr [rip + 0x1b5c0a7], eax  ; @0x1426dab88
+  0x140b7eae1: mov      dword ptr [rip + 0x1b5c0a5], ebx  ; @0x1426dab8c
+  0x140b7eae7: add      rsp, 0x2e0
+  0x140b7eaee: pop      rbp
+  0x140b7eaef: ret      
+  0x140b7eaf0: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b7eaf5: jmp      0x140b7cee0  ; -> sBSMz1Sgq_aR.init
+  0x140b7eafa: int3     
+  0x140b7eafb: int3     
+  0x140b7eafc: int3     
+  0x140b7eafd: int3     
+  0x140b7eafe: int3     
+  0x140b7eaff: int3     

@@ -1,0 +1,13 @@
+t=+0.00s memloop start: duration=5s interval=400ms procs=explorer.exe,notepad.exe patterns=['H\x83ì(H\x8d\r', 'Octarine: Additional data']
+t=+0.00s note: MEM_IMAGE regions skipped; PE headers reported by address; exec regions reported when they appear; other pattern hits reported only when new after the first complete pass
+t=+0.01s pid=5252 explorer.exe started
+t=+0.01s pid=19164 Notepad.exe started
+t=+0.01s pid=1516 Notepad.exe started
+t=+0.23s pid=19164 Notepad.exe exited
+t=+1.27s pid=19164 Notepad.exe: OpenProcess failed, error 87 (run elevated)
+t=+2.17s note: pass took 2.17s, longer than the interval
+t=+3.99s note: pass took 1.82s, longer than the interval
+t=+5.92s note: pass took 1.92s, longer than the interval
+t=+5.92s summary pid=5252 explorer.exe: exec regions=11 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+5.92s summary pid=1516 Notepad.exe: exec regions=1 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+5.92s memloop done

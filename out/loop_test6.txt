@@ -1,0 +1,18 @@
+t=+0.00s memloop start: duration=13s interval=500ms procs=explorer.exe patterns=['H\x83ì(']
+t=+0.00s note: MEM_IMAGE regions skipped; PE headers reported by address; exec regions reported when they appear; other pattern hits reported only when new after the first complete pass
+t=+0.01s pid=5252 explorer.exe started
+t=+1.04s note: pass took 1.03s, longer than the interval
+t=+2.06s note: pass took 1.02s, longer than the interval
+t=+3.08s note: pass took 1.02s, longer than the interval
+t=+4.10s note: pass took 1.03s, longer than the interval
+t=+5.12s note: pass took 1.02s, longer than the interval
+t=+6.14s note: pass took 1.02s, longer than the interval
+t=+7.16s note: pass took 1.02s, longer than the interval
+t=+8.18s note: pass took 1.02s, longer than the interval
+t=+9.23s note: pass took 1.05s, longer than the interval
+t=+10.38s note: pass took 1.16s, longer than the interval
+t=+11.63s note: pass took 1.24s, longer than the interval
+t=+12.73s note: pass took 1.10s, longer than the interval
+t=+13.80s note: pass took 1.07s, longer than the interval
+t=+13.80s summary pid=5252 explorer.exe: exec regions=11 PE headers=0 hits(exec/new)=[0, 0] tracked allocations=0
+t=+13.80s memloop done

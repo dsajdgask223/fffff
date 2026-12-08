@@ -1,0 +1,19 @@
+0x14023bff4  lea rdx  -> 'chacha20: wrong key size'                          in vendor/golang.org/x/crypto/chacha20.newUnauthenticatedCipher @0x14023be00
+0x1403a38fe  lea rdi  -> 'tls pinning failed'                                in DIv9YYLLP3.n35MFb.func1 @0x1403a3800
+0x1403a395d  lea rax  -> 'tls pinning failed'                                in DIv9YYLLP3.n35MFb.func1 @0x1403a3800
+0x1403a399e  lea rdx  -> 'tls pinning failed'                                in DIv9YYLLP3.n35MFb.func1 @0x1403a3800
+0x1404648d2  lea r10  -> 'device-mark-v1'                                    in v0Bj7T7McT7f.W4lYZOkHZ7O6 @0x140464800
+0x140464935  lea r10  -> 'code-attest-v1'                                    in v0Bj7T7McT7f.W4lYZOkHZ7O6 @0x140464800
+0x1405086d4  lea rax  -> 'bypass: not started'                               in v0Bj7T7McT7f.kVIXqObS @0x140507bc0
+0x1408d3a74  lea rdx  -> 'chacha20: wrong key size'                          in golang.org/x/crypto/chacha20.newUnauthenticatedCipher @0x1408d3880
+0x140a18f49  lea rdx  -> 'developer mode: read'                              in NcIhvGaVira.a1FTaxv @0x140a18e20
+0x140af2417  lea rax  -> 'devmode.off'                                       in D8MY8R.(*MpA6IiECoy).SetDevMode @0x140af23a0
+0x140b81897  lea rdx  -> 'failed to reserve cache path'                      in sBSMz1Sgq_aR.fc6cDIVylTDt @0x140b817c0
+0x140b83f69  lea rbx  -> 'Requesting build metadata'                         in sBSMz1Sgq_aR.rJVUdLJrl @0x140b83e60
+0x140b84413  lea rbx  -> 'Downloading build data'                            in sBSMz1Sgq_aR.rJVUdLJrl @0x140b83e60
+0x140b9b5b5  lea rcx  -> 'Checking authorization'                            in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C @0x140b9b1a0
+0x140b9b607  lea rcx  -> 'Downloading build data'                            in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C @0x140b9b1a0
+0x140b9c119  lea rcx  -> 'Injection failed'                                  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C @0x140b9b1a0
+0x140b9c791  lea rcx  -> 'Subscription frozen'                               in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C @0x140b9b1a0
+0x140bb893d  lea rdx  -> 'failed requesting build data'                      in sBSMz1Sgq_aR.cCbQvrs3mtUL.func2 @0x140bb8900
+0x140c88bba  lea rdx  -> 'Not authorized'                                    in main.main.func23 @0x140c88ae0

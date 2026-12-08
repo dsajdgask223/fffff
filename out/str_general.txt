@@ -1,0 +1,305 @@
+0x0072468b [.text] https://H9
+0x008f56c5 [.text] go1.24rcL9
+0x009979c2 [.text] https://H9>@
+0x009a0c95 [.text] https://H
+0x00d0b9bb [.rdata] ishrussianinvalidofflinegift_idexpiredgit-jobbad_urlpull.oksuccessdefaultcloninghttp://nosniff%.2f GB%.2f MB%.1f KBloading%s (%s)/silentlt500msskippedchangercs2.exeblockedfolder %d / %dnil keyPATHEXTsystray[%s] %suc.zonenixwareaimware
+0x00d105f3 [.rdata] zqKxi4qlzqgtwZ8whashPrevztCv3jdEzuZDAh5dzxh1nSLazzwUtmT7readpumpVersion State %dOctarinehttps://incidentSysWOW64error %d%d bytes15:04:05ThursdaySaturdayFebruaryNovemberDecember%!Month(applyingimporteddisabledreloadedno_framedead
+0x00d105fb [.rdata] zqgtwZ8whashPrevztCv3jdEzuZDAh5dzxh1nSLazzwUtmT7readpumpVersion State %dOctarinehttps://incidentSysWOW64error %d%d bytes15:04:05ThursdaySaturdayFebruaryNovemberDecember%!Month(applyingimporteddisabledreloadedno_framedeadlockprofilesmenu_getdeclinedu
+0x00d155ce [.rdata] buildtypesdk_theregit_therenot_askedoctarine-ai/skillsAGENTS.md/SKILL.mdCLAUDE.mdGEMINI.mdgame.json\/:*?"<>|templates.octarine--no-fundgameTitleWebSocketEBWebViewunhandled__proto__node
+0x00d15620 [.rdata] tarine-ai/skillsAGENTS.md/SKILL.mdCLAUDE.mdGEMINI.mdgame.json\/:*?"<>|templates.octarine--no-fundgameTitleWebSocketEBWebViewunhandled__proto__node pathnamespacewatchDirs<unknown>%s%d.%09dmissing ] parsing ML-DSA-44ML-DSA-65ML-DS
+0x00d1a1bb [.rdata] keep-alive.localhostbundle of  produced shared-sdkjsruntime/minVersionDICTIONARYhttp_cachewf.New: %wcomplex128t.Kind == vgetrandomprofInsertstackLargeNot workermSpanInUseGOMAXPROCSstop tracedisablethpinvalidptrschedtracesemacquire
+0x00d1a5d6 [.rdata] tOpenFile12207031256103515625__tourSeengit_commitnpm_failedscaffoldedopenEditor.octarine/preinstallprepublishpreprepare---
+0x00d1f3a1 [.rdata] owsMessageBoxWToUnicodeExWSARecvFromclosesocketgetpeernamegetsocknamedownloadingOctarine.ccwizard.openwizard.stepretry_latershow-windowoctarine.ccadvertisingsource_goneunsupportedno_branchesdest_existswizard.toolwizard.failwizar
+0x00d1f3d8 [.rdata] amegetsocknamedownloadingOctarine.ccwizard.openwizard.stepretry_latershow-windowoctarine.ccadvertisingsource_goneunsupportedno_branchesdest_existswizard.toolwizard.failwizard.warnsdk_not_gitpack.updatedevmode.offstaff.clone${FIL
+0x00d1f677 [.rdata] om/share_errorshare_limitshort writeUNREACHABLECONTEXT_MAPTREE_GROUPSWINDOW_BITShttp_cache/bad argSizemethodargs(reflect.SetassistQueuenetpollInitreflectOffsglobalAllocmSpanManualstart traceclobberfreegccheckmarkscheddetailunspeci
+0x00d26d9c [.rdata] teclient.updatenot connectedai.limit_weekai.queue_fullws_write_pumpserver pickedremember_authlocal-pack://Processing...Downloading: Finalizing.../subscription relative to parsing time  out of rangeunknown unit 
+0x00d26fd8 [.rdata] odFreeAddrInfoWgethostbynamegetservbynameWTSFreeMemoryLoading Errorimage/svg+xmlscripts_filespage.git_gateprice_changedreferral_debtnotificationsscriptsByGamelimit_reachedactive_configneeds_confirmconsole-linesnot_connectedwizard.can
+0x00d290f7 [.rdata] Octarine
+0x00d295d5 [.rdata] stats.jsoninvalid syntaxcounter-strikeextract %s: %wserver_libraryscripts_files/octarine-pack:folder_missing.WithoutCancel.WithDeadline(is a directory
+0x00d29581 [.rdata] ary_failedwallet-changed.write-check-*runtime %s; %swebview2.resetfrontend/dist/dev_stats.jsoninvalid syntaxcounter-strikeextract %s: %wserver_libraryscripts_files/octarine-pack:folder_missing.WithoutCancel.WithDeadline(is a dire
+0x00d295c7 [.rdata] tend/dist/dev_stats.jsoninvalid syntaxcounter-strikeextract %s: %wserver_libraryscripts_files/octarine-pack:folder_missing.WithoutCancel.WithDeadline(is a directory
+0x00d29d7e [.rdata] description: .agents/skills.claude/skillsduplicate key .octarine-new-%s: unknown %sCoTaskMemAllocv1 invalid: %wv2 invalid: %w\.+*?()|[]{}^$Invalid formatInvalid loaderInvalid targetInvalid %s: %sInternal 
+0x00d2b992 [.rdata] Octarine Clienthandshake_stallscripts-source:try next serverai.limit_windowforcibly closedhandshake stall#%d %s fails=%d probe=%s/%s/%slocal-folder:
+0x00d2bdf8 [.rdata] initsave dialog: %vfile dialog: %vdevmode-changed127.0.0.1:46087unknown call %q/scripts_files/no bundle statsWails panic: %v(async () => (
+0x00d2bfd7 [.rdata] _KEY_owner of %s: %wtoken owner: %wversion changedGetDpiForWindowGetDpiForSystemOctarineConsoleX-Frame-OptionsAccept-EncodingAccept-Language198.51.100.0/24!#$%&'*+-.^_`|~url has no hosturl has no portwebsocket errorwebsocket clo
+0x00d3070c [.rdata] RepositoriesShow status panelupdate.executabledeadline exceededfailed to respondremember_auth.tmpinvalid crashdumpresolution failedreplacement:%d:%tOpen SubscriptionGTB Standard TimeFLE Standard TimeGMT Standard TimeTime.AppendText: 
+0x00d30b3b [.rdata] ROXY_COMMANDdubious_ownershipcredential.helperGIT_CONFIG_COUNT=GIT_CONFIG_VALUE_Octarine-Launcherremote.origin.urlassign to job: %wresume: no threadgit_settings.jsonMicrosoft VS CodeOctarineDevTools-message too largesec-websocke
+0x00d30ba1 [.rdata] e.origin.urlassign to job: %wresume: no threadgit_settings.jsonMicrosoft VS CodeOctarineDevTools-message too largesec-websocket-keytransfer-encodingrequest timed outconnection failedwebsocket messagecompile error in Could not re
+0x00d32b09 [.rdata] IDmlkemPublicKeySizeuserAuthRequestMsgcommitPostIteratorcompressionMethodslocal.octarine.funlibrary_permissionstartup.executable
+0x00d34d7c [.rdata] eadyrequestBodyLimitHitinFrameScheduleLoopopen hosts file: %wscan hosts file: %wdeveloper_mode.jsonupdate.running-hashupdater unavailablebypass: not startedsend channel closedwrite chan overflowno available serverSubscription frozenTa
+0x00d3546e [.rdata]  Octarine\\.\PhysicalDrive%dsend queue overflowproxy-authorizationunreadable metafileReact.createElementoctarine-js-runtimeRegConnectRegistryWSIMPLE_
+0x00d354d5 [.rdata] ve%dsend queue overflowproxy-authorizationunreadable metafileReact.createElementoctarine-js-runtimeRegConnectRegistryWSIMPLE_HUFFMAN_SAME 
+0x00d3737c [.rdata] EAnnotationscachedLookExtensions to run your copies.startup.cleanup-pathhttps://octarine.cc/
+0x00d37374 [.rdata] ignoreDCEAnnotationscachedLookExtensions to run your copies.startup.cleanup-pathhttps://octarine.cc/
+0x00d394d8 [.rdata]  Octarineclient.pending-updateScript build failed
+0x00d39528 [.rdata] "unsupported operationwss://ws.octarine.cc/message handler errorproto: wrong wireTypeunexpected status: %dfailed to suspend: %v
+0x00d39a21 [.rdata] end/dist/assets/dev_mode_unknown_gamedefault_deadlock.jsonwrite resource %s: %w.octarine-write-*.tmpDownloading resourceskey is not comparableexec: already startedlink has been severedpackage not installedblock device requiredst
+0x00d39c64 [.rdata]  OctarineLocal\OctarineConsole
+0x00d3bb6d [.rdata] \GitForWindowsopen process token: %wframe-ancestors 'none'timed out after %s: %wOCTARINE_STARTUP_EVENTsec-websocket-protocolheader name is invalid\?|\:|\x00|<|>|"|\||\*resolving package rootreading package.json: %SystemRoot%\sys
+0x00d3d9ee [.rdata] share_version_not_newerselect a supported gamewails_ui:console-window.octarine-write-check-*Content-Security-Policyinvalid entry in %s: %qscripts.resources-cleanscripts.local-resourcesexec: Stdin already setdevice or r
+0x00d3db91 [.rdata]  map:configs: pack menu map:cannot reach GitHub: %v--no-recurse-submodulesLocal\OctarineDevTools-text/css; charset=utf-8.octarine-install-*.tmpLocal\Octarine.Startup.OCTARINE_STARTUP_EVENT=address is not routableunknown websocke
+0x00d3dbba [.rdata] GitHub: %v--no-recurse-submodulesLocal\OctarineDevTools-text/css; charset=utf-8.octarine-install-*.tmpLocal\Octarine.Startup.OCTARINE_STARTUP_EVENT=address is not routableunknown websocket op %dserver choice: save: %vserver choi
+0x00d3dbd6 [.rdata] dulesLocal\OctarineDevTools-text/css; charset=utf-8.octarine-install-*.tmpLocal\Octarine.Startup.OCTARINE_STARTUP_EVENT=address is not routableunknown websocket op %dserver choice: save: %vserver choice: read: %vresolving packag
+0x00d3dbe7 [.rdata] neDevTools-text/css; charset=utf-8.octarine-install-*.tmpLocal\Octarine.Startup.OCTARINE_STARTUP_EVENT=address is not routableunknown websocket op %dserver choice: save: %vserver choice: read: %vresolving package root 
+0x00d3dd29 [.rdata] AN_ALPHABETunknown hasher type: %dmissing protocol schemeinvalid URI for requesthttps://8.8.8.8/resolvereflect.Value.Interfacereflect.Value.NumMethodindex out of range [%x]ReadMemStatsSlow (test)chan receive (nil chan)garbage collectio
+0x00d3e318 [.rdata] al error: ImpersonateLoggedOnUser23283064365386962890625%s: two layers write it.octarine/scaffold.jsonclient_max_window_bits=failed to parse url: %wserver_max_window_bits=unexpected data messagefailed to write msg: %wGNU cannot 
+0x00d3e5e0 [.rdata] on requiredapplication/x-%s-resultGetQueuedCompletionPortpacked script too largeoctarine script pack v1scriptpack: no index.jsARRIVAL_INTERFACE_INDEXBITMAP_IP_LOCAL_ADDRESSEMBEDDED_REMOTE_ADDRESSIPSEC_SECURITY_REALM_IDMAC_DESTIN
+0x00d3f22f [.rdata] henticationRhostsRSAAuthenticationNumberOfPasswordPromptsproxy: unknown scheme: http://wails.localhost/runtime.WindowReload();msSmartScreenProtectionagent: client error: %vmissing host for %s URLImageList_GetImageCountImageList_SetImageCountS
+0x00d3f88f [.rdata]  active:unknown media session opgame_ipc.resources.gracegame_ipc.resources.indexoctarine_notify_icon.pngfloating point exceptionAllocateAndInitializeSidBuildSecurityDescriptorWCertFreeCertificateChainGetUnicastIpAddressEntryAssi
+0x00d3fa87 [.rdata] rocessIdGetUserProfileDirectoryWWails: Startup completed/assets/terms_of_use.pdfOctarine script (*.octs)show file dialog: 0x%08xshow save dialog: 0x%08xIndexed %d scripts in %s is a file, not a folderfrontend/dist/index.htmldev_
+0x00d40477 [.rdata] 14453125582076609134674072265625^[0-9]{1,3}\.[0-9]{1,3}$package.json: scripts.%sOctarine script templateSec-WebSocket-Extensionsfailed to WebSocket dialreceived close frame: %wread limited at %d bytesMessageTextMessageBinaryfail
+0x00d41356 [.rdata] startup.register-protocolstartup.remove-steam-betahttps://vk.me/octarine_ccstartup.install-directorystartup.working-directoryscripts.remove-git-clonesscript packs: recheck: %vwss://ws.octarinecore.cc/Downloading 
+0x00d413ce [.rdata] tup.working-directoryscripts.remove-git-clonesscript packs: recheck: %vwss://ws.octarinecore.cc/Downloading build data...Checking authorization...South Sudan Standard TimeUS Mountain Standard TimeMiddle East Standard TimeTransba
+0x00d41b95 [.rdata] ailedunexpected key value typetls pinning failed for %snet/url: invalid userinfohttps://1.1.1.1/dns-queryNetwork Adapter QoS Setupreflect.Value.SetMapIndexreflect: Bits of nil Typereflect.StructOf: field "reflect.Value.OverflowIntgorou
+0x00d4397c [.rdata]  Octarinecreate readiness event: %wobserve client process: %wscriptnet: ipc client gonehost has no usable addressscriptstorage: invalid key using una
+0x00d450e0 [.rdata] StreamLocalPayloadbufferedWriterTimeoutWriterread running executable: %wStarted octarine-client, %supdate download pass failed
+0x00d453e7 [.rdata] cripts prepared in %s (%s)environment creation faileddeveloper mode: read %s: %vOCTARINE_DEV_OPTIONAL_FILESunsupported entry in %s: %qserver_libraries_incompletegame handler is unavailablechannel number out of rangecommunication
+0x00d4557c [.rdata] oading components (3/4)...configs: reserved file nameconfigs: progress too largehttps://api.github.com/userdevgit: Open was not calledapplication/vnd.github+jsonGitHub's answer is not JSONverify %q: SHA-256 mismatchtoo many headers (limit %d)
+0x00d45d04 [.rdata] github.com/octarine-public/^[a-z0-9][a-z0-9_.-]{0,99}$uninitialized Huffman tablerepeated component selectorbit depth %d, color type %d363797880709171295166015
+0x00d46f07 [.rdata] startup.remove-steam-autorunerrors: target cannot be nilwss://ru.ws.octarinecore.cc/wss://hk.ws.octarinecore.cc/failed to reserve cache pathfailed requesting build dataRequesting build metadata...
+0x00d46f23 [.rdata] team-autorunerrors: target cannot be nilwss://ru.ws.octarinecore.cc/wss://hk.ws.octarinecore.cc/failed to reserve cache pathfailed requesting build dataRequesting build metadata...
+0x00d47af2 [.rdata] r not definedunrecognized PE machine: %#xIMAGE_DEBUG_TYPE_OMAP_TO_SRCgithub.com/octarine-private/(?i)show on|show for|targets18189894035458564758300781259094947017729282379150390625abi.NewName: name too long: ^[A-Za-z][A-Za-z0-9
+0x00d48ce0 [.rdata] iveBufferPerConnectionunsupportedJSFeatureOverridespriorityWriteSchedulerRFC9218https://discord.gg/ydEGyvr6RCscript storage: open failed: 
+0x00d4b413 [.rdata]  UTF-8a pattern of %d parts, past %d227373675443232059478759765625.roo/rules/00-octarine-core.mdfailed to write data frame: %wlpLibFileName must be absoluteWebView2 runtime not installedsync: inconsistent mutex statesync: unlock
+0x00d4c2c6 [.rdata] g controller with WebView2: runtime repaired (%s) p = Object.getPrototypeOf(p) }OCTARINE_DEV_OPTIONAL_BYTES_SECinvalid game resource directoryscript state exceeds size limitcannot assign requested address.lib section in a.out co
+0x00d4ca94 [.rdata] bits11368683772161602973937988281255684341886080801486968994140625.cursor/rules/octarine-core.mdc.github/copilot-instructions.md.clinerules/00-octarine-core.mdcommon/optional/repository.jsonfailed to hijack connection: %wmergeRu
+0x00d4cad3 [.rdata] 625.cursor/rules/octarine-core.mdc.github/copilot-instructions.md.clinerules/00-octarine-core.mdcommon/optional/repository.jsonfailed to hijack connection: %wmergeRuneSets odd length []runearchive/tar: invalid tar headerarchive/
+0x00d4e45d [.rdata] 28421709430404007434844970703125usercfg: map version %d, want %d.windsurf/rules/octarine-core.mdschema %d, the launcher reads %dgame %s: feature %s has no filesfailed to read frame payload: %w--define:process.env.NODE_ENV=%sarch
+0x00d4f443 [.rdata] Octarine Client - 
+0x00d4f4e8 [.rdata] locked RWMutextoo many levels of symbolic linksunable to addOrUpdateMenuItem: %voctarine-client/git-credential/v1application/x-www-form-urlencodedmediasession: OpenReadAsync: 0x%xmedia session switch: read %s: %vheader %q is lon
+0x00d5077f [.rdata] FMYTATNapplication/vnd.nintendo.snes.romapplication/vnd.ms-cab-compressedxmlns="http://ns.adobe.com/xfdf/"UnsupportedCSSFeatureOverridesMask: day-of-year does not match monthbytes: Join output length overflowCM_Get_Device_Interface_List_Si
+0x00d510d5 [.rdata] 3678800500929355621337890625game %s: title, sdkDir or menuTabsuser.email=script@octarine.invalidreceived invalid close payload: %wfailed to generate masking key: %wWEBVIEW2_BROWSER_EXECUTABLE_FOLDERFailed to write to output file
+0x00d51ee2 [.rdata] Octarine Client - WebView2 RequiredIndexed %d/%d scripts... elapsed %sWebView2: runtime lookup failed: %vSending scripts to the game... (%s)WebView2
+0x00d52112 [.rdata]  (4/4)...configsync: rollback not taken yet:game versions: save pick for %s: %vhttp://127.0.0.1:%d/console.html?%smediasession: GetMasterVolume: 0x%xmediasession: SetMasterVolume: 0x%xheader %q cannot be set by a scriptthe network brid
+0x00d53348 [.rdata] l//-//w3c//dtd html 4.0 transitional//-//webtechs//dtd mozilla html 2.0//xmlns="http://www.w3.org/2005/Atom"attribute name without = in elementLoader_GetReferralSignupInfo_RequestLoader_MarkNotificationsRead_RequestInsecureAllowUnauthent
+0x00d53633 [.rdata] x numberstrings.Builder.Grow: negative countstrings: Join output length overflowOctarine Client - WebView2 
+0x00d53753 [.rdata] ...configsync: CONFIG_OP %d answered %dhttps://github.com/login/device/codeGitHub's answer is not a device codemediasession: CreateDataReader: 0x%xrequest body is larger than %d bytesa redirect may
+0x00d54d51 [.rdata] Octarine Client - WebView2 is damagedStarting inspector script indexing...cannot create context from nil parentexec: StdinPipe after process started
+0x00d580de [.rdata] w3c//dtd html experimental 970421//html: internal error (plaintext abort)xmlns="http://www.w3.org/2002/07/owl#"xmlns="http://www.opengis.net/kml/2.2"xmlns:gml="http://www.opengis.net/gml"scripts: remove old local resources: %vdropping la
+0x00d58104 [.rdata] l: internal error (plaintext abort)xmlns="http://www.w3.org/2002/07/owl#"xmlns="http://www.opengis.net/kml/2.2"xmlns:gml="http://www.opengis.net/gml"scripts: remove old local resources: %vdropping late or duplicate response: %dproto: wiretype
+0x00d5812e [.rdata] http://www.w3.org/2002/07/owl#"xmlns="http://www.opengis.net/kml/2.2"xmlns:gml="http://www.opengis.net/gml"scripts: remove old local resources: %vdropping late or duplicate response: %dproto: wiretype end group for non-group/probe/4f5e6d7c8a9
+0x00d58a5c [.rdata] lid type descriptorusercfg: sections description too largeA new script from the Octarine templateprevious message not read to completion\StringFileInfo\040904B0\ProductVersionMutating "AbsWorkingDir" is not allowederror creating
+0x00d59482 [.rdata]  void element <%s> has child nodesapplication/vnd.oasis.opendocument.textxmlns="http://earth.google.com/kml/2.0"xmlns="http://earth.google.com/kml/2.1"xmlns="http://earth.google.com/kml/2.2"extraneous or missing " in quoted-fieldcsv: invalid f
+0x00d594a9 [.rdata] cation/vnd.oasis.opendocument.textxmlns="http://earth.google.com/kml/2.0"xmlns="http://earth.google.com/kml/2.1"xmlns="http://earth.google.com/kml/2.2"extraneous or missing " in quoted-fieldcsv: invalid field or comment delimitererrors: target
+0x00d594d0 [.rdata] ="http://earth.google.com/kml/2.0"xmlns="http://earth.google.com/kml/2.1"xmlns="http://earth.google.com/kml/2.2"extraneous or missing " in quoted-fieldcsv: invalid field or comment delimitererrors: target must be a non-nil pointertime: Stop ca
+0x00d5bc06 [.rdata] ad icon from resource with id %vapplication/x-vnd.oasis.opendocument.textxmlns="http://www.topografix.com/GPX/1/1"
+0x00d5bdcc [.rdata] .MarshalBinary: unexpected zone offsetruntime.AddCleanup: ptr is arena-allocatedOctarine Client - WebView2 Update RequiredWails: own window not found, skipping iconEdgeUpdate repair did not finish within %ssync/atomic: store of 
+0x00d5cd97 [.rdata] .oasis.opendocument.formulaapplication/x-vnd.oasis.opendocument.chartxmlns:gml="http://www.opengis.net/gml/3.2"
+0x00d5cf8f [.rdata] https://github.com/login/oauth/access_tokenjsruntime/react/jsx-runtime.react-server.jsreflect: nil type passed to Type.ImplementsGcSlice can't handle on-deman
+0x00d5ec7d [.rdata] sientAcquire called in invalid modehandleTransientRelease called in invalid modeOctarine Client - WebView2 
+0x00d5ede6 [.rdata]  after transport endpoint shutdownconfigs: the server keeps no config kinds yet[octarine] Inspector console is ready to use.mediasession: the player publishes no artworkreflect: nil type passed to Type.AssignableTonumber of URL 
+0x00d60b17 [.rdata] pendocument.spreadsheetlanguage: subtag %q is well-formed but unknownxmlns:gml="http://www.opengis.net/gml/3.3/exr"unquoted or missing attribute value in elementanother instance running, activating its windowAsk its author for the file of ano
+0x00d632ed [.rdata] p generationsfully empty unfreed span set block found in reset" in environment (https://go.dev/doc/godebug#go-1casgstatus: waiting for Gwaiting but is Grunnablehttp: wrote more than the declared Content-Length (Client.Timeout exceeded
+0x00d63c6d [.rdata] rity has no signature algorithmssh: incoming packet exceeds maximum payload sizehttps://go.microsoft.com/fwlink/p/?LinkId=2124703WebView failed to set AllowExternalDrag to false!window.wails.flags.enableWailsDragAndDrop = true;File '%s' not fou
+0x00d6660f [.rdata] hotjava strict html//application/vnd.oasis.opendocument.graphics-templatexmlns="http://www.collada.org/2005/11/COLLADASchema"
+0x00d666a6 [.rdata] ace the server's libraries.bufio.Scan: too many empty tokens without progressinghttps://store.steampowered.com/api/appdetails?appids=frontend/dist/assets/TTFirsNeue-Medium-BYFYsdeO.woff2 const out = [], seen = new Set(); let p = Object(o);sync/atomic
+0x00d670a1 [.rdata] .0 html strict//-//microsoft//dtd internet explorer 3.0 html strict//xmlns:xsd="http://www.w3.org/2001/XMLSchema-instance"
+0x00d68ec1 [.rdata]  Octarine
+0x00d69cc1 [.rdata] WebView2 Runtime has been repaired. Start Octarine again.sync: WaitGroup misuse: Add called concurrently with Waitsync: WaitGroup.Add called from multiple synctest bubblescannot run executab
+0x00d6a66a [.rdata] sync/atomic: swap of inconsistently typed value into Valuehttp://127.0.0.1:%d/devtools/js_app.html?v8only=true&ws=%spackage.json is required but missing from the package rootnet/http: bodyAllowed called before the 
+0x00d6ad70 [.rdata] InvokeCallbacks must always be called on the window threadhttp://www.ibm.com/data/dtd/v11/ibmxhtml1-transitional.dtdapplication/x-vnd.oasis.opendocument.presentation-templatexml: unsupported version %q; only version 
+0x00d6b87f [.rdata] scription is frozen.bytes.Reader.UnreadRune: previous operation was not ReadRunehttps://shared.cloudflare.steamstatic.com/store_item_assets/WebView2: no usable runtime (%s), prompting for installationsync/atomic: compare and swap of inconsistently typed valuesS
+0x00d6c9e9 [.rdata] }client reported a startup error; see the Octarine error dialogreflect.ArrayOf: array size would exceed virtual address spacereflect: reflect.Value.Pointer on an invalid notinheap pointerfou
+0x00d6ef3f [.rdata] active,passwordxmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"Octarine 
+0x00d6ef05 [.rdata] 3e-\x7e]gssapi-with-mic,hostbased,publickey,keyboard-interactive,passwordxmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"Octarine 
+0x00d6efc3 [.rdata] unable to query buffer size from InitializeProcThreadAttributeListOctarine Client - 
+0x00d6f744 [.rdata] round. Error processing request, unable to get URL: %s (HttpResponse=500)xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2"
+0x00d6fbf4 [.rdata] octarineBundle is off in package.json: a packed script is one bundle[ERROR] %s failed to bundle and will be missing from the isolate: %vjsruntime/re
+0x00d70a38 [.rdata] [WARN] [%s] octarinePriority must be >= %d, got %d; falling back to %dclose payload %q too small, cannot even contain the 2 byte status codeInvalid define value
+0x00d71722 [.rdata] ed: %v^([\x21\x23-\x27\x2A\x2B\x2D\x2E\x30-\x39\x41-\x5a\x5e-\x7a\x7c\x7e]+)$An Octarine update is ready. It will install after all games are closed.message declared in serverMessageIDToObj, but not in message handler: %dOctarin
+0x00d717af [.rdata]  closed.message declared in serverMessageIDToObj, but not in message handler: %dOctarine: %s 
+0x00d71d07 [.rdata] built-incrypto/fips140: FIPS 140-3 mode enabled, but integrity check didn't passhttps://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json= if (seen.has(k) || !/^[A-Za-z_$][\w$]*$/.test(k)) continue; seen.add(k);package is marked as a
+0x00d721c6 [.rdata] ation was not a successful ReadRunecrypto/rand: failed to read random data (see https://go.dev/issue/66821): optional header size(%d) is less minimum size (%d) of PE32 optional header---
+0x00d72250 [.rdata] description: The rules of this Octarine script
+0x00d7327c [.rdata] %s<!-- Made by the Octarine launcher from the script template and the SDK. -->
+0x00d737a4 [.rdata] Currently Octarine: %s is not working due to update.
+0x00d74312 [.rdata]  Octarine 
+0x00d7489c [.rdata] dn't reach the protection server. Check your internet connection and try again.[octarine] Inspector script indexing is in progress. This may take several seconds.reflect: embedded type with methods not implemented if there is mo
+0x00d74e74 [.rdata]  game is still running an older version. Restart it to load the current scripts.https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/%s/header.jpgconfigs: incomplete migration scratch next to an existing directory; not cleaning uptls: downgrad
+0x00d7566c [.rdata] ed Go struct field %s of type %s must not implement marshal or unmarshal methodsOctarine 
+0x00d75be9 [.rdata] .https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/%s/library_hero.jpgSteam was updated and protection isn't compatible yet. An update will be released shortly.h
+0x00d763f0 [.rdata] rivateKey, expected ed25519.PrivateKeycrypto/rsa: %d-bit keys are insecure (see https://go.dev/pkg/crypto/rsa#hdr-Minimum_key_size)window.wails.setCSSDragProperties('%s', '%s');
+0x00d76f8d [.rdata] 9]{4})-([a-z0-9]{12})\}?$You can read more about direct eval and bundling here: https://esbuild.github.io/link/direct-eval
+0x00d77fc8 [.rdata] https://developer.microsoft.com/microsoft-edge/webview2/The %q field here was ignored. Main fields must be configured explicitly when using the "neutral" platform.crypto/c
+0x00d787bc [.rdata] ds importing %q here because it's not listed as a dependency of this package:An Octarine update is available. It is downloading in the background and will install after all games are closed.%s 
+0x00d78555 [.rdata] https://developer.microsoft.com/microsoft-edge/webview2/Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36You 
+0x00d7890c [.rdata] ailable right now. Pick another version next to Launch and start the game again.Octarine could not continue. Please try starting it again; if it fails a second time, send this error to support.// Cynhyrchwyd y ffeil hon yn awtom
+0x00d791ac [.rdata] .Octarine 
+0x00d79bd4 [.rdata] nstanceof y". You need to insert parentheses to get "!(x instanceof y)" instead.octarine-capabilities/v1:script-branches,script-version-tags,restriction-v1,notify-text-v1,device-mark-v1,script-optional-files;                    
+0x00d7ae1f [.rdata]  Octarine. 
+0x00d7b133 [.rdata] https://wails.io/docs/reference/runtime/introAnother account signed in
+0x00d7b3d5 [.rdata]  Octarine: %s 
+0x00d7bad5 [.rdata] https://developer.microsoft.com/microsoft-edge/webview2/. 
+0x00d7e00e [.rdata] Octarine 
+0x00d7e62e [.rdata] es an error when you try to do this. You can read more about this setting here: https://www.typescriptlang.org/tsconfig#esModuleInterop'use strict';
+0x00d7f75b [.rdata] Another program is interfering with Octarine or the game: another cheat, a skin changer or a similar program. The client will close. Close all such programs, then start the client agai
+0x00d800c6 [.rdata] https://developer.microsoft.com/microsoft-edge/webview2/
+0x00d80157 [.rdata] ntivirus quarantined files of Microsoft Edge WebView2, restore them. Then start Octarine again.
+0x00d8050f [.rdata] and start Octarine again. If that does not help, send this message to support.Microsoft 
+0x00d8071d [.rdata] untime on this computer is damaged: Windows cannot start it (error 0x%08X). The Octarine window cannot open until it is repaired.
+0x00d80e9b [.rdata]   "description": "octarine instance",
+0x00d80fb9 [.rdata]   "faviconUrl": "https://octarine.cc/favicon.ico",
+0x00d81eeb [.rdata]     "url": "https://github.com/facebook/react.git",
+0x00d81f93 [.rdata]     "url": "https://github.com/facebook/react/issues"
+0x00d81fd3 [.rdata]   "homepage": "https://react.dev/",
+0x00d823c6 [.rdata]   "bugs": "https://github.com/facebook/react/issues",
+0x00d862cd [.rdata]   "bugs": "https://github.com/react/react/issues",
+0x00d86688 [.rdata]     "url": "https://github.com/react/react.git",
+0x00d87757 [.rdata]     <title>Octarine Client</title>
+0x00d879a0 [.rdata]                 localStorage.getItem('octarine.theme') === 'light' ? 'light' : 'dark'
+0x00d88e6f [.rdata]     <title>Octarine Console</title>
+0x00d890de [.rdata]             if (theme) localStorage.setItem('octarine.theme', theme);
+0x00d89182 [.rdata]             if (lang) localStorage.setItem('octarine.lang', lang);
+0x00d891f6 [.rdata]                 localStorage.getItem('octarine.theme') === 'light' ? 'light' : 'dark';
+0x00d8f103 [.rdata] =f.get("t");o&&N(o);const s=f.get("game");if(s)try{window.localStorage.setItem("octarine.console.game",JSON.stringify(s))}catch{}E(),I(n(W,{}),document.getElementById("root"))}z();
+0x00d9f8a4 [.rdata]   var url = "https://react.dev/errors/" + code;
+0x00df9822 [.rdata] t.addEventListener(e,r?Cn:An,r)):t.removeEventListener(e,r?Cn:An,r);else{if(s=="http://www.w3.org/2000/svg")e=e.replace(/xlink(H|:h)/,"h").replace(/sName$/,"s");else if(e!="width"&&e!="height"&&e!="href"&&e!="list"&&e!="form"&&e!="tabInd
+0x00dfa506 [.rdata] ,i,s,r,o,a,l){var u,f,c,h,d,p,_,y=n.props||We,m=e.props,g=e.type;if(g=="svg"?s="http://www.w3.org/2000/svg":g=="math"?s="http://www.w3.org/1998/Math/MathML":s||(s="http://www.w3.org/1999/xhtml"),r!=null){for(u=0;u<r.length;u++)if((d=r[u]
+0x00dfa52f [.rdata] ||We,m=e.props,g=e.type;if(g=="svg"?s="http://www.w3.org/2000/svg":g=="math"?s="http://www.w3.org/1998/Math/MathML":s||(s="http://www.w3.org/1999/xhtml"),r!=null){for(u=0;u<r.length;u++)if((d=r[u])&&"setAttribute"in d==!!g&&(g?d.localNam
+0x00dfa55a [.rdata] ://www.w3.org/2000/svg":g=="math"?s="http://www.w3.org/1998/Math/MathML":s||(s="http://www.w3.org/1999/xhtml"),r!=null){for(u=0;u<r.length;u++)if((d=r[u])&&"setAttribute"in d==!!g&&(g?d.localName==g:d.nodeType==3)){t=d,r[u]=null;break}}i
+0x00dfa93c [.rdata] TML=""),Ir(e.type=="template"?t.content:t,me(h)?h:[h],e,n,i,g=="foreignObject"?"http://www.w3.org/1999/xhtml":s,r,o,r?r[0]:n.__k&&Nt(n,0),a,l),r!=null)for(u=r.length;u--;)ii(r[u]);a&&g!="textarea"||(u="value",g=="progress"&&p==null?t.rem
+0x00f0abea [.rdata] _progress-bar--bg){opacity:.55}.Toastify__progress-bar--animated{animation-name:octarine-toast-progress}@keyframes octarine-toast-progress{0%{transform:none;clip-path:inset(0 0 0 0 round 999px)}to{transform:none;clip-path:inset(
+0x00f0ac0d [.rdata] stify__progress-bar--animated{animation-name:octarine-toast-progress}@keyframes octarine-toast-progress{0%{transform:none;clip-path:inset(0 0 0 0 round 999px)}to{transform:none;clip-path:inset(0 100% 0 0 round 999px)}}.Toastify_
+0x00f0ace9 [.rdata] oastify__toast:has(.Toastify__progress-bar--wrp){padding-bottom:14px}@keyframes octarine-toast-in{0%{opacity:0;transform:translate3d(28px,var(--y),0) scale(.96)}to{opacity:1;transform:translate3d(0,var(--y),0) scale(1)}}@keyfram
+0x00f0ad80 [.rdata] cale(.96)}to{opacity:1;transform:translate3d(0,var(--y),0) scale(1)}}@keyframes octarine-toast-out{0%{opacity:1;transform:translate3d(0,var(--y),0) scale(1)}to{opacity:0;transform:translate3d(20px,var(--y),0) scale(.97)}}.octari
+0x00f0ae0e [.rdata] y),0) scale(1)}to{opacity:0;transform:translate3d(20px,var(--y),0) scale(.97)}}.octarine-toast-enter{animation:octarine-toast-in var(--dur-page) var(--ease-enter) both}.octarine-toast-exit{animation:octarine-toast-out var(--dur-
+0x00f0ae2d [.rdata] nsform:translate3d(20px,var(--y),0) scale(.97)}}.octarine-toast-enter{animation:octarine-toast-in var(--dur-page) var(--ease-enter) both}.octarine-toast-exit{animation:octarine-toast-out var(--dur-slide) var(--ease-standard) bot
+0x00f0ae67 [.rdata] toast-enter{animation:octarine-toast-in var(--dur-page) var(--ease-enter) both}.octarine-toast-exit{animation:octarine-toast-out var(--dur-slide) var(--ease-standard) both}.page-section-title{font-size:1.05rem;font-weight:600;co
+0x00f0ae85 [.rdata] -toast-in var(--dur-page) var(--ease-enter) both}.octarine-toast-exit{animation:octarine-toast-out var(--dur-slide) var(--ease-standard) both}.page-section-title{font-size:1.05rem;font-weight:600;color:var(--text-primary);margin
+0x00f23bd0 [.rdata] ftAvailable:"0.00",giftIncoming:0},Ot=v(xt),Ut=v([]),fe=v([]),rn=v({id:-1,host:"octarine.cc",termsURL:"https://octarine.cc/assets/terms_of_use.pdf"}),on=v(""),sn=v(!1),Bt={emailOrUsername:"",password:""},Ht={username:"",email:""
+0x00f23bef [.rdata] :0},Ot=v(xt),Ut=v([]),fe=v([]),rn=v({id:-1,host:"octarine.cc",termsURL:"https://octarine.cc/assets/terms_of_use.pdf"}),on=v(""),sn=v(!1),Bt={emailOrUsername:"",password:""},Ht={username:"",email:"",password:"",emailCode:"",refer
+0x00f23d7f [.rdata] (ln.value={...Bt},cn.value={...Ht},dn.value={...Wt}),e=t.authorized})}const Vt="octarine.sidebar.collapsed";function un(){try{return window.localStorage.getItem(Vt)==="1"}catch{return!1}}const Kt=v(un());function Yt(e){try{docum
+0x00f23ecb [.rdata] ibe(e=>{Yt(e);try{window.localStorage.setItem(Vt,e?"1":"0")}catch{}});const $t="octarine.startMinimized";function fn(){try{return window.localStorage.getItem($t)==="1"}catch{return!1}}const pn=v(fn());pn.subscribe(e=>{try{window
+0x00f23f97 [.rdata] subscribe(e=>{try{window.localStorage.setItem($t,e?"1":"0")}catch{}});const $e="octarine.windowState";function hn(){try{const e=window.localStorage.getItem($e);if(!e)return null;const t=JSON.parse(e);if(!t||typeof t!="object")re
+0x00f241a5 [.rdata] eItem($e):window.localStorage.setItem($e,JSON.stringify(e))}catch{}});const jt="octarine.notif.soundEnabled.v2",mn="octarine.notif.soundEnabled",qt="octarine.notif.soundVolume",Jt="octarine.notif.soundType";function yn(){try{ret
+0x00f241c9 [.rdata] m($e,JSON.stringify(e))}catch{}});const jt="octarine.notif.soundEnabled.v2",mn="octarine.notif.soundEnabled",qt="octarine.notif.soundVolume",Jt="octarine.notif.soundType";function yn(){try{return window.localStorage.removeItem(m
+0x00f241ea [.rdata] ;const jt="octarine.notif.soundEnabled.v2",mn="octarine.notif.soundEnabled",qt="octarine.notif.soundVolume",Jt="octarine.notif.soundType";function yn(){try{return window.localStorage.removeItem(mn),window.localStorage.getItem(jt
+0x00f2420a [.rdata] nabled.v2",mn="octarine.notif.soundEnabled",qt="octarine.notif.soundVolume",Jt="octarine.notif.soundType";function yn(){try{return window.localStorage.removeItem(mn),window.localStorage.getItem(jt)==="1"}catch{return!1}}function
+0x00f2449f [.rdata] {}});Qt.subscribe(e=>{try{window.localStorage.setItem(Jt,e)}catch{}});const ei="octarine.theme";function Sn(){try{return window.localStorage.getItem(ei)==="light"?"light":"dark"}catch{return"dark"}}function ti(e){try{document.do
+0x00f245c8 [.rdata] i.subscribe(e=>{ti(e);try{window.localStorage.setItem(ei,e)}catch{}});const ni="octarine.launcher.listCollapsed";function bn(){try{return window.localStorage.getItem(ni)==="1"}catch{return!1}}const Tn=v(bn());Tn.subscribe(e=>{tr
+0x00f246f8 [.rdata] ),kn=v(null),Re=v(!1),_n=v(null),vr=v(null);try{window.localStorage.removeItem("octarine.devMode")}catch{}const je="octarine.lastRoute",ri=new Set(["/launcher","/cabinet","/wallet","/subscription","/local-scripts","/cloud-config
+0x00f2471c [.rdata] v(null);try{window.localStorage.removeItem("octarine.devMode")}catch{}const je="octarine.lastRoute",ri=new Set(["/launcher","/cabinet","/wallet","/subscription","/local-scripts","/cloud-configs","/configs-gallery","/notification
+0x00f23be7 [.rdata] Incoming:0},Ot=v(xt),Ut=v([]),fe=v([]),rn=v({id:-1,host:"octarine.cc",termsURL:"https://octarine.cc/assets/terms_of_use.pdf"}),on=v(""),sn=v(!1),Bt={emailOrUsername:"",password:""},Ht={username:"",email:"",password:"",emailCode:"",referral
+0x00f2db28 [.rdata] Conflicting program detected",conflictBody:"Another program is interfering with Octarine or the game: another cheat, a skin changer or a similar program. Close all such programs, then start the client again. If this keeps happen
+0x00f2e4cc [.rdata] tchShareLabel:"Share changer skins",matchShareHint:"Shows your changer skins to Octarine users in the match who share theirs, and theirs to you.",settingsDevSectionTitle:"Developer",settingsDevModeLabel:"Developer mode",settings
+0x00f3035c [.rdata] nsation.title":"Downtime compensation","notifTypes.downtime_compensation.body":"Octarine was unavailable while it was being updated for a new game version. We extended your subscription for the downtime.","notifTypes.compensatio
+0x00f342b6 [.rdata] ry again.",share_no_answer:"No answer from the server.",share_not_bundled:"Turn octarineBundle on in package.json: a packed script is one bundle.",share_build_failed:"The build failed: {detail}",share_bad_package:"The folder's n
+0x00f3804e [.rdata]  choose another.",gitErrRequired:"Git is needed.",gitErrBadUrl:"An address like https://github.com/owner/repository or git@github.com:owner/repository is needed.",gitErrBadFolder:"Scripts cannot go there: choose another folder.",gitErrDes
+0x00f4b5fb [.rdata]  octarineBundle 
+0x00f51393 [.rdata]  https://github.com/
+0x00f5c51d [.rdata] ","notifTypes.downtime_compensation.body":"Octarine 
+0x00f60ddc [.rdata]  octarineBundle
+0x00f640d2 [.rdata]  https://github.com/owner/repository 
+0x00f67249 [.rdata] "},Me={en:ua,ru:fa,zh:pa},hi="octarine.lang",ha=["en","ru","zh"];function gi(){try{const e=window.localStorage.getItem(hi);if(e&&ha.includes(e))return e}catch{}return null}const 
+0x00f6a56d [.rdata] join":"round",class:n,"aria-hidden":"true",children:ma[e]})}const va=si({enter:"octarine-toast-enter",exit:"octarine-toast-exit",collapseDuration:200}),wa={default:"info",info:"info",success:"check",warning:"alert",error:"alert"
+0x00f6a589 [.rdata] hidden":"true",children:ma[e]})}const va=si({enter:"octarine-toast-enter",exit:"octarine-toast-exit",collapseDuration:200}),wa={default:"info",info:"info",success:"check",warning:"alert",error:"alert"};function Sa({type:e}){retu
+0x00f6c7e4 [.rdata] i}];function Wr(e){return Si.find(t=>t.scriptCategoryPattern.test(e))}const bi="octarine.console.compactSize",Ti="octarine.console.compactOnTop",Va={width:560,height:640};function Ka(){try{const e=JSON.parse(window.localStorage.
+0x00f6c806 [.rdata] t=>t.scriptCategoryPattern.test(e))}const bi="octarine.console.compactSize",Ti="octarine.console.compactOnTop",Va={width:560,height:640};function Ka(){try{const e=JSON.parse(window.localStorage.getItem(bi)??"null");if(e&&typeof 
+0x00f7113f [.rdata] children:i("cancel")})]})})})}function yo({size:t=18,class:n}){const r=t*.75,s=`octarine-logo-grad-${to()}`;return e("svg",{width:r,height:t,viewBox:"0 0 27 36",fill:"none",xmlns:"http://www.w3.org/2000/svg",class:n,"aria-hidden
+0x00f711a3 [.rdata] {to()}`;return e("svg",{width:r,height:t,viewBox:"0 0 27 36",fill:"none",xmlns:"http://www.w3.org/2000/svg",class:n,"aria-hidden":"true",children:[e("path",{d:"M16.3421 6.99948V0L11.8852 4.97145L15.0227 8.47059L16.3421 6.99948Z",fill:"#1
+0x00f72ba8 [.rdata] class:"titlebar-drag",style:Mo,children:[e("span",{class:"titlebar-logo",title:"Octarine",children:e(yo,{size:16})}),e("span",{class:"titlebar-brand",children:["octarine",e("span",{class:"titlebar-brand-suffix",children:"client"
+0x00f72bf9 [.rdata] ctarine",children:e(yo,{size:16})}),e("span",{class:"titlebar-brand",children:["octarine",e("span",{class:"titlebar-brand-suffix",children:"client"})]}),e("span",{class:"titlebar-sep"}),e(Ro,{})]}),e("div",{class:"titlebar-contr
+0x00f8faab [.rdata] dth='32px'%20height='32px'%20viewBox='0%200%2032%2032'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3eIconPay/Spb%3c/title%3e%3cg%20id='IconPay/Spb'%20stroke='none'%20stroke
+0x00f8fad6 [.rdata] %2032%2032'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3eIconPay/Spb%3c/title%3e%3cg%20id='IconPay/Spb'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='eveno
+0x00f9017c [.rdata] ata:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20width='32px'%20height='32px'%20viewBox='0%200%2064%2064'%20version='1.1'%3e%3cg%20
+0x00f901a7 [.rdata] 0encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20width='32px'%20height='32px'%20viewBox='0%200%2064%2064'%20version='1.1'%3e%3cg%20id='surface1'%3e%3cpath%20style='%20stroke:
+0x00f9129a [.rdata] g%20width='61'%20height='23'%20viewBox='0%200%2061%2023'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20clip-path='url(%23clip0_36_2)'%3e%3cpath%20d='M56.3762%2016.9501V14.5093L61%206.05273H58.4055L55.3311%2011.9811H55.1989L
+0x00f9277c [.rdata] ",image:{src:th,width:50,height:50},category:"cards",isExternal:!0,urlTemplate:"https://funpay.com/{localePath}lots/offer?id={id}",idByDays:{1:"28647081",7:"10877254",14:"10877263",30:"10877267",60:"10906438",90:"10906447",180:"10906453",
+0x00f928b4 [.rdata] 9,image:{src:Mn,width:36,height:36},category:"cards",isExternal:!0,urlTemplate:"https://oplata.info/asp2/{link}?id_d={id}&curr={curr}&lang={lang}",templateParams:{link:"pay_gm.asp",curr:{ru:"GMC",en:"GMZ",zh:"GMZ"}},idByDays:{7:"3324387",1
+0x00f92a2d [.rdata] 9,image:{src:Mn,width:36,height:36},category:"cards",isExternal:!0,urlTemplate:"https://oplata.info/asp2/{link}?id_d={id}&curr={curr}&lang={lang}",templateParams:{link:"pay_api.asp",curr:"API_14574_RUB"},idByDays:{7:"3324387",14:"3324390",
+0x00f92b9d [.rdata] 9,image:{src:Mn,width:36,height:36},category:"cards",isExternal:!0,urlTemplate:"https://oplata.info/asp2/{link}?id_d={id}&curr={curr}&lang={lang}",templateParams:{link:"pay_api.asp",curr:"CCZ"},idByDays:{7:"3324387",14:"3324390",30:"332439
+0x00f92d04 [.rdata] image:{src:nh,width:36,height:36},category:"wallets",isExternal:!0,urlTemplate:"https://oplata.info/asp2/{link}?id_d={id}&curr={curr}&lang={lang}",templateParams:{link:"pay_wm.asp",curr:"WMZ"},idByDays:{7:"3324387",14:"3324390",30:"3324391
+0x00f98ebb [.rdata] 4}$/;function _h(t){const n=t.trim().toLowerCase();return Bh.test(n)?{tx:n,url:`https://tronscan.org/#/transaction/${n}`,short:`${n.slice(0,6)}
+0x00f9b6dc [.rdata] .stop(),ee.stop(),ie.stop()}},[]);const t=Sc.value,n=Ec.value,r=wa.value.host||"octarine.cc",[s,a]=m(!1),[l,c]=m(!1),o=kt.value,d=o.known&&o.enabled&&o.transferEnabled,[f,h]=m(!1),u=(t==null?void 0:t.referralCode)??"",[C,v]=m(u)
+0x00fa11d7 [.rdata] d l.apply(!0),children:i("lsGateEnable")})]})})]}):e(re,{children:s})}const If="https://git-scm.com/download/win",Ws="winget install --id Git.Git -e --source winget",Of=t=>i(t);function $f({status:t}){const[n,r]=m(!1);_(()=>cn("page.git_ga
+0x00fa3b74 [.rdata] sub",children:n})]})]}),e("div",{class:"ls-flow-body",children:l})]})}const vl="octarine.localScripts.cloneDir",js=t=>i(t);function Wf(){try{return window.localStorage.getItem(vl)??""}catch{return""}}function jf({game:t,gameLabe
+0x00fa42b3 [.rdata] dir",children:[e(je,{label:i("lsCloneDir"),value:d,readOnly:!0,placeholder:"C:\\octarine\\scripts",onInput:()=>{}}),e(M,{variant:"secondary",size:"sm",disabled:b,onClick:()=>void P(),children:i("lsCloneDirPick")})]}),k&&e("div",
+0x00fa4171 [.rdata] reventDefault(),D()},children:[e(je,{label:i("lsCloneUrl"),value:a,placeholder:"https://github.com/owner/script",spellcheck:!1,autoFocus:!0,disabled:b,onInput:R=>{l(R),u("")}}),e(je,{label:i("lsCloneBranch"),hint:i("lsCloneBranchHint"),va
+0x00fa469b [.rdata] it",busy:w||b,disabled:!L||!d||b,children:i("lsCloneStart")})]})]})})}const qs="octarine.localScripts.createDir",Ys="octarine.localScripts.author",Qs="octarine.localScripts.aiTools",sn=t=>i(t),Ji=["Where","About","Features","Ai"
+0x00fa46c0 [.rdata] dren:i("lsCloneStart")})]})]})})}const qs="octarine.localScripts.createDir",Ys="octarine.localScripts.author",Qs="octarine.localScripts.aiTools",sn=t=>i(t),Ji=["Where","About","Features","Ai","Finish"],qf=["template","files","sd
+0x00fa46e2 [.rdata] onst qs="octarine.localScripts.createDir",Ys="octarine.localScripts.author",Qs="octarine.localScripts.aiTools",sn=t=>i(t),Ji=["Where","About","Features","Ai","Finish"],qf=["template","files","sdk","ai","git","install"];function 
+0x00fa5a50 [.rdata] -dir",children:[e(je,{label:i("wizFolder"),value:h,readOnly:!0,placeholder:"C:\\octarine\\scripts",onInput:()=>{}}),e(M,{variant:"secondary",size:"sm",onClick:()=>void bt(),children:i("wizFolderPick")})]}),tt&&e("div",{class:"cl
+0x00fa5f08 [.rdata] nseNone"):q})),onChange:R})]})]}),e(je,{label:i("wizRepo"),value:P,placeholder:"https://github.com/you/script",spellcheck:!1,onInput:D})]}),d===2&&e(re,{children:[e("p",{class:"muted wiz-hint",children:i("wizFeaturesHint")}),e("div",{clas
+0x00fa8e51 [.rdata] -build-error-note",children:i("lsBuildErrorNever")})]})]})}const kn=t=>i(t),wl="octarine.localScripts.serverCloneDir";function tp(){try{return window.localStorage.getItem(wl)??""}catch{return""}}function Dn(t){return t=t||"faile
+0x00faa207 [.rdata] dir",children:[e(je,{label:i("lsCloneDir"),value:f,readOnly:!0,placeholder:"C:\\octarine\\server",onInput:()=>{}}),e(M,{variant:"secondary",size:"sm",onClick:()=>void fe(),children:i("lsCloneDirPick")})]}),e("div",{class:"sc-lib
+0x00faf604 [.rdata] onVersions:g=>v(S.id,g)},S.id)}),e(gl,{at:f,onClose:u})]})}const ta=t=>i(t),Sl="octarine.localScripts.game";function mp(){try{const t=window.localStorage.getItem(Sl);if(t&&zt.some(n=>n.id===t))return t}catch{}return"dota2"}const
+0x00faf69d [.rdata] .getItem(Sl);if(t&&zt.some(n=>n.id===t))return t}catch{}return"dota2"}const wr="octarine.localScripts.nameWidth",kr=90,gp=160;function vp(){try{const t=Number(window.localStorage.getItem(wr));if(t>=kr)return t}catch{}}function n
+0x00fb2865 [.rdata] h:S||void 0,onClose:()=>{v(!1),g("")},onInstalled:()=>{R(),tn()}})]})}const El="octarine.localScripts.section",wp={packages:"localScripts",shares:"link",console:"code",settings:"settings"},kp={packages:"lsSectionPackages",shares
+0x00fcafd8 [.rdata]     var url = "https://react.dev/errors/" + code;
+0x0106030d [.rdata] nter"},".cm-highlightTab":{backgroundImage:`url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="20"><path stroke="%23888" stroke-width="1" fill="none" d="M1 10H196L190 5M190 15L196 10M197 4L197 16"/></svg>
+0x0109cf04 [.rdata] |n==="no_answer"?L("lcInspectNoGame"):L("lcInspectFailed")}const Fn=n=>L(n),Il="octarine.console.game",Ul="octarine.console.history",mt=300;function Ac(n,e,t){try{const i=window.localStorage.getItem(n);if(i!==null){const s=JSON.
+0x0109cf1f [.rdata] ctNoGame"):L("lcInspectFailed")}const Fn=n=>L(n),Il="octarine.console.game",Ul="octarine.console.history",mt=300;function Ac(n,e,t){try{const i=window.localStorage.getItem(n);if(i!==null){const s=JSON.parse(i);if(t(s))return s}}
+0x01234942 [.rdata]     <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+0x01236774 [.rdata] Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+0x012367d5 [.rdata] Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+0x01236e5b [.rdata] Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+0x01236ec2 [.rdata] Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+0x01236f31 [.rdata] 3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+0x0123731d [.rdata] https://www.microsoft.com 0
+0x01238184 [.rdata] Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+0x012381f0 [.rdata] Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+0x01238895 [.rdata] 3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+0x0123894a [.rdata] Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x012389ad [.rdata] >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x014462ff [.rdata] DNX0oUua/fips140only_go1.26.go
+0x01df508e [.rdata] json:"octarineBundle"
+0x01dfc395 [.rdata] json:"octarineMinimize"
+0x01dfc3b8 [.rdata] json:"octarineObfuscate"
+0x01dfdf6b [.rdata] json:"octarinePriority"
+0x01e017e5 [.rdata] json:"octarineTreeShaking"
+0x01f0ef88 [.rdata] \"name\""; U5aisTd jsontext.Value "json:\"repository\""; SkUKLcRo *bool "json:\"octarineBundle\""; BVtFjLGCSgY *int "json:\"octarinePriority\""; Ww3WWjvwIq *bool "json:\"octarineMinimize\""; VbYRrbQmwi *bool "json:\"octarineTree
+0x01f0efb4 [.rdata] pository\""; SkUKLcRo *bool "json:\"octarineBundle\""; BVtFjLGCSgY *int "json:\"octarinePriority\""; Ww3WWjvwIq *bool "json:\"octarineMinimize\""; VbYRrbQmwi *bool "json:\"octarineTreeShaking\""; EEfb9ca9h *bool "json:\"octarine
+0x01f0efe2 [.rdata] ndle\""; BVtFjLGCSgY *int "json:\"octarinePriority\""; Ww3WWjvwIq *bool "json:\"octarineMinimize\""; VbYRrbQmwi *bool "json:\"octarineTreeShaking\""; EEfb9ca9h *bool "json:\"octarineObfuscate\"" }
+0x01f0f010 [.rdata] rity\""; Ww3WWjvwIq *bool "json:\"octarineMinimize\""; VbYRrbQmwi *bool "json:\"octarineTreeShaking\""; EEfb9ca9h *bool "json:\"octarineObfuscate\"" }
+0x01f0f040 [.rdata] ze\""; VbYRrbQmwi *bool "json:\"octarineTreeShaking\""; EEfb9ca9h *bool "json:\"octarineObfuscate\"" }
+0x01ff6e5b [.data] ginallyremarkablethe secondh2 class="<a title="(includingparametersprohibited= "http://dictionaryperceptionrevolutionfoundationpx;height:successfulsupportersmillenniumhis fatherthe &quot;no-repeat;commercialindustrialencouragedamount of unofficialefficiencyReferencesco
+0x01ff8fda [.data] estinationCorporation<ul class="AssociationindividualsperspectivesetTimeout(url(http://mathematicsmargin-top:eventually description) no-repeatcollections.JPG|thumb|participate/head><bodyfloat:left;<li class="hundreds of
+0x01ff933f [.data] reparationexplanation<input id="</a></span>versions ofinstrumentsbefore the  = 'http://Descriptionrelatively .substring(each of theexperimentsinfluentialintegrationmany peopledue to the combinationdo not haveMiddle East<noscript><copyright" perhaps
+0x01ffba7d [.data] nconformidadline-height:font-family:" : "http://applicationslink" href="specifically//<![CDATA[
+0x01ffc31d [.data] such as the influence ofa particularsrc='http://navigation" half of the substantial &nbsp;</div>advantage ofdiscovery offundamental metropolitanthe opposite" xml:lang="deliberatelyalign=centerevolut
+0x01ffc815 [.data] ionmost of the is describedrest of the more or lessin SeptemberIntelligencesrc="http://px; height: available tomanufacturerhuman rightslink href="/availabilityproportionaloutside the astronomicalhuman beingsname of the are found 
+0x01ffcc48 [.data]  throughxml" title="weight:bold;creating thedisplay:nonereplaced the<img src="/ihttps://www.World War IItestimonialsfound in therequired to and that thebetween the was designedconsists of considerablypublished bythe languageConservationc
+0x01ffcfe5 [.data] betweenprofessor ofinteractionschanging theIndian Ocean class="lastworking with'http://www.years beforeThis was therecreationalentering themeasurementsan extremelyvalue of thestart of the
+0x01ffef53 [.data] <link rel=" src='http://interested inconventional " alt="" /></are generallyhas also beenmost popular correspondingcredited withtyle="border:</a></span></.gif" width="<iframe
+0x01fff725 [.data] useover="because they async = true;problems withseems to havethe result of src="http://familiar withpossession offunction () {took place inand sometimessubstantially<span></span>is often usedin an attemptgreat deal ofEnvironmentalsucce
+0x02000792 [.data] stercharacteristic</a> <a class=the history of onmouseover="the governmenthref="https://was originallywas introducedclassificationrepresentativeare considered<![endif]-->
+0x020009dd [.data] ript>combination of marginwidth="createElement(w.attachEvent(</a></td></tr>src="https://aIn particular, align="left" Czech RepublicUnited Kingdomcorrespondenceconcluded that.html" title="(function () {comes from theapplication of<s
+0x02000d5f [.data] setto be confusedmember of the padding-right:translation ofinterpretation href='http://whether or notThere are alsothere are manya small numberother parts ofimpossible to  class="buttonlocated in the. However, theand eventuallyAt the 
+0x02001895 [.data] forunderstand theis essentiallywere the firstis the largesthave been made" src="http://interpreted assecond half ofcrolling="no" is composed ofII, Holy Romanis expected tohave their owndefined as thetraditionally have differentare often u
+0x020030f9 [.data] overflow:hidden;img src="http://addEventListenerresponsible for s.js"></script>
+0x0200379d [.data] robots" content="<div id="footer">the United States<img src="http://.jpg|right|thumb|.js"></script>
+0x02003935 [.data] <derived from the <img src='http://according to the 
+0x020039db [.data] etica,</a><span class="</script><script political partiestd></tr></table><href="http://www.interpretation ofrel="stylesheet" document.write('<charset="utf-8">
+0x0200412e [.data] <img src="http://s;text-align:centerfont-weight: bold; According to the difference between" frameborder="0" " style="position:link href="http://html4/loose.dt
+0x020041ad [.data] cording to the difference between" frameborder="0" " style="position:link href="http://html4/loose.dtd">
+0x020042cd [.data] <&nbsp;&nbsp;&nbsp;"><a href="http://style="float:left;concerned with the=http%3A%2F%2Fwww.in popular culturetype="text/css" />it is possible to Harvard Universitytylesheet" href="/t
+0x020044d1 [.data] theshortly thereafterespecially in the European countriesHowever, there aresrc="http://staticsuggested that the" src="http://www.a large number of Telecommunications" rel="nofollow" tHoly Roman Emperoralmost exclusively" border="0" alt="Secre
+0x020044f7 [.data]  European countriesHowever, there aresrc="http://staticsuggested that the" src="http://www.a large number of Telecommunications" rel="nofollow" tHoly Roman Emperoralmost exclusively" border="0" alt="Secretary of Stateculminating in 
+0x02004651 [.data] ictly speaking,shortly before thedifferent types ofthe Ottoman Empire><img src="http://An Introduction toconsequence of thedeparture from theConfederate Statesindigenous peoplesProceedings of theinformation on thetheories have be
+0x0200489e [.data] eoGermanic languages according to the different from theshortly afterwardshref="https://www.recent developmentBoard of Directors<div class="search| <a href="http://In particular, theMultiple footnotesor other substancethousands of yearstr
+0x020048eb [.data] f="https://www.recent developmentBoard of Directors<div class="search| <a href="http://In particular, theMultiple footnotesor other substancethousands of yearstranslation of the</div>
+0x020052a6 [.data] complete="off" text-align: center;to last version by background-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://
+0x020052e3 [.data] nd-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://
+0x02005317 [.data] <script language="//EN" "http://www.wencodeURIComponent(" href="javascript:<div class="contentdocument.write('<scposition: absolute;script src="http:// style="margin-top:.min.js"></script>
+0x02005426 [.data] </html>distinction between/" target="_blank"><link href="http://encoding="utf-8"?>
+0x0200545b [.data] w.addEventListener?action="http://www.icon" href="http:// style="background:type="text/css" />
+0x020055ec [.data] <script  style="font-size:1></span><span id=gbLibrary of Congress<img src="http://imEnglish translationAcademy of Sciencesdiv style="display:construction of the.getElementById(id)in conjunction withElement('script'); <meta property
+0x0200571d [.data] tered by theenableSingleRequeststyle=&quot;margin:</div></div></div><><img src="http://i style=&quot;float:referred to as the total population ofin Washington, D.C. style="background-among other things,organization of thepartici
+0x02005b7d [.data] nds of peopleredirects here. Forhave children under%3E%3C/script%3E"));<a href="http://www.<li><a href="http://site_name" content="text-decoration:nonestyle="display: none<meta http-equiv="X-new Date().getTime() type="image/x-icon"
+0x02005b95 [.data] ere. Forhave children under%3E%3C/script%3E"));<a href="http://www.<li><a href="http://site_name" content="text-decoration:nonestyle="display: none<meta http-equiv="X-new Date().getTime() type="image/x-icon"</span><span class="lang
+0x02005c81 [.data] <script type="t<a href='http://www.hortcut icon" href="</div>
+0x0200615c [.data] nsideredmeta charset="utf-8" <input type="text" examples include the"><img src="http://iparticipation in thethe establishment of
+0x020065d3 [.data] ction()display:inline-block;<input type="submit" type = 'text/javascri<img src="http://www." "http://www.w3.org/shortcut icon" href="" autocomplete="off" </a></div><div class=</a></li>
+0x020065e1 [.data] :inline-block;<input type="submit" type = 'text/javascri<img src="http://www." "http://www.w3.org/shortcut icon" href="" autocomplete="off" </a></div><div class=</a></li>
+0x0200666a [.data] <li class="css" type="text/css" <form action="http://xt/css" href="http://link rel="alternate" 
+0x0200670e [.data] script:(new Date).getTime()}height="1" width="1" People's Republic of  <a href="http://www.text-decoration:underthe beginning of the </div>
+0x020067a5 [.data] <script src="http://option><option value=often referred to as /option>
+0x02006820 [.data] <a href="http://www</a><a href="http://w
+0x02006b1d [.data] <html <meta charset="utf-8">:url" content="http://.css" rel="stylesheet"style type="text/css">type="text/css" href="w3.org/1999/xhtml" xmltype="text/javascript" method="get" action="link rel="st
+0x02006c4d [.data] lsp.css" type="text/css" </a></li><li><a href="" width="1" height="1""><a href="http://www.style="display:none;">alternate" type="appli-//W3C//DTD XHTML 1.0 ellspacing="0" cellpad type="hidden" value="/a>&nbsp;<span role="s
+0x02006e1b [.data] <a href="http://www.css" rel="stylesheet" </div></div><div classlanguage="javascript">aria-hidden="true">
+0x02006ee5 [.data] <li><a href="http://ator" aria-hidden="tru> <a href="http://www.language="javascript" /option>
+0x02007089 [.data] -Type" content="text/<meta http-equiv="Conteransitional//EN" "http:<html xmlns="http://www-//W3C//DTD XHTML 1.0 TDTD/xhtml1-transitional//www.w3.org/TR/xhtml1/pe = 'text/javascript';<meta name="descriptionparentNode.insertBefore<in
+0x02007189 [.data] ype="text/javascri(document).ready(functiscript type="text/javasimage" content="http://UA-Compatible" content=tml; charset=utf-8" />
+0x020073b5 [.data] e='text/javascript'input type="text" name="d.getElementsByTagName(snical" href="http://www.C//DTD HTML 4.01 Transit<style type="text/css">
+0x0200748d [.data]  style="display:none;"><<li><a href="http://www. type='text/javascript'>

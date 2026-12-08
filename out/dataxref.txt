@@ -1,0 +1,87 @@
+=== 0x14260cfd8
+  0x1405640ce  mov rcx, qword ptr [rip + 0x20a8f03]   in ibhoNvwwrT.DIN3FrwYP
+  0x14056412a  mov rdx, qword ptr [rip + 0x20a8ea7]   in ibhoNvwwrT.IUngsUB
+  0x140ae10f1  mov rax, qword ptr [rip + 0x1b2bee0]   in D8MY8R.(*MpA6IiECoy).GetGameVersions
+  0x140ae1164  mov rax, qword ptr [rip + 0x1b2be6d]   in D8MY8R.(*MpA6IiECoy).GetGameVersions
+  0x140ae1709  mov rax, qword ptr [rip + 0x1b2b8c8]   in D8MY8R.(*MpA6IiECoy).GetGameVersions
+  0x140ae17a7  mov rax, qword ptr [rip + 0x1b2b82a]   in D8MY8R.(*MpA6IiECoy).GetGameVersions
+  0x140ae17ca  mov rax, qword ptr [rip + 0x1b2b807]   in D8MY8R.(*MpA6IiECoy).GetGameVersions
+  0x140ae1a2f  mov rax, qword ptr [rip + 0x1b2b5a2]   in D8MY8R.(*MpA6IiECoy).SetGameVersion
+  0x140ae71de  mov rdx, qword ptr [rip + 0x1b25df3]   in D8MY8R.r0EZJJwa
+  0x140b80cdb  mov rdx, qword ptr [rip + 0x1a8c2f6]   in sBSMz1Sgq_aR.HzqtA0_EoVsB
+  0x140b9ad47  mov rax, qword ptr [rip + 0x1a7228a]   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140b9b0bb  mov rax, qword ptr [rip + 0x1a71f16]   in sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY
+  0x140b9b0e5  mov rax, qword ptr [rip + 0x1a71eec]   in sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY
+  0x140b9b17b  mov rax, qword ptr [rip + 0x1a71e56]   in sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+  0x140b9be5d  mov rax, qword ptr [rip + 0x1a71174]   in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  0x140bad2ae  mov rax, qword ptr [rip + 0x1a5fd23]   in sBSMz1Sgq_aR.jNk2DZg
+  0x140bad359  mov rcx, qword ptr [rip + 0x1a5fc78]   in sBSMz1Sgq_aR.C2BpjaHHGanu
+  0x140bad372  mov rax, qword ptr [rip + 0x1a5fc5f]   in sBSMz1Sgq_aR.C2BpjaHHGanu
+  0x140badb96  mov rcx, qword ptr [rip + 0x1a5f43b]   in sBSMz1Sgq_aR.dGuuA46bIpvm
+  0x140badd77  mov rdx, qword ptr [rip + 0x1a5f25a]   in sBSMz1Sgq_aR.QD6R21Vb
+  0x140baf8aa  mov rax, qword ptr [rip + 0x1a5d727]   in sBSMz1Sgq_aR.lBF7GDQsTV
+  0x140c835ca  mov rcx, qword ptr [rip + 0x1989a07]   in main.main
+  0x140c8362c  mov rcx, qword ptr [rip + 0x19899a5]   in main.main
+  0x140c84348  mov rax, qword ptr [rip + 0x1988c89]   in main.main
+  0x140c86b56  mov rax, qword ptr [rip + 0x198647b]   in main.kmsTiYTcwPW.func3
+  0x140c86b96  mov rax, qword ptr [rip + 0x198643b]   in main.kmsTiYTcwPW.func2
+  0x140c86bd6  mov rax, qword ptr [rip + 0x19863fb]   in main.kmsTiYTcwPW.func1
+  0x140c88a93  mov rcx, qword ptr [rip + 0x198453e]   in main.main.func22
+  0x140c88b6e  mov rax, qword ptr [rip + 0x1984463]   in main.main.func23
+=== 0x14268b310
+  0x140b9566e  mov rdx, qword ptr [rip + 0x1af5c9b]   in sBSMz1Sgq_aR.t06QZF
+  0x140b9ad3d  cmp qword ptr [rip + 0x1af05cb], 0   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140b9ad59  mov rax, qword ptr [rip + 0x1af05b0]   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140bac5fd  cmp qword ptr [rip + 0x1aded0b], 0   in sBSMz1Sgq_aR.iuv1I4
+  0x140bac66d  mov rax, qword ptr [rip + 0x1adec9c]   in sBSMz1Sgq_aR.iuv1I4
+  0x140bac6f3  mov rdx, qword ptr [rip + 0x1adec16]   in sBSMz1Sgq_aR.iuv1I4
+  0x140bacd54  cmp qword ptr [rip + 0x1ade5b4], 0   in sBSMz1Sgq_aR.EJLeglc7Zg56
+  0x140bacd65  mov rcx, qword ptr [rip + 0x1ade5a4]   in sBSMz1Sgq_aR.EJLeglc7Zg56
+  0x140bacfec  mov rdx, qword ptr [rip + 0x1ade31d]   in sBSMz1Sgq_aR.HgTmng
+  0x140bacffb  mov qword ptr [rip + 0x1ade30a], 0   in sBSMz1Sgq_aR.HgTmng
+  0x140bad15f  mov rbx, qword ptr [rip + 0x1ade1aa]   in sBSMz1Sgq_aR.KGPAjiXrG0KU
+  0x140bad3ed  cmp qword ptr [rip + 0x1addf1b], 0   in sBSMz1Sgq_aR.C2BpjaHHGanu
+  0x140bad411  mov rdx, qword ptr [rip + 0x1addef8]   in sBSMz1Sgq_aR.C2BpjaHHGanu
+  0x140bad5f0  mov rdx, qword ptr [rip + 0x1addd19]   in sBSMz1Sgq_aR.C2BpjaHHGanu
+  0x140bad857  mov rdx, qword ptr [rip + 0x1addab2]   in sBSMz1Sgq_aR.qHDrrkiiZ
+  0x140bad8c2  mov rdx, qword ptr [rip + 0x1adda47]   in sBSMz1Sgq_aR.qHDrrkiiZ
+  0x140bad9ff  mov rax, qword ptr [rip + 0x1add90a]   in sBSMz1Sgq_aR.W3vAqgNVb3G
+  0x140badbab  mov rcx, qword ptr [rip + 0x1add75e]   in sBSMz1Sgq_aR.dGuuA46bIpvm
+  0x140bae80d  mov rax, qword ptr [rip + 0x1adcafc]   in sBSMz1Sgq_aR.gqviMVb
+  0x140bae8f1  mov rax, qword ptr [rip + 0x1adca18]   in sBSMz1Sgq_aR.gqviMVb
+  0x140baea9a  mov r8, qword ptr [rip + 0x1adc86f]   in sBSMz1Sgq_aR.gqviMVb
+  0x140baec25  mov rdx, qword ptr [rip + 0x1adc6e4]   in sBSMz1Sgq_aR.gqviMVb
+  0x140baf118  mov rdx, qword ptr [rip + 0x1adc1f1]   in sBSMz1Sgq_aR.LoGSA3FKFJc
+  0x140baf12c  mov qword ptr [rip + 0x1adc1dd], rax   in sBSMz1Sgq_aR.LoGSA3FKFJc
+=== 0x14268dcf0
+  0x140b7cf95  mov qword ptr [rip + 0x1b10d54], rdx   in sBSMz1Sgq_aR.init
+  0x140b9b85e  mov rcx, qword ptr [rip + 0x1af248b]   in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  0x140bb8b1c  mov rcx, qword ptr [rip + 0x1ad51cd]   in sBSMz1Sgq_aR.cCbQvrs3mtUL.func1
+=== 0x14268dd00
+  0x140b7d036  mov qword ptr [rip + 0x1b10cc3], rdx   in sBSMz1Sgq_aR.init
+  0x140b9b88d  mov rcx, qword ptr [rip + 0x1af246c]   in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  0x140bb8ad3  mov rcx, qword ptr [rip + 0x1ad5226]   in sBSMz1Sgq_aR.cCbQvrs3mtUL.func1
+=== 0x1426908a0
+  0x140b9e4dc  lea rdx, [rip + 0x1af23bd]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e4f3  lea rax, [rip + 0x1af23a6]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e518  lea rdx, [rip + 0x1af2381]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e887  lea rdx, [rip + 0x1af2012]   in sBSMz1Sgq_aR.uRQ_4h2
+  0x140b9e8ab  lea rax, [rip + 0x1af1fee]   in sBSMz1Sgq_aR.uRQ_4h2
+  0x140b9e8d0  lea rdx, [rip + 0x1af1fc9]   in sBSMz1Sgq_aR.uRQ_4h2
+=== 0x1426908a8
+  0x140b9e53c  cmp qword ptr [rip + 0x1af2364], 0   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e554  mov rdx, qword ptr [rip + 0x1af234d]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e56c  mov qword ptr [rip + 0x1af2335], rax   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e57d  mov rdx, qword ptr [rip + 0x1af2324]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e68e  mov rbx, qword ptr [rip + 0x1af2213]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e736  mov rbx, qword ptr [rip + 0x1af216b]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e75a  mov rbx, qword ptr [rip + 0x1af2147]   in sBSMz1Sgq_aR.XaEC32oHe
+  0x140b9e8ee  mov rdx, qword ptr [rip + 0x1af1fb3]   in sBSMz1Sgq_aR.uRQ_4h2
+=== 0x1426da7d4
+  0x140b9ad6f  cmp byte ptr [rip + 0x1b3fa5e], 0   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140b9ada3  movzx eax, byte ptr [rip + 0x1b3fa2a]   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140b9ae02  movzx eax, byte ptr [rip + 0x1b3f9cb]   in sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140bad07a  mov byte ptr [rip + 0x1b2d753], 0   in sBSMz1Sgq_aR.HgTmng
+  0x140baedcc  cmp byte ptr [rip + 0x1b2ba01], 0   in sBSMz1Sgq_aR.gqviMVb
+  0x140baf7dd  mov byte ptr [rip + 0x1b2aff1], dl   in sBSMz1Sgq_aR.JaI1gJua
+  0x140baf9fe  movzx edi, byte ptr [rip + 0x1b2adcf]   in sBSMz1Sgq_aR.lBF7GDQsTV

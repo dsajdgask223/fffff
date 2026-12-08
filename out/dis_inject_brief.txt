@@ -1,0 +1,224 @@
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C  0x140b9b1a0..0x140b9cc80 (6880 bytes)
+  0x140b9b1d6: call     0x140badaa0  ; -> sBSMz1Sgq_aR.jRBXB1
+  0x140b9b1f6: call     0x140bad980  ; -> sBSMz1Sgq_aR.W3vAqgNVb3G
+  0x140b9b229: call     0x140b02880  ; -> D8MY8R.SGIBQW0NN3hR
+  0x140b9b246: lea      rcx, [rip + 0x1f173]  ; @0x140bba3c0 'I;f'
+  0x140b9b28d: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b9b2a8: lea      rax, [rip + 0x1ef31]  ; sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func2
+  0x140b9b353: call     0x140b9b0a0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY
+  0x140b9b3c0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9b3f6: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9b45f: lea      rdx, [rip - 0x8ece66]  ; @0x1402ae600 'I;f'
+  0x140b9b4cc: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9b4d9: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9b4ee: call     0x140bb2d20  ; -> sBSMz1Sgq_aR.lDn8eHn
+  0x140b9b50b: lea      rcx, [rip + 0x191534]  ; @0x140d2ca46 'Version changedNo subscriptionDownload failedduplicate:%d:%t'
+  0x140b9b512: mov      edi, 0xf
+  0x140b9b517: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9b520: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9b542: call     0x140b392a0  ; -> XVXimTNya.ZurjL_18z
+  0x140b9b557: call     0x140b44140  ; -> XVXimTNya.(*Ca5JnEVJa36y).GameStatus
+  0x140b9b579: call     0x1400c37a0  ; -> time.Now
+  0x140b9b5ae: lea      rcx, [rip + 0x1a6e42]  ; @0x140d423f7 'Checking authorization...South Sudan Standard TimeUS Mountain Standard'
+  0x140b9b5b5: mov      edi, 0x19
+  0x140b9b5ba: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140b9b5d9: call     0x140b9acc0  ; -> sBSMz1Sgq_aR._C1bMdzpWcCR
+  0x140b9b600: lea      rcx, [rip + 0x1a6dd7]  ; @0x140d423de 'Downloading build data...Checking authorization...South Sudan Standard'
+  0x140b9b607: mov      edi, 0x19
+  0x140b9b60c: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140b9b611: mov      eax, 0x18
+  0x140b9b622: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b9b627: lea      rdx, [rip + 0x1eb52]  ; @0x140bba180 'I;f'
+  0x140b9b650: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b9b66c: mov      eax, 0x18
+  0x140b9b680: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b9b685: lea      rdx, [rip + 0x1ea94]  ; @0x140bba120 'I;f'
+  0x140b9b6ae: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b9b6e4: call     0x140b83aa0  ; -> sBSMz1Sgq_aR.ciudjlB
+  0x140b9b740: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9b776: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9b7df: lea      rdx, [rip - 0x8ed1e6]  ; @0x1402ae600 'I;f'
+  0x140b9b84c: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9b859: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9b880: call     0x140097e80  ; -> errors.Is
+  0x140b9b8ab: call     0x140097e80  ; -> errors.Is
+  0x140b9b8b8: lea      rax, [rip + 0x1b8c0c]  ; @0x140d544cb 'You are banned from using this game.Time.UnmarshalBinary: invalid leng'
+  0x140b9b8c7: mov      qword ptr [rsp + 0x248], 0x24
+  0x140b9b8e2: mov      qword ptr [rsp + 0x258], 0x39
+  0x140b9b8fd: mov      qword ptr [rsp + 0x268], 0x21
+  0x140b9b933: call     0x14050b300  ; -> v0Bj7T7McT7f.Gn4sy6
+  0x140b9ba91: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9baae: lea      rcx, [rip + 0x16cf3b]  ; @0x140d089f0 'Banned%s: %wSundayMondayFridayAugustUTC-11UTC-02UTC-08UTC-09UTC+12UTC+'
+  0x140b9baba: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9bac0: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9bace: lea      rdx, [rip + 0x1d3009]  ; @0x140d6eade 'Failed to retrieve inject data.'
+  0x140b9badd: mov      qword ptr [rsp + 0x278], 0x40
+  0x140b9baf8: mov      qword ptr [rsp + 0x288], 0x8a
+  0x140b9bb13: mov      qword ptr [rsp + 0x298], 0x3b
+  0x140b9bb3e: mov      edi, 0x8a
+  0x140b9bb43: mov      r8d, 0x3b
+  0x140b9bb52: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9bbea: lea      rax, [rip + 0x16990d]  ; @0x140d054fe 'errorboundllDecmlkemtconngroupnonceorderfuncsisutcrunMuasyncgamesdirty'
+  0x140b9bc00: call     0x140b044e0  ; -> D8MY8R.k1KKheeH
+  0x140b9bc1d: lea      rcx, [rip + 0x190e40]  ; @0x140d2ca64 'Download failedduplicate:%d:%t'
+  0x140b9bc24: mov      edi, 0xf
+  0x140b9bc29: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9bc2e: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9bc3c: lea      rdx, [rip + 0x1d7a8b]  ; @0x140d736ce "You don't have a subscription for this game."
+  0x140b9bc4b: mov      qword ptr [rsp + 0x278], 0x4b
+  0x140b9bc66: mov      qword ptr [rsp + 0x288], 0x73
+  0x140b9bc81: mov      qword ptr [rsp + 0x298], 0x46
+  0x140b9bcc0: mov      edi, 0x73
+  0x140b9bcc5: mov      r8d, 0x46
+  0x140b9bccb: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9bd78: lea      rax, [rip + 0x16977f]  ; @0x140d054fe 'errorboundllDecmlkemtconngroupnonceorderfuncsisutcrunMuasyncgamesdirty'
+  0x140b9bd84: call     0x140b044e0  ; -> D8MY8R.k1KKheeH
+  0x140b9bda1: lea      rcx, [rip + 0x190cad]  ; @0x140d2ca55 'No subscriptionDownload failedduplicate:%d:%t'
+  0x140b9bda8: mov      edi, 0xf
+  0x140b9bdad: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9bdb2: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9bdc9: lea      rcx, [rip + 0x1e2d0]  ; @0x140bba0a0 'I;f'
+  0x140b9bdf8: call     0x14004e420  ; -> runtime.deferprocStack
+  0x140b9be0a: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9be65: call     0x1405636a0  ; -> ibhoNvwwrT.(*E7MsSI).SetSessionBuild
+  0x140b9be80: call     0x140bb51e0  ; -> sBSMz1Sgq_aR.jI3SlQSkea
+  0x140b9beb2: lea      rcx, [rip + 0x17eef2]  ; @0x140d1adab 'Loading...%!Weekday(decompressterminatedold_bridgebinds_listrequest_id'
+  0x140b9beb9: mov      edi, 0xa
+  0x140b9bec0: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140b9bec5: lea      rdx, [rip + 0x1e174]  ; @0x140bba040 'I;f'
+  0x140b9bf20: call     0x140b9a2e0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).oaken3Z
+  0x140b9bf60: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9bf96: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9bfb9: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c006: lea      rdx, [rip - 0x8eda0d]  ; @0x1402ae600 'I;f'
+  0x140b9c073: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9c080: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9c08d: mov      eax, 0x38
+  0x140b9c0a0: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140b9c0c7: call     0x140098200  ; -> errors.As
+  0x140b9c0ee: lea      rcx, [rip + 0x199d1f]  ; @0x140d35e14 'Target process deadVersion unavailablebad value for fieldEgypt Standar'
+  0x140b9c0f5: mov      edi, 0x13
+  0x140b9c0fa: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c112: lea      rcx, [rip + 0x192fc0]  ; @0x140d2f0d9 "Injection failedLaunch continuedversion-changed:Rel: can't make time: "
+  0x140b9c119: mov      edi, 0x10
+  0x140b9c120: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c125: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c14f: movsd    xmm0, qword ptr [rip + 0x6a18c1]  ; @0x14123da18 'ffffff'
+  0x140b9c157: lea      rcx, [rip + 0x18bc72]  ; @0x140d27dd0 'Finalizing.../subscription relative to parsing time  out of rangeunkno'
+  0x140b9c15e: mov      edi, 0xd
+  0x140b9c163: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140b9c1a5: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9c1d2: call     0x1400bd6e0  ; -> time.Since
+  0x140b9c205: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c247: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c26b: call     0x140084d60  ; -> runtime.convT64
+  0x140b9c287: lea      rdx, [rip - 0x8edc8e]  ; @0x1402ae600 'I;f'
+  0x140b9c2f4: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9c320: call     0x140ba67a0  ; -> sBSMz1Sgq_aR.gxFwvbTRxJo
+  0x140b9c325: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c362: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9c398: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c3c0: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c40a: lea      rdx, [rip - 0x8ede11]  ; @0x1402ae600 'I;f'
+  0x140b9c477: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9c484: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9c4a1: lea      rcx, [rip + 0x1a4237]  ; @0x140d406df 'Failed to suspend target'
+  0x140b9c4a8: mov      edi, 0x18
+  0x140b9c4ad: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c4b2: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c4c1: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c4d7: call     0x140b96920  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).bdeMM_a9M
+  0x140b9c4f4: lea      rcx, [rip + 0x199919]  ; @0x140d35e14 'Target process deadVersion unavailablebad value for fieldEgypt Standar'
+  0x140b9c4fb: mov      edi, 0x13
+  0x140b9c500: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c505: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c550: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9c581: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c5bc: lea      rdx, [rip - 0x8edfc3]  ; @0x1402ae600 'I;f'
+  0x140b9c629: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9c636: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9c63b: lea      rdx, [rip + 0x1d01c5]  ; @0x140d6c807 'Failed to retrieve inject data.'
+  0x140b9c64a: mov      qword ptr [rsp + 0x278], 0x3c
+  0x140b9c665: mov      qword ptr [rsp + 0x288], 0x78
+  0x140b9c680: mov      qword ptr [rsp + 0x298], 0x37
+  0x140b9c6ab: mov      edi, 0x78
+  0x140b9c6b0: mov      r8d, 0x37
+  0x140b9c6c0: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9c761: lea      rax, [rip + 0x168d96]  ; @0x140d054fe 'errorboundllDecmlkemtconngroupnonceorderfuncsisutcrunMuasyncgamesdirty'
+  0x140b9c76d: call     0x140b044e0  ; -> D8MY8R.k1KKheeH
+  0x140b9c78a: lea      rcx, [rip + 0x199670]  ; @0x140d35e01 'Subscription frozenTarget process deadVersion unavailablebad value for'
+  0x140b9c791: mov      edi, 0x13
+  0x140b9c796: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c7a0: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c7eb: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9c820: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9c85b: lea      rdx, [rip - 0x8ee262]  ; @0x1402ae600 'I;f'
+  0x140b9c8c8: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9c8d5: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9c8da: lea      rdx, [rip + 0x1c23f3]  ; @0x140d5ecd4 'Authorization expired. Please sign in again.message type %T does not i'
+  0x140b9c8e9: mov      qword ptr [rsp + 0x278], 0x2c
+  0x140b9c904: mov      qword ptr [rsp + 0x288], 0x55
+  0x140b9c91f: mov      qword ptr [rsp + 0x298], 0x24
+  0x140b9c94a: mov      edi, 0x55
+  0x140b9c94f: mov      r8d, 0x24
+  0x140b9c960: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9c97d: lea      rcx, [rip + 0x19ba90]  ; @0x140d38414 'Authorization failed'
+  0x140b9c984: mov      edi, 0x14
+  0x140b9c989: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9c98e: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9c9d9: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9ca0a: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b9ca45: lea      rdx, [rip - 0x8ee44c]  ; @0x1402ae600 'I;f'
+  0x140b9cab2: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b9cac0: call     0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b9cac5: lea      rdx, [rip + 0x1db54d]  ; @0x140d78019 'Game components are still loading.'
+  0x140b9cad4: mov      qword ptr [rsp + 0x278], 0x62
+  0x140b9caef: mov      qword ptr [rsp + 0x288], 0xab
+  0x140b9cb0a: mov      qword ptr [rsp + 0x298], 0x4f
+  0x140b9cb35: mov      edi, 0xab
+  0x140b9cb3a: mov      r8d, 0x4f
+  0x140b9cb49: call     0x1405acd00  ; -> GO6ulFo_.WIWY1mHIP7bk
+  0x140b9cbd5: lea      rax, [rip + 0x168922]  ; @0x140d054fe 'errorboundllDecmlkemtconngroupnonceorderfuncsisutcrunMuasyncgamesdirty'
+  0x140b9cbe7: call     0x140b044e0  ; -> D8MY8R.k1KKheeH
+  0x140b9cc04: lea      rcx, [rip + 0x1a3abc]  ; @0x140d406c7 'Components still loadingFailed to suspend target'
+  0x140b9cc0b: mov      edi, 0x18
+  0x140b9cc10: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140b9cc15: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9cc23: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9cc31: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9cc4c: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9cc60: jmp      0x140b9b1a0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func5  0x140bba040..0x140bba0a0 (96 bytes)
+  0x140bba067: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140bba082: call     0x14008cb80  ; -> runtime.morestack
+  0x140bba097: jmp      0x140bba040  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func5
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func4  0x140bba120..0x140bba180 (96 bytes)
+  0x140bba147: call     0x140b04f40  ; -> D8MY8R.C9SD2AhH8RZ
+  0x140bba162: call     0x14008cb80  ; -> runtime.morestack
+  0x140bba177: jmp      0x140bba120  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func4
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func3  0x140bba180..0x140bba1e0 (96 bytes)
+  0x140bba1a2: call     0x140b9ae60  ; -> sBSMz1Sgq_aR.cmMSjY8OS
+  0x140bba1b7: call     0x14008cb80  ; -> runtime.morestack
+  0x140bba1c6: jmp      0x140bba180  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func3
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func2  0x140bba1e0..0x140bba3c0 (480 bytes)
+  0x140bba277: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bba2a4: call     0x14001e7c0  ; -> runtime.convT32
+  0x140bba2e3: call     0x14001e7c0  ; -> runtime.convT32
+  0x140bba2ff: lea      rdx, [rip - 0x6366c6]  ; @0x140583c40 'I;f'
+  0x140bba351: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140bba360: call     0x140b96920  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).bdeMM_a9M
+  0x140bba37a: lea      rcx, [rip + 0x189f69]  ; @0x140d442ea 'Blocked by another programenable debug privilege: %wLaunch already in '
+  0x140bba381: mov      edi, 0x1a
+  0x140bba386: call     0x140b054c0  ; -> D8MY8R.ZyLYpNguB0
+  0x140bba3a4: call     0x14008cb80  ; -> runtime.morestack
+  0x140bba3a9: jmp      0x140bba1e0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func2
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func1  0x140bba3c0..0x140bba400 (64 bytes)
+  0x140bba3e0: call     0x140b05300  ; -> D8MY8R.Ib57xixGOM
+  0x140bba3eb: call     0x14008cb80  ; -> runtime.morestack
+  0x140bba3f0: jmp      0x140bba3c0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C.func1

@@ -1,0 +1,10 @@
+[hex:d09fd0bed0b4d0b3d0bed182d0bed0b2d0bad0b0] @0xf3bc00: Да",scriptsLoadFailed:"Ошибка загрузки ресурсов",resourcesDownloading:"Загрузка ресурсов",resourcesPreparing:"Подготовка ресурсов",resourcesPreparingFor:"Подготовка ресурсов: {game}",scriptApiUnavailable:"Связь с клиентом недо
+[hex:d09fd0bed0b4d0b3d0bed182d0bed0b2d0bad0b0] @0xf3bc3e: �рсов",resourcesDownloading:"Загрузка ресурсов",resourcesPreparing:"Подготовка ресурсов",resourcesPreparingFor:"Подготовка ресурсов: {game}",scriptApiUnavailable:"Связь с клиентом недоступна. Повторите попытку.",scriptOperat
+[hex:d09fd0bed0b4d0b3d0bed182d0bed0b2d0bad0b0] @0xf3c601: Hint:"Загружается новая версия. Приложение перезапустится автоматически.",updatePreparing:"Подготовка…",updateFailed:"Не удалось обновить",account:"Аккаунт",login:"Логин",frozen:"Заморожено",active:"Подпи�
+[hex:d09fd0bed0b4d0b3d0bed182d0bed0b2d0bad0b0] total 3
+
+[hex:d098d0bdd0b6d0b5d0bad182] @0xd24b3b: icientneeds_clientcode_invalidrunningGamesclientUpdate\PROGRAMDATAchange_emailinvalid_namegit_requireddev_mode_offscaffold-jobpack.installshare.revokeИнжект%d files, %sWebView2: %vProgramFiles is writablewebview2.genContent-Typedisconnecteddefault.jsondeadlock.exeproject8.exebuild_failedoptional.recscript
+[hex:d098d0bdd0b6d0b5d0bad182] @0xf51bfe: �ючить все",searchPlaceholder:"Поиск...",of:"из",launcherTitle:"Продукты",launcherSubtitle:"Запустите продукт. Инжект произойдёт автоматически.",launcherLaunch:"Запустить",launcherLaunching:"Запуск…",launcherInjecting:"Инже
+[hex:d098d0bdd0b6d0b5d0bad182] @0xf51c98: жект произойдёт автоматически.",launcherLaunch:"Запустить",launcherLaunching:"Запуск…",launcherInjecting:"Инжект",launcherPreparingScripts:"Загрузка ресурсов…",launcherAwaitingList:"Ожидание списка ресурсов…",launcherAwa
+[hex:d098d0bdd0b6d0b5d0bad182] total 3
+

@@ -1,0 +1,93 @@
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY  0x140b9b0a0..0x140b9b140 (160 bytes)
+  0x140b9b0a0: cmp      rsp, qword ptr [r14 + 0x10]
+  0x140b9b0a4: jbe      0x140b9b108
+  0x140b9b0a6: push     rbp
+  0x140b9b0a7: mov      rbp, rsp
+  0x140b9b0aa: sub      rsp, 0x20
+  0x140b9b0ae: mov      qword ptr [rsp + 0x38], rbx
+  0x140b9b0b3: mov      qword ptr [rsp + 0x30], rax
+  0x140b9b0b8: mov      edi, dword ptr [rax + 0xc]
+  0x140b9b0bb: mov      rax, qword ptr [rip + 0x1a71f16]  ; @0x14260cfd8
+  0x140b9b0c2: call     0x140562ec0  ; -> ibhoNvwwrT.(*E7MsSI).BeginSession
+  0x140b9b0c7: test     rbx, rbx
+  0x140b9b0ca: jne      0x140b9b0fc
+  0x140b9b0cc: nop      
+  0x140b9b0cd: mov      rcx, qword ptr [rsp + 0x30]
+  0x140b9b0d2: xchg     qword ptr [rcx + 0x58], rax
+  0x140b9b0d6: mov      edx, dword ptr [rcx + 0x60]
+  0x140b9b0d9: test     edx, edx
+  0x140b9b0db: je       0x140b9b0f2
+  0x140b9b0dd: nop      
+  0x140b9b0de: nop      
+  0x140b9b0df: xor      ebx, ebx
+  0x140b9b0e1: xchg     qword ptr [rcx + 0x58], rbx
+  0x140b9b0e5: mov      rax, qword ptr [rip + 0x1a71eec]  ; @0x14260cfd8
+  0x140b9b0ec: nop      
+  0x140b9b0ed: call     0x140563380  ; -> ibhoNvwwrT.(*E7MsSI).EndSession
+  0x140b9b0f2: xor      eax, eax
+  0x140b9b0f4: xor      ebx, ebx
+  0x140b9b0f6: add      rsp, 0x20
+  0x140b9b0fa: pop      rbp
+  0x140b9b0fb: ret      
+  0x140b9b0fc: mov      rax, rbx
+  0x140b9b0ff: mov      rbx, rcx
+  0x140b9b102: add      rsp, 0x20
+  0x140b9b106: pop      rbp
+  0x140b9b107: ret      
+  0x140b9b108: mov      qword ptr [rsp + 8], rax
+  0x140b9b10d: mov      qword ptr [rsp + 0x10], rbx
+  0x140b9b112: mov      qword ptr [rsp + 0x18], rcx
+  0x140b9b117: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9b11c: mov      rax, qword ptr [rsp + 8]
+  0x140b9b121: mov      rbx, qword ptr [rsp + 0x10]
+  0x140b9b126: mov      rcx, qword ptr [rsp + 0x18]
+  0x140b9b12b: jmp      0x140b9b0a0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).pMaO3KVFY
+  0x140b9b130: int3     
+  0x140b9b131: int3     
+  0x140b9b132: int3     
+  0x140b9b133: int3     
+  0x140b9b134: int3     
+  0x140b9b135: int3     
+  0x140b9b136: int3     
+  0x140b9b137: int3     
+  0x140b9b138: int3     
+  0x140b9b139: int3     
+  0x140b9b13a: int3     
+  0x140b9b13b: int3     
+  0x140b9b13c: int3     
+  0x140b9b13d: int3     
+  0x140b9b13e: int3     
+  0x140b9b13f: int3     
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx  0x140b9b140..0x140b9b1a0 (96 bytes)
+  0x140b9b140: cmp      rsp, qword ptr [r14 + 0x10]
+  0x140b9b144: jbe      0x140b9b18e
+  0x140b9b146: push     rbp
+  0x140b9b147: mov      rbp, rsp
+  0x140b9b14a: sub      rsp, 0x10
+  0x140b9b14e: mov      qword ptr [rsp + 0x20], rax
+  0x140b9b153: mov      ecx, dword ptr [rax + 0xc]
+  0x140b9b156: mov      ebx, dword ptr [rax + 8]
+  0x140b9b159: mov      eax, ecx
+  0x140b9b15b: nop      dword ptr [rax + rax]
+  0x140b9b160: call     0x140ba6940  ; -> sBSMz1Sgq_aR.uejzIOsD
+  0x140b9b165: nop      
+  0x140b9b166: mov      ecx, 1
+  0x140b9b16b: mov      rdx, qword ptr [rsp + 0x20]
+  0x140b9b170: xchg     dword ptr [rdx + 0x60], ecx
+  0x140b9b173: nop      
+  0x140b9b174: nop      
+  0x140b9b175: xor      ebx, ebx
+  0x140b9b177: xchg     qword ptr [rdx + 0x58], rbx
+  0x140b9b17b: mov      rax, qword ptr [rip + 0x1a71e56]  ; @0x14260cfd8
+  0x140b9b182: nop      
+  0x140b9b183: call     0x140563380  ; -> ibhoNvwwrT.(*E7MsSI).EndSession
+  0x140b9b188: add      rsp, 0x10
+  0x140b9b18c: pop      rbp
+  0x140b9b18d: ret      
+  0x140b9b18e: mov      qword ptr [rsp + 8], rax
+  0x140b9b193: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9b198: mov      rax, qword ptr [rsp + 8]
+  0x140b9b19d: jmp      0x140b9b140  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+  0x140b9b19f: int3     

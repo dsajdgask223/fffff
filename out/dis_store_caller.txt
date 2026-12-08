@@ -1,0 +1,31 @@
+
+==== main.v8kkzyVS1v  0x140c7b2e0..0x140c7b620 (832 bytes)
+  0x140c7b302: mov      eax, 0x40
+  0x140c7b313: call     0x140023a40  ; -> runtime.mallocgcSmallScanNoHeaderSC6
+  0x140c7b340: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140c7b353: call     0x140575440  ; -> w5dH6HF96.E8JaWDsL
+  0x140c7b3c0: call     0x1400894e0  ; -> runtime.makeslice
+  0x140c7b4a1: call     0x1400895c0  ; -> runtime.growslice
+  0x140c7b517: call     0x140575200  ; -> w5dH6HF96.GxFuzwUyf.MAC
+  0x140c7b54a: call     0x140097e80  ; -> errors.Is
+  0x140c7b5b3: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140c7b5e0: call     0x140b9e460  ; -> sBSMz1Sgq_aR.XaEC32oHe
+  0x140c7b600: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c7b60a: jmp      0x140c7b2e0  ; -> main.v8kkzyVS1v
+
+==== sBSMz1Sgq_aR.uZL98xYokiW  0x140b9ebc0..0x140b9efe0 (1056 bytes)
+  0x140b9ec20: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ec4d: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ec99: mov      edx, 0x10
+  0x140b9ecb8: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ece0: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ed59: call     0x140b9e840  ; -> sBSMz1Sgq_aR.uRQ_4h2
+  0x140b9edaf: call     0x140b9e260  ; -> sBSMz1Sgq_aR.bhUMFZFj
+  0x140b9edec: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9ee47: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9ee91: call     0x140b9ea40  ; -> sBSMz1Sgq_aR.c188v4y
+  0x140b9eec0: call     0x14008eae0  ; -> runtime.memclrNoHeapPointers
+  0x140b9eee0: call     0x1400895c0  ; -> runtime.growslice
+  0x140b9ef07: call     0x14008ede0  ; -> runtime.memmove
+  0x140b9ef90: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9efc2: jmp      0x140b9ebc0  ; -> sBSMz1Sgq_aR.uZL98xYokiW

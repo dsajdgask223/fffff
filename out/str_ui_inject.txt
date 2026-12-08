@@ -1,0 +1,10 @@
+0x00f38675 [.rdata] ",launcherInjecting:"Injecting",launcherPreparingScripts:"Downloading resources
+0x00f51c8d [.rdata] ",launcherInjecting:"
+0x00fc68e1 [.rdata] s(A.cheatStatus);let J;le?J="stopping":Re?J="running":pe?J="injecting":H?J="launching":G?J="launch":J="preparing";const Ie=((Ke=D==null?void 0:D.clientUpdate)==null?void 0:Ke.phase)==="installing"||J==="launch
+0x00fc6981 [.rdata] null?void 0:Ke.phase)==="installing"||J==="launching"||J==="injecting"||J==="preparing"||J==="stopping"||J==="launch"&&(!ue||fe===w.id),Ze=pe?Math.max(0,Math.min(100,Math.round(pe.progress*100))):null,_e=C==nu
+0x00fc6a3f [.rdata] 00))):null,_e=C==null?void 0:C[w.id],Ue=J==="running"||J==="injecting"||J==="launching"||J==="stopping"||!!(_e!=null&&_e.busy),ce=Ue||((Ct=D==null?void 0:D.clientUpdate)==null?void 0:Ct.phase)==="installing"||
+0x00fc6bf8 [.rdata] id])!=null&&Kt.repairing)||nt===w.id,be=J==="running"||J==="injecting"||J==="launching"||J==="stopping",[Qe,tt]=m(!1);_(()=>{tt(!1)},[w.id,be]);const vt=async()=>{const p=w.id,y=w.displayName;if(!(be||Se)){U(p
+0x00fc7ccb [.rdata] ldren:[e($e,{size:11}),F?i("launcherStopping"):I?i("launcherInjecting"):$?i("launcherLaunching"):Y(p.id)]}):se?e("span",{class:"launcher-tile-status text-success",children:[e(T,{name:"launcher",size:11}),i("la
+0x00fc8ad1 [.rdata] ?i("launcherStopping"):J==="running"?i("launcherStop"):J==="injecting"?Ze!==null?`${i("launcherInjecting")} ${Ze}%`:i("launcherInjecting"):J==="launching"?i("launcherLaunching"):J==="preparing"?Z?i("scriptsLoa
+0x00fc8af4 [.rdata] "?i("launcherStop"):J==="injecting"?Ze!==null?`${i("launcherInjecting")} ${Ze}%`:i("launcherInjecting"):J==="launching"?i("launcherLaunching"):J==="preparing"?Z?i("scriptsLoadFailed"):Y(w.id):i("launcherLaunch
+0x00fc8b14 [.rdata] ng"?Ze!==null?`${i("launcherInjecting")} ${Ze}%`:i("launcherInjecting"):J==="launching"?i("launcherLaunching"):J==="preparing"?Z?i("scriptsLoadFailed"):Y(w.id):i("launcherLaunch")})]}),_e&&_e.versions.length>=

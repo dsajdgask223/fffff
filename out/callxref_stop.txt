@@ -1,0 +1,34 @@
+=== 0x140ad2a60  (2 refs)
+  jmp @0x140ad2ae5  in D8MY8R.(*MpA6IiECoy).Shutdown
+  call @0x140b17445  in D8MY8R.(*MpA6IiECoy).Shutdown-fm
+=== 0x140ae0e80  (1 refs)
+  jmp @0x140ae0f54  in D8MY8R.(*MpA6IiECoy).StopGame
+=== 0x140b85580  (3 refs)
+  jmp @0x140b860a0  in sBSMz1Sgq_aR.PpNbyc
+  call @0x140c28efa  in wkZTAKy0.(*JociPuB0o).HandleCreateCrashdump.func1
+  call @0x140c68d3a  in Xz1WswpbAxs.(*B_YlXGu).frswZL2uI.func2
+=== 0x140b96ae0  (8 refs)
+  jmp @0x140b96c60  in sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  call @0x140b9b4d9  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9b859  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9c080  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9c484  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9c636  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9c8d5  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+  call @0x140b9cac0  in sBSMz1Sgq_aR.(*EsXeJYAALda)._PD315C
+=== 0x140b9b140  (3 refs)
+  call @0x140b9d4cd  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140b9da2d  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140bbb5c0  in sBSMz1Sgq_aR.ZvDoKNwaF6d.func1
+=== 0x140b9cec0  (2 refs)
+  jmp @0x140b9db0f  in sBSMz1Sgq_aR.ZvDoKNwaF6d
+  call @0x140c88c60  in main.main.func24
+=== 0x140b9db20  (3 refs)
+  call @0x140b9dc0b  in sBSMz1Sgq_aR.lk2rQ5C
+  jmp @0x140b9dd05  in sBSMz1Sgq_aR.lk2rQ5C
+  call @0x140b9df30  in sBSMz1Sgq_aR.LB_r3c4
+=== 0x140ba6940  (2 refs)
+  call @0x140b9b160  in sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+  jmp @0x140ba6aa3  in sBSMz1Sgq_aR.uejzIOsD
+=== 0x140ba6e80  (1 refs)
+  jmp @0x140ba72ef  in sBSMz1Sgq_aR.m9UcBPNvhdli

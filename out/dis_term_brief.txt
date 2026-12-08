@@ -1,0 +1,227 @@
+
+==== sBSMz1Sgq_aR.lOXVKiCaJRNz  0x140b92a80..0x140b92da0 (800 bytes)
+  0x140b92ae0: call     0x140bb3820  ; -> sBSMz1Sgq_aR.qHojT_f
+  0x140b92b04: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b92b32: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b92b61: call     0x140b937a0  ; -> sBSMz1Sgq_aR.fsJoaBk3tfjW
+  0x140b92b73: call     0x140b93840  ; -> sBSMz1Sgq_aR.tb9GoP5
+  0x140b92b8a: call     0x140b944c0  ; -> sBSMz1Sgq_aR.ztfZO_
+  0x140b92bcb: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b92beb: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b92c0c: call     0x140084d60  ; -> runtime.convT64
+  0x140b92c32: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b92c58: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b92c84: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b92cb6: call     0x14013b2e0  ; -> fmt.errorf
+  0x140b92cc6: mov      eax, 0x10
+  0x140b92cd7: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140b92cf5: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140b92d33: mov      ebx, 0xffffffff
+  0x140b92d38: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b92d40: call     0x140b92da0  ; -> sBSMz1Sgq_aR.euAzJ6VTgl
+  0x140b92d6f: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b92d95: jmp      0x140b92a80  ; -> sBSMz1Sgq_aR.lOXVKiCaJRNz
+
+==== sBSMz1Sgq_aR.ZvDoKNwaF6d  0x140b9cec0..0x140b9db20 (3168 bytes)
+  0x140b9cef5: call     0x140ae08e0  ; -> D8MY8R.ZVVMdXfmY4T6
+  0x140b9cefa: call     0x140bab820  ; -> sBSMz1Sgq_aR.l695h_EN
+  0x140b9ceff: mov      eax, 0x18
+  0x140b9cf10: call     0x140022ec0  ; -> runtime.mallocgcSmallScanNoHeaderSC3
+  0x140b9cf24: mov      ebx, 0x100000
+  0x140b9cf2b: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b9cf38: mov      qword ptr [rcx + 8], 0x100000
+  0x140b9cf40: mov      qword ptr [rcx + 0x10], 0x100000
+  0x140b9cf54: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140b9cfc7: call     0x1400880c0  ; -> runtime.rand
+  0x140b9d048: call     0x1400880c0  ; -> runtime.rand
+  0x140b9d0c9: call     0x1400880c0  ; -> runtime.rand
+  0x140b9d0de: mov      eax, 0x30
+  0x140b9d0ef: call     0x140023620  ; -> runtime.mallocgcSmallScanNoHeaderSC5
+  0x140b9d0fc: lea      rcx, [rip + 0x1e43d]  ; @0x140bbb540 'I;f'
+  0x140b9d122: call     0x14008b3c0  ; -> time.Sleep
+  0x140b9d145: call     0x1400c37a0  ; -> time.Now
+  0x140b9d188: call     0x14001a800  ; -> runtime.selectnbrecv
+  0x140b9d200: call     0x140bba400  ; -> sBSMz1Sgq_aR.ZvDoKNwaF6d.func2
+  0x140b9d218: mov      ecx, 0x7ffe02d4
+  0x140b9d228: call     0x140b95860  ; -> sBSMz1Sgq_aR.mB8iz3o
+  0x140b9d24f: call     0x140bb3820  ; -> sBSMz1Sgq_aR.qHojT_f
+  0x140b9d279: mov      rax, 0xffffffffffffffff
+  0x140b9d280: call     0x140b95ea0  ; -> sBSMz1Sgq_aR.hQteZueCTG
+  0x140b9d2c9: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9d2e0: call     0x140583060  ; -> z1uIwai29_15.GFCl6wXoz
+  0x140b9d2e5: mov      rax, 0xfffffffffffffffe
+  0x140b9d2ec: call     0x140134c20  ; -> os.Exit
+  0x140b9d321: call     0x140bb3820  ; -> sBSMz1Sgq_aR.qHojT_f
+  0x140b9d345: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9d35a: call     0x1403acc20  ; -> golang.org/x/sys/windows.GetCurrentProcessId
+  0x140b9d366: call     0x1400c37a0  ; -> time.Now
+  0x140b9d374: mov      rax, 0xffffffffffffffff
+  0x140b9d380: call     0x140b937a0  ; -> sBSMz1Sgq_aR.fsJoaBk3tfjW
+  0x140b9d38d: mov      rax, 0xffffffffffffffff
+  0x140b9d394: call     0x140b93840  ; -> sBSMz1Sgq_aR.tb9GoP5
+  0x140b9d3a9: mov      rax, 0xffffffffffffffff
+  0x140b9d3b0: call     0x140b944c0  ; -> sBSMz1Sgq_aR.ztfZO_
+  0x140b9d400: call     0x140b950a0  ; -> sBSMz1Sgq_aR.bshi3Qs4
+  0x140b9d405: call     0x140b92da0  ; -> sBSMz1Sgq_aR.euAzJ6VTgl
+  0x140b9d467: call     0x1400260c0  ; -> runtime.mapIterStart
+  0x140b9d476: call     0x140026120  ; -> runtime.mapIterNext
+  0x140b9d49a: call     0x140b95ea0  ; -> sBSMz1Sgq_aR.hQteZueCTG
+  0x140b9d4a5: call     0x1400c37a0  ; -> time.Now
+  0x140b9d4c0: call     0x140b95360  ; -> sBSMz1Sgq_aR.kSthfU
+  0x140b9d4cd: call     0x140b9b140  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+  0x140b9d4dd: mov      ebx, 0xffffffff
+  0x140b9d4e2: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b9d4f2: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140b9d50e: call     0x14000c880  ; -> runtime.mapdelete_fast64
+  0x140b9d535: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9d56e: call     0x1400c37a0  ; -> time.Now
+  0x140b9d5a2: call     0x14008e6e0  ; -> runtime.gcWriteBarrier4
+  0x140b9d604: call     0x14000e6c0  ; -> runtime.memequal
+  0x140b9d646: call     0x140b90780  ; -> sBSMz1Sgq_aR.oXBhY1fQp
+  0x140b9d713: call     0x140b920a0  ; -> sBSMz1Sgq_aR.yxGsc1NRX
+  0x140b9d752: call     0x140b90980  ; -> sBSMz1Sgq_aR.stvkRt7P
+  0x140b9d780: call     0x140b95620  ; -> sBSMz1Sgq_aR.zGixi2rc0X7R
+  0x140b9d7cf: call     0x140b92a80  ; -> sBSMz1Sgq_aR.lOXVKiCaJRNz
+  0x140b9d7f8: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b9d82e: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b9d85a: call     0x140084dc0  ; -> runtime.convTstring
+  0x140b9d895: call     0x14013e240  ; -> fmt.Sprintf
+  0x140b9d906: call     0x140bb3820  ; -> sBSMz1Sgq_aR.qHojT_f
+  0x140b9d916: call     0x140b95620  ; -> sBSMz1Sgq_aR.zGixi2rc0X7R
+  0x140b9d94e: call     0x140b937a0  ; -> sBSMz1Sgq_aR.fsJoaBk3tfjW
+  0x140b9d966: call     0x140b93840  ; -> sBSMz1Sgq_aR.tb9GoP5
+  0x140b9d986: call     0x140b944c0  ; -> sBSMz1Sgq_aR.ztfZO_
+  0x140b9d9d7: call     0x140b950a0  ; -> sBSMz1Sgq_aR.bshi3Qs4
+  0x140b9d9f5: mov      ebx, 0xffffffff
+  0x140b9d9fa: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b9da00: call     0x140b92da0  ; -> sBSMz1Sgq_aR.euAzJ6VTgl
+  0x140b9da0a: call     0x1400c37a0  ; -> time.Now
+  0x140b9da20: call     0x140b95360  ; -> sBSMz1Sgq_aR.kSthfU
+  0x140b9da2d: call     0x140b9b140  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).oiQpUGaEx
+  0x140b9da3d: mov      ebx, 0xffffffff
+  0x140b9da42: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b9da52: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140b9da6e: call     0x14000c880  ; -> runtime.mapdelete_fast64
+  0x140b9da90: call     0x1400bd6e0  ; -> time.Since
+  0x140b9daa9: mov      ecx, 0x2faf080
+  0x140b9dab8: mov      ecx, 0x5f5e100
+  0x140b9dacc: mov      ecx, 0x13de4355
+  0x140b9dadb: mov      ecx, 0x1dcd6500
+  0x140b9db00: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9db0f: jmp      0x140b9cec0  ; -> sBSMz1Sgq_aR.ZvDoKNwaF6d
+
+==== sBSMz1Sgq_aR.lk2rQ5C  0x140b9db20..0x140b9dd20 (512 bytes)
+  0x140b9db6c: call     0x14000b720  ; -> runtime.mapaccess1_fast32
+  0x140b9db8c: call     0x14000b9c0  ; -> runtime.mapassign_fast32
+  0x140b9dbc5: call     0x1400260c0  ; -> runtime.mapIterStart
+  0x140b9dbda: call     0x140026120  ; -> runtime.mapIterNext
+  0x140b9dc0b: call     0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C
+  0x140b9dc19: mov      ebx, 0x100001
+  0x140b9dc20: call     0x140ba8240  ; -> sBSMz1Sgq_aR.jUj9dPTpJG
+  0x140b9dc33: lea      rcx, [rip + 0x1d9c6]  ; @0x140bbb600 'I;f'
+  0x140b9dc63: call     0x1403acc80  ; -> golang.org/x/sys/windows.GetExitCodeProcess
+  0x140b9dc7c: mov      ebx, 0xffffffff
+  0x140b9dc81: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b9dc8b: mov      rbx, 0xffffffffffffffff
+  0x140b9dc92: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b9dcd6: call     0x14004e940  ; -> runtime.deferreturn
+  0x140b9dcf2: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9dd05: jmp      0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C
+
+==== sBSMz1Sgq_aR.m9UcBPNvhdli  0x140ba6e80..0x140ba7300 (1152 bytes)
+  0x140ba6f05: call     0x14000e6c0  ; -> runtime.memequal
+  0x140ba6f8b: call     0x140099220  ; -> internal/sync.(*Mutex).lockSlow
+  0x140ba6fc3: call     0x1400260c0  ; -> runtime.mapIterStart
+  0x140ba6fe5: call     0x140026120  ; -> runtime.mapIterNext
+  0x140ba7057: call     0x1400260c0  ; -> runtime.mapIterStart
+  0x140ba708d: call     0x140026120  ; -> runtime.mapIterNext
+  0x140ba710e: call     0x14000e6c0  ; -> runtime.memequal
+  0x140ba7176: call     0x1400895c0  ; -> runtime.growslice
+  0x140ba71c0: call     0x14008e6a0  ; -> runtime.gcWriteBarrier2
+  0x140ba71f9: mov      ebx, 0xffffffff
+  0x140ba7214: call     0x140099500  ; -> internal/sync.(*Mutex).unlockSlow
+  0x140ba7243: call     0x140067060  ; -> runtime.moveSliceNoCap
+  0x140ba728c: mov      ecx, 0x77359400
+  0x140ba7291: call     0x140ba7300  ; -> sBSMz1Sgq_aR.mniPX7K
+  0x140ba72a7: mov      ebx, 0xffffffff
+  0x140ba72ac: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140ba72cb: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140ba72d0: call     0x14008ea40  ; -> runtime.panicBounds
+  0x140ba72e0: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140ba72ef: jmp      0x140ba6e80  ; -> sBSMz1Sgq_aR.m9UcBPNvhdli
+
+==== sBSMz1Sgq_aR.PpNbyc.func1  0x140bb9540..0x140bb9580 (64 bytes)
+  0x140bb9557: mov      ebx, 0xffffffff
+  0x140bb9560: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140bb956a: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bb9575: call     0x14008cb80  ; -> runtime.morestack
+  0x140bb957a: jmp      0x140bb9540  ; -> sBSMz1Sgq_aR.PpNbyc.func1
+
+==== sBSMz1Sgq_aR.ZvDoKNwaF6d.func2.2  0x140bba7c0..0x140bbb3a0 (3040 bytes)
+  0x140bba839: call     0x14000c0a0  ; -> runtime.mapassign_fast64
+  0x140bba860: call     0x14000be40  ; -> runtime.mapaccess2_fast64
+  0x140bba90a: mov      r8d, 0x40
+  0x140bba910: call     0x14009f120  ; -> unicode/utf16.decode
+  0x140bba920: call     0x14006b620  ; -> runtime.slicerunetostring
+  0x140bba94c: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140bba978: call     0x140b9cdc0  ; -> sBSMz1Sgq_aR.gva_ABo
+  0x140bba9c0: call     0x140badf20  ; -> sBSMz1Sgq_aR._93xFn93
+  0x140bbaa20: call     0x140bb2900  ; -> sBSMz1Sgq_aR.afIVIOeflIvf
+  0x140bbaa49: call     0x140bb3140  ; -> sBSMz1Sgq_aR.dqr7_iaB
+  0x140bbaa6b: mov      ebx, 0x1f0c3b
+  0x140bbaa70: call     0x140ba8240  ; -> sBSMz1Sgq_aR.jUj9dPTpJG
+  0x140bbaa88: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140bbaac7: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbab05: call     0x140bb4b40  ; -> sBSMz1Sgq_aR.aQJBMagLsxSB
+  0x140bbab80: call     0x1400db740  ; -> strings.EqualFold
+  0x140bbaba6: call     0x140b967a0  ; -> sBSMz1Sgq_aR.qtqaRlXXM4S
+  0x140bbabd7: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbac04: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbac43: call     0x140bb2460  ; -> sBSMz1Sgq_aR.aRHjR1qqNLO
+  0x140bbac99: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbacc6: call     0x14000e6c0  ; -> runtime.memequal
+  0x140bbacf5: call     0x140bb4cc0  ; -> sBSMz1Sgq_aR.atk1aEV_a1fA
+  0x140bbad22: call     0x140b95ea0  ; -> sBSMz1Sgq_aR.hQteZueCTG
+  0x140bbad78: call     0x14000e6c0  ; -> runtime.memequal
+  0x140bbad92: call     0x140b95660  ; -> sBSMz1Sgq_aR.t06QZF
+  0x140bbada7: call     0x1400c37a0  ; -> time.Now
+  0x140bbadc0: call     0x140b937a0  ; -> sBSMz1Sgq_aR.fsJoaBk3tfjW
+  0x140bbadd5: call     0x140b93840  ; -> sBSMz1Sgq_aR.tb9GoP5
+  0x140bbadf2: call     0x140b944c0  ; -> sBSMz1Sgq_aR.ztfZO_
+  0x140bbae40: call     0x140b950a0  ; -> sBSMz1Sgq_aR.bshi3Qs4
+  0x140bbae4d: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbae52: call     0x140b92da0  ; -> sBSMz1Sgq_aR.euAzJ6VTgl
+  0x140bbae69: call     0x140b90780  ; -> sBSMz1Sgq_aR.oXBhY1fQp
+  0x140bbaf25: call     0x140b95660  ; -> sBSMz1Sgq_aR.t06QZF
+  0x140bbaf60: call     0x140b920a0  ; -> sBSMz1Sgq_aR.yxGsc1NRX
+  0x140bbaf75: call     0x1400c37a0  ; -> time.Now
+  0x140bbafc2: call     0x140b92a80  ; -> sBSMz1Sgq_aR.lOXVKiCaJRNz
+  0x140bbafcf: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbb000: call     0x140b96440  ; -> sBSMz1Sgq_aR.aGQlY9_oTR
+  0x140bbb037: call     0x140bb2640  ; -> sBSMz1Sgq_aR.md0x5T3wGtw
+  0x140bbb06d: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbb0ac: call     0x140bb2460  ; -> sBSMz1Sgq_aR.aRHjR1qqNLO
+  0x140bbb0f0: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbb11a: call     0x14000e6c0  ; -> runtime.memequal
+  0x140bbb136: call     0x140bb51e0  ; -> sBSMz1Sgq_aR.jI3SlQSkea
+  0x140bbb16c: lea      rax, [rip + 0x17f400]  ; @0x140d3a573 'failed to suspend: %v'
+  0x140bbb173: mov      ebx, 0x15
+  0x140bbb187: call     0x14013e240  ; -> fmt.Sprintf
+  0x140bbb1a3: call     0x140022260  ; -> runtime.newobject
+  0x140bbb203: call     0x14000c480  ; -> runtime.mapassign_fast64ptr
+  0x140bbb20b: mov      eax, 0x10
+  0x140bbb220: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140bbb225: lea      rcx, [rip + 0x174]  ; @0x140bbb3a0 'I;f'
+  0x140bbb242: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140bbb26a: call     0x140582fa0  ; -> z1uIwai29_15.Vu1evH02sq
+  0x140bbb2a0: call     0x14000c880  ; -> runtime.mapdelete_fast64
+  0x140bbb2ad: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbb2da: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140bbb300: mov      ebx, 0xffffffff
+  0x140bbb305: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140bbb312: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbb329: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbb340: call     0x140ba8380  ; -> sBSMz1Sgq_aR.ehOt66
+  0x140bbb373: call     0x14007d180  ; -> runtime.panicunsafeslicelen
+  0x140bbb380: call     0x14008cb80  ; -> runtime.morestack
+  0x140bbb38a: jmp      0x140bba7c0  ; -> sBSMz1Sgq_aR.ZvDoKNwaF6d.func2.2

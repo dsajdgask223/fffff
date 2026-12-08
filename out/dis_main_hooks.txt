@@ -1,0 +1,44 @@
+
+==== main.ncWKmUF  0x140c81e20..0x140c81f00 (224 bytes)
+  0x140c81e40: call     0x140018d60  ; -> runtime.makechan
+  0x140c81e8f: call     0x140ace980  ; -> os/signal.Notify
+  0x140c81e94: mov      eax, 0x10
+  0x140c81ea5: call     0x140022b60  ; -> runtime.mallocgcSmallScanNoHeaderSC2
+  0x140c81eaa: lea      rcx, [rip + 0x4f0f]  ; @0x140c86dc0 'I;f'
+  0x140c81ec4: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140c81ed5: call     0x14005b9c0  ; -> runtime.newproc
+  0x140c81ee1: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c81ee6: jmp      0x140c81e20  ; -> main.ncWKmUF
+
+==== main.m76NCv99MEd  0x140c81f00..0x140c81f40 (64 bytes)
+  0x140c81f15: call     0x14005b9c0  ; -> runtime.newproc
+  0x140c81f21: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c81f26: jmp      0x140c81f00  ; -> main.m76NCv99MEd
+
+==== main.ncWKmUF.func1  0x140c86dc0..0x140c86e60 (160 bytes)
+  0x140c86dd8: call     0x140019e00  ; -> runtime.chanrecv1
+  0x140c86de4: call     0x140b9dd20  ; -> sBSMz1Sgq_aR.LB_r3c4
+  0x140c86e00: call     0x140019920  ; -> runtime.closechan
+  0x140c86e10: call     0x140019e00  ; -> runtime.chanrecv1
+  0x140c86e25: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140c86e38: call     0x140b8a2c0  ; -> sBSMz1Sgq_aR.Z5Ukc07WJmjL
+  0x140c86e40: call     0x140134c20  ; -> os.Exit
+  0x140c86e4b: call     0x14008cb80  ; -> runtime.morestack
+  0x140c86e50: jmp      0x140c86dc0  ; -> main.ncWKmUF.func1
+
+==== main.m76NCv99MEd.func1  0x140c897a0..0x140c89840 (160 bytes)
+  0x140c897c0: call     0x140c62400  ; -> github.com/getlantern/systray.Run
+  0x140c897e0: lea      rdx, [rip - 0x773e87]  ; @0x140515960 'I;f'
+  0x140c89820: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140c8982b: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c89830: jmp      0x140c897a0  ; -> main.m76NCv99MEd.func1
+
+==== main.m76NCv99MEd.func1.1  0x140c89840..0x140c898e0 (160 bytes)
+  0x140c89855: call     0x140b9dd20  ; -> sBSMz1Sgq_aR.LB_r3c4
+  0x140c89870: call     0x140019920  ; -> runtime.closechan
+  0x140c89880: call     0x140019e00  ; -> runtime.chanrecv1
+  0x140c89895: call     0x14008e680  ; -> runtime.gcWriteBarrier1
+  0x140c898a8: call     0x140b8a2c0  ; -> sBSMz1Sgq_aR.Z5Ukc07WJmjL
+  0x140c898af: call     0x140134c20  ; -> os.Exit
+  0x140c898ba: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140c898c0: jmp      0x140c89840  ; -> main.m76NCv99MEd.func1.1

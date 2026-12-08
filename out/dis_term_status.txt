@@ -1,0 +1,106 @@
+
+==== sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ  0x140b96ae0..0x140b96c80 (416 bytes)
+  0x140b96ae0: lea      r12, [rsp - 0x20]
+  0x140b96ae5: cmp      r12, qword ptr [r14 + 0x10]
+  0x140b96ae9: jbe      0x140b96c4e
+  0x140b96aef: push     rbp
+  0x140b96af0: mov      rbp, rsp
+  0x140b96af3: sub      rsp, 0x98
+  0x140b96afa: mov      qword ptr [rsp + 0xa8], rax
+  0x140b96b02: mov      rax, qword ptr [rax]
+  0x140b96b05: mov      ebx, 0xffffffff
+  0x140b96b0a: call     0x1403aeea0  ; -> golang.org/x/sys/windows.TerminateProcess
+  0x140b96b0f: test     rax, rax
+  0x140b96b12: je       0x140b96c1d
+  0x140b96b18: mov      qword ptr [rsp + 0x38], rbx
+  0x140b96b1d: mov      qword ptr [rsp + 0x28], rax
+  0x140b96b22: mov      rcx, qword ptr [rsp + 0xa8]
+  0x140b96b2a: mov      rax, qword ptr [rcx]
+  0x140b96b2d: xor      ebx, ebx
+  0x140b96b2f: call     0x140ba8e20  ; -> sBSMz1Sgq_aR.fwop3GVpVf
+  0x140b96b34: cmp      eax, 0x102
+  0x140b96b39: jne      0x140b96c1d
+  0x140b96b3f: mov      rbx, qword ptr [rip + 0x1a834da]  ; @0x14261a020
+  0x140b96b46: mov      rcx, qword ptr [rip + 0x1a834db]  ; @0x14261a028
+  0x140b96b4d: mov      rdi, qword ptr [rip + 0x1a834dc]  ; @0x14261a030
+  0x140b96b54: movabs   rax, 0x703d89ab6f79207a
+  0x140b96b5e: nop      
+  0x140b96b60: call     0x140517320  ; -> j_AO2CcWJPs.QDQM40Cz8
+  0x140b96b65: mov      qword ptr [rsp + 0x30], rax
+  0x140b96b6a: mov      qword ptr [rsp + 0x20], rbx
+  0x140b96b6f: lea      rdx, [rsp + 0x40]
+  0x140b96b74: movups   xmmword ptr [rdx], xmm15
+  0x140b96b78: movups   xmmword ptr [rdx + 0x10], xmm15
+  0x140b96b7d: mov      rdx, qword ptr [rsp + 0xa8]
+  0x140b96b85: mov      eax, dword ptr [rdx + 0xc]
+  0x140b96b88: call     0x14001e7c0  ; -> runtime.convT32
+  0x140b96b8d: lea      rdx, [rip + 0x128d864]  ; @0x141e243f8
+  0x140b96b94: mov      qword ptr [rsp + 0x40], rdx
+  0x140b96b99: mov      qword ptr [rsp + 0x48], rax
+  0x140b96b9e: mov      rdx, qword ptr [rsp + 0x28]
+  0x140b96ba3: test     rdx, rdx
+  0x140b96ba6: je       0x140b96bae
+  0x140b96ba8: mov      rax, qword ptr [rdx + 8]
+  0x140b96bac: jmp      0x140b96bb1
+  0x140b96bae: mov      rax, rdx
+  0x140b96bb1: mov      qword ptr [rsp + 0x50], rax
+  0x140b96bb6: mov      rdx, qword ptr [rsp + 0x38]
+  0x140b96bbb: mov      qword ptr [rsp + 0x58], rdx
+  0x140b96bc0: lea      rdx, [rip - 0x8e85c7]  ; @0x1402ae600 'I;f'
+  0x140b96bc7: mov      qword ptr [rsp + 0x68], rdx
+  0x140b96bcc: mov      rdx, qword ptr [rsp + 0x20]
+  0x140b96bd1: mov      qword ptr [rsp + 0x78], rdx
+  0x140b96bd6: mov      rdx, qword ptr [rsp + 0x30]
+  0x140b96bdb: mov      qword ptr [rsp + 0x70], rdx
+  0x140b96be0: mov      qword ptr [rsp + 0x88], 2
+  0x140b96bec: mov      qword ptr [rsp + 0x90], 2
+  0x140b96bf8: lea      rdx, [rsp + 0x40]
+  0x140b96bfd: mov      qword ptr [rsp + 0x80], rdx
+  0x140b96c05: mov      rax, qword ptr [rip + 0x1af4a14]  ; @0x14268b620
+  0x140b96c0c: xor      ebx, ebx
+  0x140b96c0e: mov      ecx, 2
+  0x140b96c13: lea      rdi, [rsp + 0x68]
+  0x140b96c18: call     0x1402acd20  ; -> log.(*Logger).output
+  0x140b96c1d: mov      rcx, qword ptr [rsp + 0xa8]
+  0x140b96c25: mov      byte ptr [rcx + 0x40], 0
+  0x140b96c29: nop      
+  0x140b96c2a: mov      qword ptr [rsp + 0x60], rcx
+  0x140b96c2f: mov      rax, qword ptr [rip + 0x1af4642]  ; @0x14268b278
+  0x140b96c36: lea      rbx, [rsp + 0x60]
+  0x140b96c3b: nop      dword ptr [rax + rax]
+  0x140b96c40: call     0x140018f80  ; -> runtime.chansend1
+  0x140b96c45: add      rsp, 0x98
+  0x140b96c4c: pop      rbp
+  0x140b96c4d: ret      
+  0x140b96c4e: mov      qword ptr [rsp + 8], rax
+  0x140b96c53: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b96c58: mov      rax, qword ptr [rsp + 8]
+  0x140b96c5d: nop      dword ptr [rax]
+  0x140b96c60: jmp      0x140b96ae0  ; -> sBSMz1Sgq_aR.(*EsXeJYAALda).tWUsktHlaYQ
+  0x140b96c65: int3     
+  0x140b96c66: int3     
+  0x140b96c67: int3     
+  0x140b96c68: int3     
+  0x140b96c69: int3     
+  0x140b96c6a: int3     
+  0x140b96c6b: int3     
+  0x140b96c6c: int3     
+  0x140b96c6d: int3     
+  0x140b96c6e: int3     
+  0x140b96c6f: int3     
+  0x140b96c70: int3     
+  0x140b96c71: int3     
+  0x140b96c72: int3     
+  0x140b96c73: int3     
+  0x140b96c74: int3     
+  0x140b96c75: int3     
+  0x140b96c76: int3     
+  0x140b96c77: int3     
+  0x140b96c78: int3     
+  0x140b96c79: int3     
+  0x140b96c7a: int3     
+  0x140b96c7b: int3     
+  0x140b96c7c: int3     
+  0x140b96c7d: int3     
+  0x140b96c7e: int3     
+  0x140b96c7f: int3     

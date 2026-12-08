@@ -1,0 +1,5 @@
+[hex:d184d0b0d0b9d0bbd0bed0b2] @0xf4a5b1: бновить SDK",lsUpdateSdkDone:"SDK обновлён ({commit}); файлов ИИ переписано: {n}",lsUpdateSdkKept:"Оставлены �
+[hex:d184d0b0d0b9d0bbd0bed0b2] @0xf4ee8a: : пересобирается при каждом изменении файлов.",lsKindGitTip:"Клон Git-репозитория: можно пр�
+[hex:d184d0b0d0b9d0bbd0bed0b2] @0xf4f251: StateBuildingTip:"Идёт сборка после изменения файлов.",lsStateBuildFailedTip:"Сборка не прошла: текст �
+[hex:d184d0b0d0b9d0bbd0bed0b2] total 3
+

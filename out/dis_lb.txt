@@ -1,0 +1,14 @@
+
+==== sBSMz1Sgq_aR.LB_r3c4  0x140b9dd20..0x140b9dfa0 (640 bytes)
+  0x140b9dd6f: call     0x140b7c9a0  ; -> github.com/zentures/cityhash.CityHash32
+  0x140b9dd9a: mov      ebx, 0x80000
+  0x140b9dda1: call     0x1400894e0  ; -> runtime.makeslice
+  0x140b9ddae: mov      qword ptr [rsp + 0xd0], 0x80000
+  0x140b9ddba: mov      qword ptr [rsp + 0xd8], 0x80000
+  0x140b9de16: call     0x1400880c0  ; -> runtime.rand
+  0x140b9de38: lea      rdx, [rip + 0x1d801]  ; sBSMz1Sgq_aR.LB_r3c4.func1
+  0x140b9de82: call     0x140bb4680  ; -> sBSMz1Sgq_aR.caSts07RH
+  0x140b9df0f: call     0x1400880c0  ; -> runtime.rand
+  0x140b9df30: call     0x140b9db20  ; -> sBSMz1Sgq_aR.lk2rQ5C
+  0x140b9df6b: call     0x14008cc00  ; -> runtime.morestack_noctxt
+  0x140b9df80: jmp      0x140b9dd20  ; -> sBSMz1Sgq_aR.LB_r3c4
